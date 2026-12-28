@@ -1,0 +1,40 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur6-variants539,l-list-lowts,shaka,v5.3.9,1,3,3,3,2,0,2,0,20.8,0.0,ad_a 7.9; ad_b 7.9; ad_a 5.0
+cur6-variants539,l-list-lowts,shaka,v5.3.9,2,3,3,3,2,0,2,0,21.3,0.0,ad_a 8.6; ad_b 7.8; ad_a 4.9
+cur6-variants539,l-list-lowts,shaka,v5.3.9,3,3,3,3,2,0,2,0,19.3,0.0,ad_a 7.8; ad_b 8.3; ad_a 3.3
+cur6-variants539,l-list-vo,shaka,v5.3.9,1,3,3,3,2,0,2,0,21.1,0.0,ad_a 8.3; ad_b 7.7; ad_a 5.0
+cur6-variants539,l-list-vo,shaka,v5.3.9,2,3,3,3,2,0,2,0,19.7,0.0,ad_a 8.2; ad_b 8.2; ad_a 3.3
+cur6-variants539,l-list-vo,shaka,v5.3.9,3,3,3,3,2,0,2,0,20.1,0.0,ad_a 8.2; ad_b 8.1; ad_a 3.8
+cur6-variants539,l-uri-lowts,shaka,v5.3.9,1,2,2,2,1,0,1,0,12.5,0.0,ad_a 7.9; ad_a 4.5
+cur6-variants539,l-uri-lowts,shaka,v5.3.9,2,2,2,2,1,0,1,0,11.3,0.0,ad_a 8.1; ad_a 3.2
+cur6-variants539,l-uri-lowts,shaka,v5.3.9,3,2,2,2,1,0,1,0,11.6,0.0,ad_a 8.3; ad_a 3.3
+cur6-variants539,l-uri-p05,shaka,v5.3.9,1,2,2,2,1,0,1,0,12.6,0.0,ad_a 8.0; ad_a 4.5
+cur6-variants539,l-uri-p05,shaka,v5.3.9,2,2,2,2,1,0,1,0,12.9,0.0,ad_a 8.0; ad_a 4.9
+cur6-variants539,l-uri-p05,shaka,v5.3.9,3,2,2,2,1,0,1,0,13.2,0.0,ad_a 8.2; ad_a 4.9
+cur6-variants539,l-uri-p15,shaka,v5.3.9,1,2,2,2,1,0,1,0,11.5,0.0,ad_a 8.0; ad_a 3.5
+cur6-variants539,l-uri-p15,shaka,v5.3.9,2,2,2,2,1,0,1,0,11.7,0.0,ad_a 8.0; ad_a 3.7
+cur6-variants539,l-uri-p15,shaka,v5.3.9,3,2,2,2,1,0,1,0,11.7,0.0,ad_a 7.9; ad_a 3.8
+cur6-variants539,l-uri-vo,shaka,v5.3.9,1,2,2,2,1,0,1,0,13.4,0.0,ad_a 8.2; ad_a 5.2
+cur6-variants539,l-uri-vo,shaka,v5.3.9,2,2,2,2,1,0,1,0,12.9,0.0,ad_a 8.0; ad_a 4.9
+cur6-variants539,l-uri-vo,shaka,v5.3.9,3,2,2,2,1,0,1,0,14.2,0.0,ad_a 8.1; ad_a 6.0
+cur6-variants539,l-uri-w10,shaka,v5.3.9,1,2,2,2,1,0,1,0,11.3,0.0,ad_a 7.9; ad_a 3.4
+cur6-variants539,l-uri-w10,shaka,v5.3.9,2,2,2,2,1,0,1,0,12.9,0.0,ad_a 8.0; ad_a 4.9
+cur6-variants539,l-uri-w10,shaka,v5.3.9,3,2,2,2,1,0,1,0,13.4,0.0,ad_a 8.3; ad_a 5.1
+cur6-variants539,l-uri-w22,shaka,v5.3.9,1,2,2,2,1,0,1,0,13.1,0.0,ad_a 8.0; ad_a 5.1
+cur6-variants539,l-uri-w22,shaka,v5.3.9,2,2,2,2,1,0,1,0,15.2,0.0,ad_a 8.1; ad_a 7.1
+cur6-variants539,l-uri-w22,shaka,v5.3.9,3,2,2,2,1,0,1,0,13.8,0.0,ad_a 8.3; ad_a 5.5
+cur6-variants539,v-asset404-vo,shaka,v5.3.9,1,1,1,0,0,1,0,0,0,0.0,
+cur6-variants539,v-asset404-vo,shaka,v5.3.9,2,1,1,0,0,1,0,0,0,0.0,
+cur6-variants539,v-asset404-vo,shaka,v5.3.9,3,1,1,0,0,1,0,0,0,0.0,
+cur6-variants539,v-resume-omit-22,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.0,0.0,ad_a 8.0
+cur6-variants539,v-resume-omit-22,shaka,v5.3.9,2,1,1,1,1,0,1,0,7.9,0.0,ad_a 7.9
+cur6-variants539,v-resume-omit-22,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.3,0.0,ad_a 8.3
+cur6-variants539,v-resume-omit-24,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.4,0.0,ad_a 8.4
+cur6-variants539,v-resume-omit-24,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.0,0.0,ad_a 8.0
+cur6-variants539,v-resume-omit-24,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur6-variants539,v-resume-omit-vo,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.0,0.0,ad_a 8.0
+cur6-variants539,v-resume-omit-vo,shaka,v5.3.9,2,1,1,1,1,0,1,0,7.8,0.0,ad_a 7.8
+cur6-variants539,v-resume-omit-vo,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.2,0.0,ad_a 8.2
+cur6-variants539,v-uri-vo,shaka,v5.3.9,1,1,1,1,1,0,1,0,7.7,0.0,ad_a 7.7
+cur6-variants539,v-uri-vo,shaka,v5.3.9,2,1,1,1,1,0,1,0,7.9,0.0,ad_a 7.9
+cur6-variants539,v-uri-vo,shaka,v5.3.9,3,1,1,1,1,0,1,0,7.7,0.0,ad_a 7.7

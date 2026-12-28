@@ -1,0 +1,5 @@
+check,case,player,version,n,passes,verdict
+ext_full_ad,ext-live,shaka,v5.4.0,3,3,pass
+no_blank,ext-live,shaka,v5.4.0,3,3,pass
+no_stall,ext-live,shaka,v5.4.0,3,3,pass
+plays,ext-live,shaka,v5.4.0,3,3,pass

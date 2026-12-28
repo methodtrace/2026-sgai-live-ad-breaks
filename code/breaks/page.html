@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000"><div style="position:relative;width:640px;height:360px"><video id="v" muted playsinline style="width:640px;height:360px"></video><div id="ad" style="position:absolute;inset:0"></div></div>
+<script>
+// Frames: every frame that a video element presents is decoded from its coded top row. [t ms, element, visible, program, frame]
+const q = new URLSearchParams(location.search), T = performance.now(), now = () => Math.round(performance.now() - T);
+window.F = []; window.E = []; const ev = (n, d) => E.push([now(), n, d || null]);
+const cv = document.createElement('canvas'); cv.width = 640; cv.height = 1; const cx = cv.getContext('2d', {willReadFrequently: true});
+function decode(el) { cx.drawImage(el, 0, 20 * el.videoHeight / 360, el.videoWidth, 1, 0, 0, 640, 1); const d = cx.getImageData(0, 0, 640, 1).data, b = []; for (let i = 0; i < 20; i++) b.push(d[(i * 32 + 16) * 4] > 128 ? 1 : 0);
+  if (b[0] !== 1 || b[1] !== 0) return [-1, 0]; const x = b.slice(2, 19); if (x.reduce((a, c) => a + c, 0) % 2 !== b[19]) return [-2, 0];
+  const n = a => a.reduce((s, c) => s * 2 + c, 0); return [n(x.slice(0, 3)), n(x.slice(3))]; }
+const seen = []; function watch(el) { const id = seen.push(el) - 1; const cb = () => { try { const s = getComputedStyle(el), r = el.getBoundingClientRect(); F.push([now(), id, el.isConnected && s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > 0 && r.width > 0 ? 1 : 0, ...decode(el)]); } catch (e) { ev('decode', String(e)); } el.requestVideoFrameCallback(cb); }; el.requestVideoFrameCallback(cb); }
+const v = document.getElementById('v'); watch(v);
+setInterval(() => document.querySelectorAll('video').forEach(el => { if (!seen.includes(el)) watch(el); }), 50);
+const load = s => new Promise((ok, no) => { const e = document.createElement('script'); e.src = s; e.onload = ok; e.onerror = no; document.head.appendChild(e); });
+(async () => {
+  const [name, opt] = q.get('p').split(':');
+  if (name === 'hlsjs') {
+    await load(`/pkg/${q.get('lib') || 'hls.js'}/dist/hls.js`);
+    const h = new Hls(Object.assign({enableInterstitialPlayback: true}, /^(sep|rec)$/.test(opt) ? {interstitialAppendInPlace: false} : {})); window.V = Hls.version;
+    Object.values(Hls.Events).forEach(n => { if (/nterstitial|ERROR|hlsError/.test(n)) h.on(n, (_, d) => ev(n, d && d.details ? {details: d.details, fatal: d.fatal} : {id: d && d.event && d.event.identifier, asset: d && d.asset && d.asset.identifier, inPlace: d && d.event && d.event.appendInPlace})); });
+    if (opt === 'rec') h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal && d.type === Hls.ErrorTypes.NETWORK_ERROR) { ev('recover'); setTimeout(() => h.startLoad(), 1000); } });      // hls.js stops after a fatal network error and leaves the next step to the page; this page starts loading again after 1 s
+    h.loadSource(q.get('src')); h.attachMedia(v);
+  } else if (name === 'dashjs') {          // stitched streams only: 5.3.0 has no Alternative MPD support
+    await load('/pkg/dashjs/dist/modern/umd/dash.all.min.js'); const p = dashjs.MediaPlayer().create(); window.V = p.getVersion();
+    p.on('error', e => ev('error', {code: e.error && e.error.code})); p.on('periodSwitchCompleted', e => ev('period', {id: e.toStreamInfo && e.toStreamInfo.id})); p.initialize(v, q.get('src'), true);
+  } else if (name === 'dashpr') {          // open pull request 4868 (Alternative MPD). It reads only the draft's @url, so its streams use attr=url
+    await load('/pkg/dashjs-pr4868/dash.all.min.js'); const p = dashjs.MediaPlayer().create(); window.V = 'pr4868-' + p.getVersion();
+    const av = document.createElement('video'); av.muted = true; av.playsInline = true; av.style.cssText = 'position:absolute;inset:0;width:640px;height:360px'; document.getElementById('ad').appendChild(av);
+    p.on('error', e => ev('error', {code: e.error && e.error.code})); ['play', 'ended', 'error'].forEach(n => av.addEventListener(n, () => ev('altvideo-' + n)));
+    p.initialize(v, q.get('src'), true); p.setAlternativeVideoElement(av);
+  } else if (/^vj10/.test(name)) {         // Video.js 10 media elements, default configuration
+    const tag = {'vj10-hlsjs': 'hlsjs-video', 'vj10-spf': 'hls-video', 'vj10-dash': 'dash-video'}[name]; await import(`/pkg/@videojs/cdn/media/${tag}.js`); window.V = 'videojs-10.10.0/' + tag;
+    const el = document.createElement(tag); el.setAttribute('muted', ''); el.setAttribute('autoplay', ''); v.autoplay = true; v.slot = 'media'; v.replaceWith(el); el.appendChild(v); document.querySelector('div').prepend(el); el.src = q.get('src');
+  } else {
+    await load('/pkg/shaka-player/dist/shaka-player.compiled.js'); shaka.polyfill.installAll(); window.V = shaka.Player.version;
+    const p = new shaka.Player(); await p.attach(v); const am = p.getAdManager(); am.setContainers(document.getElementById('ad'), null);
+    p.addEventListener('error', e => ev('error', {code: e.detail && e.detail.code}));
+    Object.keys(shaka.ads.Utils).filter(k => /^AD_(STARTED|PLAYING|COMPLETE|IMPRESSION|SKIPPED|ERROR)$|^AD_BREAK|^AD_CONTENT/.test(k)).forEach(k => am.addEventListener(shaka.ads.Utils[k], () => ev(k)));
+    await p.load(q.get('src'));
+  }
+  if (name === 'hlsjs' || name === 'shaka') v.play().catch(e => ev('play', String(e)));      // dash.js starts itself: an early play() hides the play event it needs to begin manifest updates
+})().catch(e => ev('fatal', String(e)));
+</script>

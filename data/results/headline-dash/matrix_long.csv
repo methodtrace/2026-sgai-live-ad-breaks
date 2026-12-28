@@ -1,0 +1,101 @@
+behavior,check,case,player,version,verdict,passes,n
+DASH live: Alternative MPD replace plays the pod,plays,d-sgai,Shaka,5.4.0,pass,3,3
+DASH live: Alternative MPD replace plays the pod,plays,d-sgai,Shaka,5.3.9,pass,3,3
+DASH live: Alternative MPD replace plays the pod,plays,d-sgai,Shaka,5.2.12,pass,3,3
+DASH live: Alternative MPD replace plays the pod,plays,d-sgai,dash.js PR #4868,pr4868-5.1.0,fail,0,3
+DASH live: no resolution before earliestResolutionTimeOffset (60 s),dash_resolve_window,d-sgai,Shaka,5.4.0,pass,3,3
+DASH live: no resolution before earliestResolutionTimeOffset (60 s),dash_resolve_window,d-sgai,Shaka,5.3.9,pass,3,3
+DASH live: no resolution before earliestResolutionTimeOffset (60 s),dash_resolve_window,d-sgai,Shaka,5.2.12,fail,0,3
+DASH live: no resolution before earliestResolutionTimeOffset (10 s),dash_resolve_window,d-resolve,Shaka,5.4.0,pass,3,3
+DASH live: no resolution before earliestResolutionTimeOffset (10 s),dash_resolve_window,d-resolve,Shaka,5.3.9,pass,3,3
+DASH live: no resolution before earliestResolutionTimeOffset (10 s),dash_resolve_window,d-resolve,Shaka,5.2.12,fail,0,3
+DASH live: imported ad MPDs not resolved before their Period starts,dash_imported_window,d-sgai,Shaka,5.4.0,fail,0,3
+DASH live: imported ad MPDs not resolved before their Period starts,dash_imported_window,d-sgai,Shaka,5.3.9,fail,0,3
+DASH live: imported ad MPDs not resolved before their Period starts,dash_imported_window,d-sgai,Shaka,5.2.12,fail,0,3
+DASH live: impression callback for every ad,dash_impressions,d-sgai,Shaka,5.4.0,pass,3,3
+DASH live: impression callback for every ad,dash_impressions,d-sgai,Shaka,5.3.9,pass,3,3
+DASH live: impression callback for every ad,dash_impressions,d-sgai,Shaka,5.2.12,fail,0,3
+DASH live: complete callback for every ad played to its end,dash_completes,d-sgai,Shaka,5.4.0,fail,0,3
+DASH live: complete callback for every ad played to its end,dash_completes,d-sgai,Shaka,5.3.9,fail,0,3
+DASH live: complete callback for every ad played to its end,dash_completes,d-sgai,Shaka,5.2.12,fail,0,3
+"DASH live: failed resolution, main content continues",dash_noad_continues,d-noad,Shaka,5.4.0,pass,3,3
+"DASH live: failed resolution, main content continues",dash_noad_continues,d-noad,Shaka,5.3.9,pass,3,3
+"DASH live: failed resolution, main content continues",dash_noad_continues,d-noad,Shaka,5.2.12,pass,3,3
+DASH live: joining during an active event presents the alternative,dash_join_executes,d-join,Shaka,5.4.0,pass,3,3
+DASH live: joining during an active event presents the alternative,dash_join_executes,d-join,Shaka,5.3.9,pass,3,3
+DASH live: joining during an active event presents the alternative,dash_join_executes,d-join,Shaka,5.2.12,pass,3,3
+DASH live: joining during an active event presents the alternative,dash_join_executes,d-join,dash.js PR #4868,pr4868-5.1.0,fail,0,3
+"DASH live: joining during an active event, the ad starts at its beginning",dash_starts_at_zero,d-join,Shaka,5.4.0,pass,3,3
+"DASH live: joining during an active event, the ad starts at its beginning",dash_starts_at_zero,d-join,Shaka,5.3.9,fail,0,3
+"DASH live: joining during an active event, the ad starts at its beginning",dash_starts_at_zero,d-join,Shaka,5.2.12,fail,0,3
+DASH static: Alternative MPD replace event with @uri (the standard's name) plays,plays,dv-uri,Shaka,5.4.0,pass,3,3
+DASH static: Alternative MPD replace event with @uri (the standard's name) plays,plays,dv-uri,Shaka,5.3.9,pass,3,3
+DASH static: Alternative MPD replace event with @uri (the standard's name) plays,plays,dv-uri,Shaka,5.2.12,pass,3,3
+DASH static: Alternative MPD replace event with @uri (the standard's name) plays,plays,dv-uri,dash.js PR #4868,pr4868-5.1.0,fail,0,3
+DASH static: Alternative MPD replace event with @url (draft-only name) plays,plays,dv-url,Shaka,5.4.0,pass,3,3
+DASH static: Alternative MPD replace event with @url (draft-only name) plays,plays,dv-url,Shaka,5.3.9,pass,3,3
+DASH static: Alternative MPD replace event with @url (draft-only name) plays,plays,dv-url,Shaka,5.2.12,pass,3,3
+DASH static: Alternative MPD replace event with @url (draft-only name) plays,plays,dv-url,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: replace, resumes at PRT + APDA (28 s)",resume_position,dv-uri,Shaka,5.4.0,pass,3,3
+"DASH static: replace, resumes at PRT + APDA (28 s)",resume_position,dv-uri,Shaka,5.3.9,pass,3,3
+"DASH static: replace, resumes at PRT + APDA (28 s)",resume_position,dv-uri,Shaka,5.2.12,pass,3,3
+DASH static: insert event plays,plays,dv-insert,Shaka,5.4.0,pass,3,3
+DASH static: insert event plays,plays,dv-insert,Shaka,5.3.9,pass,3,3
+DASH static: insert event plays,plays,dv-insert,Shaka,5.2.12,pass,3,3
+DASH static: insert event plays,plays,dv-insert,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: insert, main resumes at PRTA (20 s)",resume_position,dv-insert,Shaka,5.4.0,pass,3,3
+"DASH static: insert, main resumes at PRTA (20 s)",resume_position,dv-insert,Shaka,5.3.9,pass,3,3
+"DASH static: insert, main resumes at PRTA (20 s)",resume_position,dv-insert,Shaka,5.2.12,pass,3,3
+"DASH static: insert, main resumes at PRTA (20 s)",resume_position,dv-insert,dash.js PR #4868,pr4868-5.1.0,fail,0,3
+DASH static: maxDuration 12 s ends a 32 s alternative presentation,dash_max_duration,dv-maxdur,Shaka,5.4.0,fail,0,3
+DASH static: maxDuration 12 s ends a 32 s alternative presentation,dash_max_duration,dv-maxdur,Shaka,5.3.9,fail,0,3
+DASH static: maxDuration 12 s ends a 32 s alternative presentation,dash_max_duration,dv-maxdur,Shaka,5.2.12,pass,3,3
+DASH static: maxDuration 12 s ends a 32 s alternative presentation,dash_max_duration,dv-maxdur,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: maxDuration 12 s, resumes at 32 s",resume_position,dv-maxdur,Shaka,5.4.0,fail,0,3
+"DASH static: maxDuration 12 s, resumes at 32 s",resume_position,dv-maxdur,Shaka,5.3.9,fail,0,3
+"DASH static: maxDuration 12 s, resumes at 32 s",resume_position,dv-maxdur,Shaka,5.2.12,fail,0,3
+"DASH static: maxDuration 12 s, resumes at 32 s",resume_position,dv-maxdur,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: returnOffset 4 s, the 8 s alternative presentation plays in full",plays,dv-return,Shaka,5.4.0,fail,0,3
+"DASH static: returnOffset 4 s, the 8 s alternative presentation plays in full",plays,dv-return,Shaka,5.3.9,fail,0,3
+"DASH static: returnOffset 4 s, the 8 s alternative presentation plays in full",plays,dv-return,Shaka,5.2.12,pass,3,3
+"DASH static: returnOffset 4 s, the 8 s alternative presentation plays in full",plays,dv-return,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: returnOffset 4 s, resumes at PRT + 4 s",resume_position,dv-return,Shaka,5.4.0,pass,3,3
+"DASH static: returnOffset 4 s, resumes at PRT + 4 s",resume_position,dv-return,Shaka,5.3.9,pass,3,3
+"DASH static: returnOffset 4 s, resumes at PRT + 4 s",resume_position,dv-return,Shaka,5.2.12,pass,3,3
+"DASH static: returnOffset 4 s, resumes at PRT + 4 s",resume_position,dv-return,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: maxDuration 0, event not executed",dash_max_duration_zero,dv-zero,Shaka,5.4.0,fail,0,3
+"DASH static: maxDuration 0, event not executed",dash_max_duration_zero,dv-zero,Shaka,5.3.9,fail,0,3
+"DASH static: maxDuration 0, event not executed",dash_max_duration_zero,dv-zero,Shaka,5.2.12,fail,0,3
+"DASH static: maxDuration 0, event not executed",dash_max_duration_zero,dv-zero,dash.js PR #4868,pr4868-5.1.0,fail,0,3
+"DASH static: executeOnce, not executed again after seeking back",dash_execute_once,dv-once,Shaka,5.4.0,pass,3,3
+"DASH static: executeOnce, not executed again after seeking back",dash_execute_once,dv-once,Shaka,5.3.9,fail,0,3
+"DASH static: executeOnce, not executed again after seeking back",dash_execute_once,dv-once,Shaka,5.2.12,fail,0,3
+"DASH static: executeOnce, not executed again after seeking back",dash_execute_once,dv-once,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: without executeOnce, executed again after seeking back",dash_replay,dv-replay,Shaka,5.4.0,pass,3,3
+"DASH static: without executeOnce, executed again after seeking back",dash_replay,dv-replay,Shaka,5.3.9,pass,3,3
+"DASH static: without executeOnce, executed again after seeking back",dash_replay,dv-replay,Shaka,5.2.12,pass,3,3
+"DASH static: without executeOnce, executed again after seeking back",dash_replay,dv-replay,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: noJump, seeking across executes the event first",dash_nojump,dv-nojump,Shaka,5.4.0,pass,3,3
+"DASH static: noJump, seeking across executes the event first",dash_nojump,dv-nojump,Shaka,5.3.9,pass,3,3
+"DASH static: noJump, seeking across executes the event first",dash_nojump,dv-nojump,Shaka,5.2.12,pass,3,3
+"DASH static: noJump, seeking across executes the event first",dash_nojump,dv-nojump,dash.js PR #4868,pr4868-5.1.0,fail,0,3
+"DASH static: noJump, after the forced execution main resumes at PRT + APDA (28 s)",resume_position,dv-nojump,Shaka,5.4.0,pass,3,3
+"DASH static: noJump, after the forced execution main resumes at PRT + APDA (28 s)",resume_position,dv-nojump,Shaka,5.3.9,pass,3,3
+"DASH static: noJump, after the forced execution main resumes at PRT + APDA (28 s)",resume_position,dv-nojump,Shaka,5.2.12,pass,3,3
+"DASH static: noJump, after the forced execution main resumes at PRT + APDA (28 s)",resume_position,dv-nojump,dash.js PR #4868,pr4868-5.1.0,pass,2,2
+DASH static: seeking past the active interval without noJump does not execute the event,dash_seekover_skips,dv-seekover,Shaka,5.4.0,pass,3,3
+DASH static: seeking past the active interval without noJump does not execute the event,dash_seekover_skips,dv-seekover,Shaka,5.3.9,pass,3,3
+DASH static: seeking past the active interval without noJump does not execute the event,dash_seekover_skips,dv-seekover,Shaka,5.2.12,pass,3,3
+DASH static: seeking past the active interval without noJump does not execute the event,dash_seekover_skips,dv-seekover,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: executed late at 23 s, clip ends the ad at PRT + maxDuration",dash_late_clip,dv-late,Shaka,5.4.0,pass,3,3
+"DASH static: executed late at 23 s, clip ends the ad at PRT + maxDuration",dash_late_clip,dv-late,Shaka,5.3.9,pass,3,3
+"DASH static: executed late at 23 s, clip ends the ad at PRT + maxDuration",dash_late_clip,dv-late,Shaka,5.2.12,fail,0,3
+"DASH static: executed late at 23 s, clip ends the ad at PRT + maxDuration",dash_late_clip,dv-late,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: executed late at 23 s, the ad starts at its beginning",dash_starts_at_zero,dv-late,Shaka,5.4.0,pass,3,3
+"DASH static: executed late at 23 s, the ad starts at its beginning",dash_starts_at_zero,dv-late,Shaka,5.3.9,fail,0,3
+"DASH static: executed late at 23 s, the ad starts at its beginning",dash_starts_at_zero,dv-late,Shaka,5.2.12,fail,0,3
+"DASH static: executed late at 23 s, the ad starts at its beginning",dash_starts_at_zero,dv-late,dash.js PR #4868,pr4868-5.1.0,pass,3,3
+"DASH static: executed late, resumes at 25 s (Table 57; Table 62 gives 28 s)",resume_position,dv-late,Shaka,5.4.0,fail,0,3
+"DASH static: executed late, resumes at 25 s (Table 57; Table 62 gives 28 s)",resume_position,dv-late,Shaka,5.3.9,fail,0,3
+"DASH static: executed late, resumes at 25 s (Table 57; Table 62 gives 28 s)",resume_position,dv-late,Shaka,5.2.12,fail,0,3
+"DASH static: executed late, resumes at 25 s (Table 57; Table 62 gives 28 s)",resume_position,dv-late,dash.js PR #4868,pr4868-5.1.0,fail,0,3

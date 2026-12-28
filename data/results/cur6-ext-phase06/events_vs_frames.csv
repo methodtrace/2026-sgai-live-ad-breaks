@@ -1,0 +1,4 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur6-ext-phase06,ext-live,shaka,v5.4.0,1,5,5,5,4,0,3,1,40.0,0.0,ad_a 8.7; ad_a 10.3; ad_a 10.2; ad_a 10.2; ad_a 0.5
+cur6-ext-phase06,ext-live,shaka,v5.4.0,2,5,5,5,4,0,3,1,40.4,0.0,ad_a 8.7; ad_a 10.3; ad_a 10.1; ad_a 10.2; ad_a 1.1
+cur6-ext-phase06,ext-live,shaka,v5.4.0,3,5,5,5,4,0,3,1,40.0,0.0,ad_a 8.7; ad_a 10.2; ad_a 10.2; ad_a 10.3; ad_a 0.5

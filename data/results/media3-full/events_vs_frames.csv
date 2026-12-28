@@ -1,0 +1,106 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+media3-full,d-none,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,d-none,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,d-none,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,d-sgai,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,d-sgai,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,d-sgai,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,dv-uri,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,dv-uri,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,dv-uri,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,dv-url,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,dv-url,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,dv-url,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,l-join,media3,1.11.1,1,3,,,2,0,2,0,19.5,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.4
+media3-full,l-join,media3,1.11.1,2,3,,,2,0,2,0,21.6,0.0,ad_a 8.1; ad_b 8.1; ad_a 5.3
+media3-full,l-join,media3,1.11.1,3,3,,,2,0,2,0,21.5,0.0,ad_a 8.2; ad_b 8.1; ad_a 5.1
+media3-full,l-list,media3,1.11.1,1,3,,,2,0,2,0,19.5,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.3
+media3-full,l-list,media3,1.11.1,2,3,,,2,0,2,0,19.6,0.0,ad_a 8.1; ad_b 8.2; ad_a 3.4
+media3-full,l-list,media3,1.11.1,3,3,,,2,0,2,0,19.5,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.3
+media3-full,l-none,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,l-none,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,l-none,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,l-pre,media3,1.11.1,1,3,,,3,0,3,0,24.8,0.0,ad_a 8.1; ad_a 8.6; ad_a 8.1
+media3-full,l-pre,media3,1.11.1,2,3,,,3,0,3,0,25.3,0.0,ad_a 8.6; ad_a 8.6; ad_a 8.1
+media3-full,l-pre,media3,1.11.1,3,3,,,3,0,3,0,24.8,0.0,ad_a 8.1; ad_a 8.6; ad_a 8.1
+media3-full,l-preload,media3,1.11.1,1,3,,,2,0,2,0,19.7,0.0,ad_a 8.2; ad_b 8.1; ad_a 3.4
+media3-full,l-preload,media3,1.11.1,2,3,,,2,0,2,0,19.6,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.4
+media3-full,l-preload,media3,1.11.1,3,3,,,2,0,2,0,19.8,0.0,ad_a 8.2; ad_b 8.2; ad_a 3.5
+media3-full,l-uri,media3,1.11.1,1,2,,,1,0,1,0,11.6,0.0,ad_a 8.1; ad_a 3.4
+media3-full,l-uri,media3,1.11.1,2,2,,,1,0,1,0,11.5,0.0,ad_a 8.1; ad_a 3.3
+media3-full,l-uri,media3,1.11.1,3,2,,,1,0,1,0,11.6,0.0,ad_a 8.1; ad_a 3.5
+media3-full,v-ad-noaudio,media3,1.11.1,1,1,,,1,0,1,0,7.7,0.0,ad_vo 7.7
+media3-full,v-ad-noaudio,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_vo 8.1
+media3-full,v-ad-noaudio,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_vo 8.1
+media3-full,v-asset404,media3,1.11.1,1,0,,,0,1,0,0,0,0.0,
+media3-full,v-asset404,media3,1.11.1,2,0,,,0,1,0,0,0,0.0,
+media3-full,v-asset404,media3,1.11.1,3,0,,,0,1,0,0,0,0.0,
+media3-full,v-empty,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,v-empty,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,v-empty,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,v-hd,media3,1.11.1,1,1,,,1,0,1,0,7.6,0.0,ad_hd 7.6
+media3-full,v-hd,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_hd 8.1
+media3-full,v-hd,media3,1.11.1,3,1,,,1,0,1,0,7.6,0.0,ad_hd 7.6
+media3-full,v-item404,media3,1.11.1,1,1,,,1,1,1,0,7.6,0.0,ad_b 7.6
+media3-full,v-item404,media3,1.11.1,2,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+media3-full,v-item404,media3,1.11.1,3,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+media3-full,v-jump-again,media3,1.11.1,1,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-jump-again,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-jump-again,media3,1.11.1,3,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-jump,media3,1.11.1,1,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-jump,media3,1.11.1,2,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-jump,media3,1.11.1,3,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-limit,media3,1.11.1,1,1,,,1,0,0,1,11.7,0.0,ad_long 11.7
+media3-full,v-limit,media3,1.11.1,2,1,,,1,0,0,1,11.7,0.0,ad_long 11.7
+media3-full,v-limit,media3,1.11.1,3,1,,,1,0,0,1,11.6,0.0,ad_long 11.6
+media3-full,v-list,media3,1.11.1,1,2,,,2,0,2,0,15.6,0.0,ad_a 8.1; ad_b 7.6
+media3-full,v-list,media3,1.11.1,2,2,,,2,0,2,0,15.7,0.0,ad_a 8.1; ad_b 7.6
+media3-full,v-list,media3,1.11.1,3,2,,,2,0,2,0,15.7,0.0,ad_a 7.6; ad_b 8.1
+media3-full,v-list404,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,v-list404,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,v-list404,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,v-mid,media3,1.11.1,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-mid,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-mid,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-none,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-full,v-none,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-full,v-none,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-full,v-once,media3,1.11.1,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-once,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-once,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-pod,media3,1.11.1,1,4,,,4,0,4,0,32.4,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1
+media3-full,v-pod,media3,1.11.1,2,4,,,4,0,4,0,32.4,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1
+media3-full,v-pod,media3,1.11.1,3,4,,,4,0,4,0,32.8,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.6; ad_b 8.1
+media3-full,v-post,media3,1.11.1,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-post,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-post,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-pre,media3,1.11.1,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-pre,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-pre,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-replay,media3,1.11.1,1,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-replay,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-replay,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-resume-omit,media3,1.11.1,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-resume-omit,media3,1.11.1,2,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-resume-omit,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-resume-pos,media3,1.11.1,1,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-resume-pos,media3,1.11.1,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-resume-pos,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-seekinto,media3,1.11.1,1,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-seekinto,media3,1.11.1,2,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-seekinto,media3,1.11.1,3,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-seekover,media3,1.11.1,1,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-seekover,media3,1.11.1,2,2,,,1,0,1,0,8.2,0.0,ad_a 8.2
+media3-full,v-seekover,media3,1.11.1,3,2,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-seg404,media3,1.11.1,1,1,,,0,1,0,1,1.5,22.7,ad_a 1.5
+media3-full,v-seg404,media3,1.11.1,2,1,,,0,1,0,1,2.0,22.3,ad_a 2.0
+media3-full,v-seg404,media3,1.11.1,3,1,,,0,1,0,1,2.0,22.3,ad_a 2.0
+media3-full,v-snap,media3,1.11.1,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-snap,media3,1.11.1,2,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-snap,media3,1.11.1,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+media3-full,v-two,media3,1.11.1,1,2,,,2,0,2,0,15.7,0.0,ad_a 7.6; ad_b 8.2
+media3-full,v-two,media3,1.11.1,2,2,,,2,0,2,0,15.7,0.0,ad_a 8.1; ad_b 7.6
+media3-full,v-two,media3,1.11.1,3,2,,,2,0,2,0,15.7,0.0,ad_a 7.6; ad_b 8.1
+media3-full,v-uri,media3,1.11.1,1,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+media3-full,v-uri,media3,1.11.1,2,1,,,1,0,1,0,7.7,0.0,ad_a 7.7
+media3-full,v-uri,media3,1.11.1,3,1,,,1,0,1,0,7.6,0.0,ad_a 7.6

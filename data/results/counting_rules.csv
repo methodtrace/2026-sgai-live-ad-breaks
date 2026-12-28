@@ -1,0 +1,91 @@
+set,player,rule,true_count,counted,over,under
+plan,hlsjs,start,81,105,24,0
+plan,hlsjs,start+position,81,81,0,0
+plan,hlsjs,complete,72,87,15,0
+plan,hlsjs,+length,72,69,0,3
+plan,hlsjs,+no error,72,87,15,0
+plan,hlsjs,+both,72,69,0,3
+plan,hlsjs-noinplace,start,111,120,9,0
+plan,hlsjs-noinplace,start+position,111,111,0,0
+plan,hlsjs-noinplace,complete,90,96,6,0
+plan,hlsjs-noinplace,+length,90,90,0,0
+plan,hlsjs-noinplace,+no error,90,96,6,0
+plan,hlsjs-noinplace,+both,90,90,0,0
+plan,shaka,start,114,123,9,0
+plan,shaka,start+position,114,114,0,0
+plan,shaka,complete,93,102,9,0
+plan,shaka,+length,93,93,0,0
+plan,shaka,+no error,93,102,9,0
+plan,shaka,+both,93,93,0,0
+plan,media3,start,119,128,9,0
+plan,media3,start+position,119,119,0,0
+plan,media3,complete,101,104,3,0
+plan,media3,+length,101,101,0,0
+plan,media3,+no error,101,104,3,0
+plan,media3,+both,101,101,0,0
+proxy-late,hlsjs-noinplace,start,12,12,0,0
+proxy-late,hlsjs-noinplace,start+position,12,12,0,0
+proxy-late,hlsjs-noinplace,complete,12,12,0,0
+proxy-late,hlsjs-noinplace,+length,12,12,0,0
+proxy-late,hlsjs-noinplace,+no error,12,12,0,0
+proxy-late,hlsjs-noinplace,+both,12,12,0,0
+proxy-late,hlsjs,start,12,12,0,0
+proxy-late,hlsjs,start+position,12,12,0,0
+proxy-late,hlsjs,complete,0,12,12,0
+proxy-late,hlsjs,+length,0,12,12,0
+proxy-late,hlsjs,+no error,0,1,1,0
+proxy-late,hlsjs,+both,0,1,1,0
+proxy-late,shaka,start,15,15,0,0
+proxy-late,shaka,start+position,15,15,0,0
+proxy-late,shaka,complete,15,15,0,0
+proxy-late,shaka,+length,15,15,0,0
+proxy-late,shaka,+no error,15,15,0,0
+proxy-late,shaka,+both,15,15,0,0
+proxy-early,hlsjs-noinplace,start,12,12,0,0
+proxy-early,hlsjs-noinplace,start+position,12,12,0,0
+proxy-early,hlsjs-noinplace,complete,12,12,0,0
+proxy-early,hlsjs-noinplace,+length,12,12,0,0
+proxy-early,hlsjs-noinplace,+no error,12,12,0,0
+proxy-early,hlsjs-noinplace,+both,12,12,0,0
+proxy-early,hlsjs,start,12,12,0,0
+proxy-early,hlsjs,start+position,12,12,0,0
+proxy-early,hlsjs,complete,12,12,0,0
+proxy-early,hlsjs,+length,12,12,0,0
+proxy-early,hlsjs,+no error,12,12,0,0
+proxy-early,hlsjs,+both,12,12,0,0
+proxy-early,shaka,start,12,12,0,0
+proxy-early,shaka,start+position,12,12,0,0
+proxy-early,shaka,complete,9,12,3,0
+proxy-early,shaka,+length,9,9,0,0
+proxy-early,shaka,+no error,9,12,3,0
+proxy-early,shaka,+both,9,9,0,0
+proxy-boundary,hlsjs-noinplace,start,15,15,0,0
+proxy-boundary,hlsjs-noinplace,start+position,15,15,0,0
+proxy-boundary,hlsjs-noinplace,complete,9,12,3,0
+proxy-boundary,hlsjs-noinplace,+length,9,9,0,0
+proxy-boundary,hlsjs-noinplace,+no error,9,12,3,0
+proxy-boundary,hlsjs-noinplace,+both,9,9,0,0
+proxy-boundary,hlsjs,start,12,12,0,0
+proxy-boundary,hlsjs,start+position,12,12,0,0
+proxy-boundary,hlsjs,complete,2,11,9,0
+proxy-boundary,hlsjs,+length,2,8,6,0
+proxy-boundary,hlsjs,+no error,2,9,7,0
+proxy-boundary,hlsjs,+both,2,6,4,0
+proxy-boundary,shaka,start,15,15,0,0
+proxy-boundary,shaka,start+position,15,15,0,0
+proxy-boundary,shaka,complete,9,12,3,0
+proxy-boundary,shaka,+length,9,9,0,0
+proxy-boundary,shaka,+no error,9,12,3,0
+proxy-boundary,shaka,+both,9,9,0,0
+phase,hlsjs,start,6,9,3,0
+phase,hlsjs,start+position,6,6,0,0
+phase,hlsjs,complete,3,6,3,0
+phase,hlsjs,+length,3,3,0,0
+phase,hlsjs,+no error,3,6,3,0
+phase,hlsjs,+both,3,3,0,0
+late,hlsjs,start,4,4,0,0
+late,hlsjs,start+position,4,4,0,0
+late,hlsjs,complete,0,2,2,0
+late,hlsjs,+length,0,2,2,0
+late,hlsjs,+no error,0,2,2,0
+late,hlsjs,+both,0,2,2,0

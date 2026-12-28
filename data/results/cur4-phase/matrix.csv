@@ -1,0 +1,10 @@
+check,case,player,version,n,passes,verdict
+live_resume,l-uri-p05,hlsjs,1.7.5,3,0,fail
+no_blank,l-uri-p05,hlsjs,1.7.5,3,3,pass
+no_blank,l-uri-p15,hlsjs,1.7.5,3,0,fail
+no_stall,l-uri-p05,hlsjs,1.7.5,3,3,pass
+no_stall,l-uri-p15,hlsjs,1.7.5,3,0,fail
+primary_id_interstitial,l-uri-p05,hlsjs,1.7.5,3,3,pass
+primary_id_interstitial,l-uri-p15,hlsjs,1.7.5,3,3,pass
+primary_id_primary,l-uri-p05,hlsjs,1.7.5,3,0,fail
+primary_id_primary,l-uri-p15,hlsjs,1.7.5,3,0,fail

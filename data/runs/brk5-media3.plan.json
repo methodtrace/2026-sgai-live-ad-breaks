@@ -1,0 +1,482 @@
+[
+{
+"id": "decision-5s-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-dash-stitched-media3-r1",
+"player": "media3",
+"proto": "dash",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-dash-stitched-media3-r1",
+"player": "media3",
+"proto": "dash",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-dash-stitched-media3-r1",
+"player": "media3",
+"proto": "dash",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-empty-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=empty,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-empty-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=empty,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-dash-stitched-media3-r1",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-dash-stitched-media3-r1",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-hls-guided-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-hls-stitched-media3-r1",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-dash-stitched-media3-r1",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-dash-stitched-media3-r2",
+"player": "media3",
+"proto": "dash",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-dash-stitched-media3-r2",
+"player": "media3",
+"proto": "dash",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-dash-stitched-media3-r2",
+"player": "media3",
+"proto": "dash",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-empty-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=empty,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-empty-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=empty,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-dash-stitched-media3-r2",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-dash-stitched-media3-r2",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-hls-guided-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-hls-stitched-media3-r2",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-dash-stitched-media3-r2",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-5s-dash-stitched-media3-r3",
+"player": "media3",
+"proto": "dash",
+"spec": "delay=5,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-30s-dash-stitched-media3-r3",
+"player": "media3",
+"proto": "dash",
+"spec": "delay=30,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-error-dash-stitched-media3-r3",
+"player": "media3",
+"proto": "dash",
+"spec": "fail=error,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-empty-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=empty,form=list1,lead=10,win=60,ad=ad_a,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "decision-empty-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "fail=empty,form=list1,lead=10,win=60,ad=ad_a,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-start-8s-dash-stitched-media3-r3",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=8,dropat=2,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-5s-dash-stitched-media3-r3",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=5,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-hls-guided-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-hls-stitched-media3-r3",
+"player": "media3",
+"proto": "hls",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+},
+{
+"id": "drop-mid-15s-dash-stitched-media3-r3",
+"player": "media3",
+"proto": "dash",
+"spec": "drop=15,dropat=16,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125,
+"predicted_lost": null
+}
+]

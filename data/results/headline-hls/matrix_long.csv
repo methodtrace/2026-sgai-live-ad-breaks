@@ -1,0 +1,308 @@
+behavior,check,case,player,version,verdict,passes,n
+HLS VOD: X-ASSET-URI plays,plays,v-uri,hls.js,1.7.5,pass,3,3
+HLS VOD: X-ASSET-URI plays,plays,v-uri,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: X-ASSET-URI plays,plays,v-uri,hls.js,1.7.3,pass,3,3
+HLS VOD: X-ASSET-URI plays,plays,v-uri,Shaka,5.4.0,pass,3,3
+HLS VOD: X-ASSET-URI plays,plays,v-uri,Shaka,5.3.9,pass,3,3
+HLS VOD: X-ASSET-URI plays,plays,v-uri,Media3,1.11.1,pass,3,3
+HLS VOD: X-RESUME-OFFSET=0 resumes at START-DATE,resume_position,v-uri,hls.js,1.7.5,pass,3,3
+HLS VOD: X-RESUME-OFFSET=0 resumes at START-DATE,resume_position,v-uri,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: X-RESUME-OFFSET=0 resumes at START-DATE,resume_position,v-uri,hls.js,1.7.3,pass,3,3
+HLS VOD: X-RESUME-OFFSET=0 resumes at START-DATE,resume_position,v-uri,Shaka,5.4.0,pass,3,3
+HLS VOD: X-RESUME-OFFSET=0 resumes at START-DATE,resume_position,v-uri,Shaka,5.3.9,pass,3,3
+HLS VOD: X-RESUME-OFFSET=0 resumes at START-DATE,resume_position,v-uri,Media3,1.11.1,pass,3,3
+HLS VOD: X-ASSET-LIST plays,plays,v-list,hls.js,1.7.5,pass,3,3
+HLS VOD: X-ASSET-LIST plays,plays,v-list,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: X-ASSET-LIST plays,plays,v-list,hls.js,1.7.3,pass,3,3
+HLS VOD: X-ASSET-LIST plays,plays,v-list,Shaka,5.4.0,pass,3,3
+HLS VOD: X-ASSET-LIST plays,plays,v-list,Shaka,5.3.9,pass,3,3
+HLS VOD: X-ASSET-LIST plays,plays,v-list,Media3,1.11.1,pass,3,3
+HLS VOD: asset-list items in array order,list_order,v-list,hls.js,1.7.5,pass,3,3
+HLS VOD: asset-list items in array order,list_order,v-list,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: asset-list items in array order,list_order,v-list,hls.js,1.7.3,pass,3,3
+HLS VOD: asset-list items in array order,list_order,v-list,Shaka,5.4.0,pass,3,3
+HLS VOD: asset-list items in array order,list_order,v-list,Shaka,5.3.9,pass,3,3
+HLS VOD: asset-list items in array order,list_order,v-list,Media3,1.11.1,pass,3,3
+HLS VOD: asset list loaded after primary buffered to START-DATE,load_after_buffer,v-list,hls.js,1.7.5,pass,3,3
+HLS VOD: asset list loaded after primary buffered to START-DATE,load_after_buffer,v-list,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: asset list loaded after primary buffered to START-DATE,load_after_buffer,v-list,hls.js,1.7.3,pass,3,3
+HLS VOD: asset list loaded after primary buffered to START-DATE,load_after_buffer,v-list,Shaka,5.4.0,pass,3,3
+HLS VOD: asset list loaded after primary buffered to START-DATE,load_after_buffer,v-list,Shaka,5.3.9,pass,3,3
+HLS VOD: asset list loaded after primary buffered to START-DATE,load_after_buffer,v-list,Media3,1.11.1,pass,3,3
+HLS VOD: asset loaded after primary buffered to START-DATE,load_after_buffer,v-uri,hls.js,1.7.5,pass,3,3
+HLS VOD: asset loaded after primary buffered to START-DATE,load_after_buffer,v-uri,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: asset loaded after primary buffered to START-DATE,load_after_buffer,v-uri,hls.js,1.7.3,pass,3,3
+HLS VOD: asset loaded after primary buffered to START-DATE,load_after_buffer,v-uri,Shaka,5.4.0,pass,3,3
+HLS VOD: asset loaded after primary buffered to START-DATE,load_after_buffer,v-uri,Shaka,5.3.9,pass,3,3
+HLS VOD: asset loaded after primary buffered to START-DATE,load_after_buffer,v-uri,Media3,1.11.1,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, interstitial plays",plays,v-resume-omit,hls.js,1.7.5,fail,0,3
+"HLS VOD: X-RESUME-OFFSET absent, interstitial plays",plays,v-resume-omit,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, interstitial plays",plays,v-resume-omit,hls.js,1.7.3,fail,0,3
+"HLS VOD: X-RESUME-OFFSET absent, interstitial plays",plays,v-resume-omit,Shaka,5.4.0,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, interstitial plays",plays,v-resume-omit,Shaka,5.3.9,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, interstitial plays",plays,v-resume-omit,Media3,1.11.1,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, resumes at START-DATE + duration",resume_position,v-resume-omit,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, resumes at START-DATE + duration",resume_position,v-resume-omit,Shaka,5.4.0,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, resumes at START-DATE + duration",resume_position,v-resume-omit,Shaka,5.3.9,pass,3,3
+"HLS VOD: X-RESUME-OFFSET absent, resumes at START-DATE + duration",resume_position,v-resume-omit,Media3,1.11.1,pass,3,3
+HLS VOD: X-RESUME-OFFSET=10 resumes at START-DATE + 10 s,resume_position,v-resume-pos,hls.js,1.7.5,pass,3,3
+HLS VOD: X-RESUME-OFFSET=10 resumes at START-DATE + 10 s,resume_position,v-resume-pos,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: X-RESUME-OFFSET=10 resumes at START-DATE + 10 s,resume_position,v-resume-pos,hls.js,1.7.3,pass,3,3
+HLS VOD: X-RESUME-OFFSET=10 resumes at START-DATE + 10 s,resume_position,v-resume-pos,Shaka,5.4.0,pass,3,3
+HLS VOD: X-RESUME-OFFSET=10 resumes at START-DATE + 10 s,resume_position,v-resume-pos,Shaka,5.3.9,pass,3,3
+HLS VOD: X-RESUME-OFFSET=10 resumes at START-DATE + 10 s,resume_position,v-resume-pos,Media3,1.11.1,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT ends the interstitial,playout_limit,v-limit,hls.js,1.7.5,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT ends the interstitial,playout_limit,v-limit,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT ends the interstitial,playout_limit,v-limit,hls.js,1.7.3,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT ends the interstitial,playout_limit,v-limit,Shaka,5.4.0,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT ends the interstitial,playout_limit,v-limit,Shaka,5.3.9,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT ends the interstitial,playout_limit,v-limit,Media3,1.11.1,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT below duration sets the resumption point,resume_position,v-limit,hls.js,1.7.5,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT below duration sets the resumption point,resume_position,v-limit,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT below duration sets the resumption point,resume_position,v-limit,hls.js,1.7.3,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT below duration sets the resumption point,resume_position,v-limit,Shaka,5.4.0,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT below duration sets the resumption point,resume_position,v-limit,Shaka,5.3.9,pass,3,3
+HLS VOD: X-PLAYOUT-LIMIT below duration sets the resumption point,resume_position,v-limit,Media3,1.11.1,pass,3,3
+HLS VOD: START-DATE off a segment boundary is honored,entry_at_start,v-mid,hls.js,1.7.5,pass,3,3
+HLS VOD: START-DATE off a segment boundary is honored,entry_at_start,v-mid,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: START-DATE off a segment boundary is honored,entry_at_start,v-mid,hls.js,1.7.3,pass,3,3
+HLS VOD: START-DATE off a segment boundary is honored,entry_at_start,v-mid,Shaka,5.4.0,pass,3,3
+HLS VOD: START-DATE off a segment boundary is honored,entry_at_start,v-mid,Shaka,5.3.9,pass,3,3
+HLS VOD: START-DATE off a segment boundary is honored,entry_at_start,v-mid,Media3,1.11.1,pass,3,3
+"HLS VOD: X-SNAP=OUT,IN transitions at the nearest segment boundary",snap,v-snap,hls.js,1.7.5,pass,3,3
+"HLS VOD: X-SNAP=OUT,IN transitions at the nearest segment boundary",snap,v-snap,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: X-SNAP=OUT,IN transitions at the nearest segment boundary",snap,v-snap,hls.js,1.7.3,pass,3,3
+"HLS VOD: X-SNAP=OUT,IN transitions at the nearest segment boundary",snap,v-snap,Shaka,5.4.0,fail,0,3
+"HLS VOD: X-SNAP=OUT,IN transitions at the nearest segment boundary",snap,v-snap,Shaka,5.3.9,fail,0,3
+"HLS VOD: X-SNAP=OUT,IN transitions at the nearest segment boundary",snap,v-snap,Media3,1.11.1,pass,3,3
+HLS VOD: same-time interstitials in tag order,tag_order,v-two,hls.js,1.7.5,pass,3,3
+HLS VOD: same-time interstitials in tag order,tag_order,v-two,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: same-time interstitials in tag order,tag_order,v-two,hls.js,1.7.3,pass,3,3
+HLS VOD: same-time interstitials in tag order,tag_order,v-two,Shaka,5.4.0,pass,3,3
+HLS VOD: same-time interstitials in tag order,tag_order,v-two,Shaka,5.3.9,pass,3,3
+HLS VOD: same-time interstitials in tag order,tag_order,v-two,Media3,1.11.1,pass,3,3
+HLS VOD: CUE=PRE before primary,cue_pre,v-pre,hls.js,1.7.5,pass,3,3
+HLS VOD: CUE=PRE before primary,cue_pre,v-pre,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: CUE=PRE before primary,cue_pre,v-pre,hls.js,1.7.3,pass,3,3
+HLS VOD: CUE=PRE before primary,cue_pre,v-pre,Shaka,5.4.0,pass,3,3
+HLS VOD: CUE=PRE before primary,cue_pre,v-pre,Shaka,5.3.9,pass,3,3
+HLS VOD: CUE=PRE before primary,cue_pre,v-pre,Media3,1.11.1,pass,3,3
+HLS VOD: CUE=POST after primary ends,cue_post,v-post,hls.js,1.7.5,fail,0,3
+HLS VOD: CUE=POST after primary ends,cue_post,v-post,"hls.js, append in place off,",1.7.5,fail,0,3
+HLS VOD: CUE=POST after primary ends,cue_post,v-post,hls.js,1.7.3,fail,0,3
+HLS VOD: CUE=POST after primary ends,cue_post,v-post,Shaka,5.4.0,pass,3,3
+HLS VOD: CUE=POST after primary ends,cue_post,v-post,Shaka,5.3.9,pass,3,3
+HLS VOD: CUE=POST after primary ends,cue_post,v-post,Media3,1.11.1,pass,3,3
+HLS VOD: CUE=ONCE not replayed after seeking back,cue_once,v-once,hls.js,1.7.5,pass,3,3
+HLS VOD: CUE=ONCE not replayed after seeking back,cue_once,v-once,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: CUE=ONCE not replayed after seeking back,cue_once,v-once,hls.js,1.7.3,pass,3,3
+HLS VOD: CUE=ONCE not replayed after seeking back,cue_once,v-once,Shaka,5.4.0,pass,3,3
+HLS VOD: CUE=ONCE not replayed after seeking back,cue_once,v-once,Shaka,5.3.9,pass,3,3
+HLS VOD: CUE=ONCE not replayed after seeking back,cue_once,v-once,Media3,1.11.1,pass,3,3
+"HLS VOD: asset 404 cancels, resume offset 0",error_cancel,v-asset404,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: asset 404 cancels, resume offset 0",error_cancel,v-asset404,Shaka,5.4.0,pass,3,3
+"HLS VOD: asset 404 cancels, resume offset 0",error_cancel,v-asset404,Shaka,5.3.9,pass,3,3
+"HLS VOD: asset 404 cancels, resume offset 0",error_cancel,v-asset404,Media3,1.11.1,fail,0,3
+"HLS VOD: asset-list 404 cancels, resume offset 0",error_cancel,v-list404,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: asset-list 404 cancels, resume offset 0",error_cancel,v-list404,Shaka,5.4.0,pass,3,3
+"HLS VOD: asset-list 404 cancels, resume offset 0",error_cancel,v-list404,Shaka,5.3.9,pass,3,3
+"HLS VOD: asset-list 404 cancels, resume offset 0",error_cancel,v-list404,Media3,1.11.1,fail,0,3
+HLS VOD: failing asset-list item skipped,item_skip,v-item404,hls.js,1.7.5,pass,3,3
+HLS VOD: failing asset-list item skipped,item_skip,v-item404,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: failing asset-list item skipped,item_skip,v-item404,hls.js,1.7.3,pass,3,3
+HLS VOD: failing asset-list item skipped,item_skip,v-item404,Shaka,5.4.0,pass,3,3
+HLS VOD: failing asset-list item skipped,item_skip,v-item404,Shaka,5.3.9,pass,3,3
+HLS VOD: failing asset-list item skipped,item_skip,v-item404,Media3,1.11.1,pass,3,3
+"HLS VOD: empty asset list, primary continues",empty_list,v-empty,hls.js,1.7.5,pass,3,3
+"HLS VOD: empty asset list, primary continues",empty_list,v-empty,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: empty asset list, primary continues",empty_list,v-empty,hls.js,1.7.3,pass,3,3
+"HLS VOD: empty asset list, primary continues",empty_list,v-empty,Shaka,5.4.0,pass,3,3
+"HLS VOD: empty asset list, primary continues",empty_list,v-empty,Shaka,5.3.9,pass,3,3
+"HLS VOD: empty asset list, primary continues",empty_list,v-empty,Media3,1.11.1,pass,3,3
+HLS: _HLS_primary_id on interstitial requests,primary_id_interstitial,v-uri,hls.js,1.7.5,pass,3,3
+HLS: _HLS_primary_id on interstitial requests,primary_id_interstitial,v-uri,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS: _HLS_primary_id on interstitial requests,primary_id_interstitial,v-uri,hls.js,1.7.3,pass,3,3
+HLS: _HLS_primary_id on interstitial requests,primary_id_interstitial,v-uri,Shaka,5.4.0,pass,3,3
+HLS: _HLS_primary_id on interstitial requests,primary_id_interstitial,v-uri,Shaka,5.3.9,pass,3,3
+HLS: _HLS_primary_id on interstitial requests,primary_id_interstitial,v-uri,Media3,1.11.1,fail,0,3
+HLS: _HLS_primary_id (or session header) on primary requests,primary_id_primary,v-uri,hls.js,1.7.5,fail,0,3
+HLS: _HLS_primary_id (or session header) on primary requests,primary_id_primary,v-uri,"hls.js, append in place off,",1.7.5,fail,0,3
+HLS: _HLS_primary_id (or session header) on primary requests,primary_id_primary,v-uri,hls.js,1.7.3,fail,0,3
+HLS: _HLS_primary_id (or session header) on primary requests,primary_id_primary,v-uri,Shaka,5.4.0,fail,0,3
+HLS: _HLS_primary_id (or session header) on primary requests,primary_id_primary,v-uri,Shaka,5.3.9,fail,0,3
+HLS: _HLS_primary_id (or session header) on primary requests,primary_id_primary,v-uri,Media3,1.11.1,fail,0,3
+HLS live: X-ASSET-URI plays,plays,l-uri,hls.js,1.7.5,fail,0,3
+HLS live: X-ASSET-URI plays,plays,l-uri,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: X-ASSET-URI plays,plays,l-uri,hls.js,1.7.3,fail,0,3
+HLS live: X-ASSET-URI plays,plays,l-uri,Shaka,5.4.0,pass,3,3
+HLS live: X-ASSET-URI plays,plays,l-uri,Shaka,5.3.9,pass,3,3
+HLS live: X-ASSET-URI plays,plays,l-uri,Media3,1.11.1,pass,3,3
+HLS live: X-ASSET-LIST plays,plays,l-list,hls.js,1.7.5,fail,0,3
+HLS live: X-ASSET-LIST plays,plays,l-list,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: X-ASSET-LIST plays,plays,l-list,hls.js,1.7.3,fail,0,3
+HLS live: X-ASSET-LIST plays,plays,l-list,Shaka,5.4.0,pass,3,3
+HLS live: X-ASSET-LIST plays,plays,l-list,Shaka,5.3.9,pass,3,3
+HLS live: X-ASSET-LIST plays,plays,l-list,Media3,1.11.1,pass,3,3
+HLS live: picture never still or blank over 2 s,no_blank,l-list,hls.js,1.7.5,fail,0,3
+HLS live: picture never still or blank over 2 s,no_blank,l-list,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: picture never still or blank over 2 s,no_blank,l-list,hls.js,1.7.3,fail,0,3
+HLS live: picture never still or blank over 2 s,no_blank,l-list,Shaka,5.4.0,pass,3,3
+HLS live: picture never still or blank over 2 s,no_blank,l-list,Shaka,5.3.9,pass,3,3
+HLS live: picture never still or blank over 2 s,no_blank,l-list,Media3,1.11.1,pass,3,3
+HLS live: resumes at START-DATE + duration,live_resume,l-list,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: resumes at START-DATE + duration,live_resume,l-list,Shaka,5.4.0,pass,3,3
+HLS live: resumes at START-DATE + duration,live_resume,l-list,Shaka,5.3.9,pass,3,3
+HLS live: resumes at START-DATE + duration,live_resume,l-list,Media3,1.11.1,pass,3,3
+HLS live: Preload date range honored,preload_window,l-preload,hls.js,1.7.5,fail,0,3
+HLS live: Preload date range honored,preload_window,l-preload,"hls.js, append in place off,",1.7.5,fail,0,3
+HLS live: Preload date range honored,preload_window,l-preload,hls.js,1.7.3,fail,0,3
+HLS live: Preload date range honored,preload_window,l-preload,Shaka,5.4.0,fail,0,3
+HLS live: Preload date range honored,preload_window,l-preload,Shaka,5.3.9,fail,0,3
+HLS live: Preload date range honored,preload_window,l-preload,Media3,1.11.1,fail,0,3
+HLS live: joining mid-break presents the interstitial,join_plays_ad,l-join,hls.js,1.7.5,pass,3,3
+HLS live: joining mid-break presents the interstitial,join_plays_ad,l-join,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: joining mid-break presents the interstitial,join_plays_ad,l-join,hls.js,1.7.3,pass,3,3
+HLS live: joining mid-break presents the interstitial,join_plays_ad,l-join,Shaka,5.4.0,pass,3,3
+HLS live: joining mid-break presents the interstitial,join_plays_ad,l-join,Shaka,5.3.9,fail,0,3
+HLS live: joining mid-break presents the interstitial,join_plays_ad,l-join,Media3,1.11.1,pass,3,3
+"HLS live: after joining mid-break, the primary returns",join_returns,l-join,hls.js,1.7.5,fail,0,3
+"HLS live: after joining mid-break, the primary returns",join_returns,l-join,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS live: after joining mid-break, the primary returns",join_returns,l-join,hls.js,1.7.3,pass,3,3
+"HLS live: after joining mid-break, the primary returns",join_returns,l-join,Shaka,5.4.0,pass,3,3
+"HLS live: after joining mid-break, the primary returns",join_returns,l-join,Shaka,5.3.9,pass,3,3
+"HLS live: after joining mid-break, the primary returns",join_returns,l-join,Media3,1.11.1,pass,3,3
+HLS live: _HLS_start_offset on mid-break join,join_start_offset,l-join,hls.js,1.7.5,pass,3,3
+HLS live: _HLS_start_offset on mid-break join,join_start_offset,l-join,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: _HLS_start_offset on mid-break join,join_start_offset,l-join,hls.js,1.7.3,pass,3,3
+HLS live: _HLS_start_offset on mid-break join,join_start_offset,l-join,Shaka,5.4.0,pass,3,3
+HLS live: _HLS_start_offset on mid-break join,join_start_offset,l-join,Shaka,5.3.9,pass,3,3
+HLS live: _HLS_start_offset on mid-break join,join_start_offset,l-join,Media3,1.11.1,fail,0,3
+HLS VOD: 1280x720 asset in a 640x360 primary plays,plays,v-hd,hls.js,1.7.5,pass,3,3
+HLS VOD: 1280x720 asset in a 640x360 primary plays,plays,v-hd,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: 1280x720 asset in a 640x360 primary plays,plays,v-hd,hls.js,1.7.3,pass,3,3
+HLS VOD: 1280x720 asset in a 640x360 primary plays,plays,v-hd,Shaka,5.4.0,pass,3,3
+HLS VOD: 1280x720 asset in a 640x360 primary plays,plays,v-hd,Shaka,5.3.9,pass,3,3
+HLS VOD: 1280x720 asset in a 640x360 primary plays,plays,v-hd,Media3,1.11.1,pass,3,3
+"HLS VOD: 1280x720 asset, primary resumes at START-DATE",resume_position,v-hd,hls.js,1.7.5,pass,3,3
+"HLS VOD: 1280x720 asset, primary resumes at START-DATE",resume_position,v-hd,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: 1280x720 asset, primary resumes at START-DATE",resume_position,v-hd,hls.js,1.7.3,pass,3,3
+"HLS VOD: 1280x720 asset, primary resumes at START-DATE",resume_position,v-hd,Shaka,5.4.0,pass,3,3
+"HLS VOD: 1280x720 asset, primary resumes at START-DATE",resume_position,v-hd,Shaka,5.3.9,pass,3,3
+"HLS VOD: 1280x720 asset, primary resumes at START-DATE",resume_position,v-hd,Media3,1.11.1,pass,3,3
+HLS VOD: video-only asset in a primary with audio plays,plays,v-ad-noaudio,hls.js,1.7.5,pass,3,3
+HLS VOD: video-only asset in a primary with audio plays,plays,v-ad-noaudio,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: video-only asset in a primary with audio plays,plays,v-ad-noaudio,hls.js,1.7.3,pass,3,3
+HLS VOD: video-only asset in a primary with audio plays,plays,v-ad-noaudio,Shaka,5.4.0,pass,3,3
+HLS VOD: video-only asset in a primary with audio plays,plays,v-ad-noaudio,Shaka,5.3.9,pass,3,3
+HLS VOD: video-only asset in a primary with audio plays,plays,v-ad-noaudio,Media3,1.11.1,pass,3,3
+"HLS VOD: video-only asset, primary resumes at START-DATE",resume_position,v-ad-noaudio,hls.js,1.7.5,pass,3,3
+"HLS VOD: video-only asset, primary resumes at START-DATE",resume_position,v-ad-noaudio,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: video-only asset, primary resumes at START-DATE",resume_position,v-ad-noaudio,hls.js,1.7.3,pass,3,3
+"HLS VOD: video-only asset, primary resumes at START-DATE",resume_position,v-ad-noaudio,Shaka,5.4.0,pass,3,3
+"HLS VOD: video-only asset, primary resumes at START-DATE",resume_position,v-ad-noaudio,Shaka,5.3.9,pass,3,3
+"HLS VOD: video-only asset, primary resumes at START-DATE",resume_position,v-ad-noaudio,Media3,1.11.1,pass,3,3
+"HLS VOD (informative): asset segment 404 mid-interstitial, primary returns",asset_failure_recovers,v-seg404,hls.js,1.7.5,pass,3,3
+"HLS VOD (informative): asset segment 404 mid-interstitial, primary returns",asset_failure_recovers,v-seg404,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD (informative): asset segment 404 mid-interstitial, primary returns",asset_failure_recovers,v-seg404,hls.js,1.7.3,pass,3,3
+"HLS VOD (informative): asset segment 404 mid-interstitial, primary returns",asset_failure_recovers,v-seg404,Shaka,5.4.0,pass,3,3
+"HLS VOD (informative): asset segment 404 mid-interstitial, primary returns",asset_failure_recovers,v-seg404,Shaka,5.3.9,pass,3,3
+"HLS VOD (informative): asset segment 404 mid-interstitial, primary returns",asset_failure_recovers,v-seg404,Media3,1.11.1,fail,0,3
+"HLS VOD (informative): asset segment 404, picture never still or blank over 2 s",no_blank,v-seg404,hls.js,1.7.5,fail,0,3
+"HLS VOD (informative): asset segment 404, picture never still or blank over 2 s",no_blank,v-seg404,"hls.js, append in place off,",1.7.5,fail,0,3
+"HLS VOD (informative): asset segment 404, picture never still or blank over 2 s",no_blank,v-seg404,hls.js,1.7.3,fail,0,3
+"HLS VOD (informative): asset segment 404, picture never still or blank over 2 s",no_blank,v-seg404,Shaka,5.4.0,pass,3,3
+"HLS VOD (informative): asset segment 404, picture never still or blank over 2 s",no_blank,v-seg404,Shaka,5.3.9,pass,3,3
+"HLS VOD (informative): asset segment 404, picture never still or blank over 2 s",no_blank,v-seg404,Media3,1.11.1,fail,0,3
+"HLS VOD: without CUE=ONCE, plays again after seeking back",replay_after_seek_back,v-replay,hls.js,1.7.5,pass,3,3
+"HLS VOD: without CUE=ONCE, plays again after seeking back",replay_after_seek_back,v-replay,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: without CUE=ONCE, plays again after seeking back",replay_after_seek_back,v-replay,hls.js,1.7.3,pass,3,3
+"HLS VOD: without CUE=ONCE, plays again after seeking back",replay_after_seek_back,v-replay,Shaka,5.4.0,pass,3,3
+"HLS VOD: without CUE=ONCE, plays again after seeking back",replay_after_seek_back,v-replay,Shaka,5.3.9,pass,3,3
+"HLS VOD: without CUE=ONCE, plays again after seeking back",replay_after_seek_back,v-replay,Media3,1.11.1,fail,0,3
+HLS VOD (informative): seeking across an unrestricted interstitial plays it,seek_over_plays,v-seekover,hls.js,1.7.5,fail,0,3
+HLS VOD (informative): seeking across an unrestricted interstitial plays it,seek_over_plays,v-seekover,"hls.js, append in place off,",1.7.5,fail,0,3
+HLS VOD (informative): seeking across an unrestricted interstitial plays it,seek_over_plays,v-seekover,hls.js,1.7.3,fail,0,3
+HLS VOD (informative): seeking across an unrestricted interstitial plays it,seek_over_plays,v-seekover,Shaka,5.4.0,fail,0,3
+HLS VOD (informative): seeking across an unrestricted interstitial plays it,seek_over_plays,v-seekover,Shaka,5.3.9,fail,0,3
+HLS VOD (informative): seeking across an unrestricted interstitial plays it,seek_over_plays,v-seekover,Media3,1.11.1,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, seeking across plays the interstitial first",restrict_jump,v-jump,hls.js,1.7.5,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, seeking across plays the interstitial first",restrict_jump,v-jump,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, seeking across plays the interstitial first",restrict_jump,v-jump,hls.js,1.7.3,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, seeking across plays the interstitial first",restrict_jump,v-jump,Shaka,5.4.0,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, seeking across plays the interstitial first",restrict_jump,v-jump,Shaka,5.3.9,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, seeking across plays the interstitial first",restrict_jump,v-jump,Media3,1.11.1,pass,3,3
+"HLS VOD (informative): X-RESTRICT=JUMP, after the interstitial the seek lands at its target",restrict_jump_target,v-jump,hls.js,1.7.5,fail,0,3
+"HLS VOD (informative): X-RESTRICT=JUMP, after the interstitial the seek lands at its target",restrict_jump_target,v-jump,"hls.js, append in place off,",1.7.5,fail,0,3
+"HLS VOD (informative): X-RESTRICT=JUMP, after the interstitial the seek lands at its target",restrict_jump_target,v-jump,hls.js,1.7.3,fail,0,3
+"HLS VOD (informative): X-RESTRICT=JUMP, after the interstitial the seek lands at its target",restrict_jump_target,v-jump,Shaka,5.4.0,pass,3,3
+"HLS VOD (informative): X-RESTRICT=JUMP, after the interstitial the seek lands at its target",restrict_jump_target,v-jump,Shaka,5.3.9,pass,3,3
+"HLS VOD (informative): X-RESTRICT=JUMP, after the interstitial the seek lands at its target",restrict_jump_target,v-jump,Media3,1.11.1,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, also after it was played once",restrict_jump_again,v-jump-again,hls.js,1.7.5,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, also after it was played once",restrict_jump_again,v-jump-again,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, also after it was played once",restrict_jump_again,v-jump-again,hls.js,1.7.3,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, also after it was played once",restrict_jump_again,v-jump-again,Shaka,5.4.0,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, also after it was played once",restrict_jump_again,v-jump-again,Shaka,5.3.9,pass,3,3
+"HLS VOD: X-RESTRICT=JUMP, also after it was played once",restrict_jump_again,v-jump-again,Media3,1.11.1,fail,0,3
+HLS VOD: seeking into the replaced range starts the interstitial from its start,seek_into_range,v-seekinto,hls.js,1.7.5,pass,3,3
+HLS VOD: seeking into the replaced range starts the interstitial from its start,seek_into_range,v-seekinto,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: seeking into the replaced range starts the interstitial from its start,seek_into_range,v-seekinto,hls.js,1.7.3,pass,3,3
+HLS VOD: seeking into the replaced range starts the interstitial from its start,seek_into_range,v-seekinto,Shaka,5.4.0,fail,0,3
+HLS VOD: seeking into the replaced range starts the interstitial from its start,seek_into_range,v-seekinto,Shaka,5.3.9,fail,0,3
+HLS VOD: seeking into the replaced range starts the interstitial from its start,seek_into_range,v-seekinto,Media3,1.11.1,pass,3,3
+"HLS VOD: after seeking into the range, resumes at START-DATE + 10 s",resume_position,v-seekinto,hls.js,1.7.5,pass,3,3
+"HLS VOD: after seeking into the range, resumes at START-DATE + 10 s",resume_position,v-seekinto,"hls.js, append in place off,",1.7.5,pass,3,3
+"HLS VOD: after seeking into the range, resumes at START-DATE + 10 s",resume_position,v-seekinto,hls.js,1.7.3,pass,3,3
+"HLS VOD: after seeking into the range, resumes at START-DATE + 10 s",resume_position,v-seekinto,Shaka,5.4.0,fail,0,3
+"HLS VOD: after seeking into the range, resumes at START-DATE + 10 s",resume_position,v-seekinto,Shaka,5.3.9,fail,0,3
+"HLS VOD: after seeking into the range, resumes at START-DATE + 10 s",resume_position,v-seekinto,Media3,1.11.1,pass,3,3
+HLS VOD: PRE plus two-ad mid-roll in one session,pod_pre_mid,v-pod,hls.js,1.7.5,pass,3,3
+HLS VOD: PRE plus two-ad mid-roll in one session,pod_pre_mid,v-pod,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS VOD: PRE plus two-ad mid-roll in one session,pod_pre_mid,v-pod,hls.js,1.7.3,pass,3,3
+HLS VOD: PRE plus two-ad mid-roll in one session,pod_pre_mid,v-pod,Shaka,5.4.0,pass,3,3
+HLS VOD: PRE plus two-ad mid-roll in one session,pod_pre_mid,v-pod,Shaka,5.3.9,pass,3,3
+HLS VOD: PRE plus two-ad mid-roll in one session,pod_pre_mid,v-pod,Media3,1.11.1,pass,3,3
+HLS VOD: POST after PRE and mid-roll in one session,pod_post,v-pod,hls.js,1.7.5,fail,0,3
+HLS VOD: POST after PRE and mid-roll in one session,pod_post,v-pod,"hls.js, append in place off,",1.7.5,fail,0,3
+HLS VOD: POST after PRE and mid-roll in one session,pod_post,v-pod,hls.js,1.7.3,fail,0,3
+HLS VOD: POST after PRE and mid-roll in one session,pod_post,v-pod,Shaka,5.4.0,pass,3,3
+HLS VOD: POST after PRE and mid-roll in one session,pod_post,v-pod,Shaka,5.3.9,pass,3,3
+HLS VOD: POST after PRE and mid-roll in one session,pod_post,v-pod,Media3,1.11.1,pass,3,3
+HLS live: CUE=PRE plays before the primary on join,live_pre_first,l-pre,hls.js,1.7.5,pass,3,3
+HLS live: CUE=PRE plays before the primary on join,live_pre_first,l-pre,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: CUE=PRE plays before the primary on join,live_pre_first,l-pre,hls.js,1.7.3,pass,3,3
+HLS live: CUE=PRE plays before the primary on join,live_pre_first,l-pre,Shaka,5.4.0,pass,3,3
+HLS live: CUE=PRE plays before the primary on join,live_pre_first,l-pre,Shaka,5.3.9,pass,3,3
+HLS live: CUE=PRE plays before the primary on join,live_pre_first,l-pre,Media3,1.11.1,pass,3,3
+HLS live: later CUE=PRE tags are not played mid-session,live_pre_once,l-pre,hls.js,1.7.5,pass,3,3
+HLS live: later CUE=PRE tags are not played mid-session,live_pre_once,l-pre,"hls.js, append in place off,",1.7.5,pass,3,3
+HLS live: later CUE=PRE tags are not played mid-session,live_pre_once,l-pre,hls.js,1.7.3,pass,3,3
+HLS live: later CUE=PRE tags are not played mid-session,live_pre_once,l-pre,Shaka,5.4.0,pass,3,3
+HLS live: later CUE=PRE tags are not played mid-session,live_pre_once,l-pre,Shaka,5.3.9,pass,3,3
+HLS live: later CUE=PRE tags are not played mid-session,live_pre_once,l-pre,Media3,1.11.1,fail,0,3
+"HLS live: CUE=PRE stream, picture never still or blank over 2 s",no_blank,l-pre,hls.js,1.7.5,fail,0,3
+"HLS live: CUE=PRE stream, picture never still or blank over 2 s",no_blank,l-pre,"hls.js, append in place off,",1.7.5,fail,0,3
+"HLS live: CUE=PRE stream, picture never still or blank over 2 s",no_blank,l-pre,hls.js,1.7.3,fail,0,3
+"HLS live: CUE=PRE stream, picture never still or blank over 2 s",no_blank,l-pre,Shaka,5.4.0,pass,3,3
+"HLS live: CUE=PRE stream, picture never still or blank over 2 s",no_blank,l-pre,Shaka,5.3.9,pass,3,3
+"HLS live: CUE=PRE stream, picture never still or blank over 2 s",no_blank,l-pre,Media3,1.11.1,mixed,2,3
+External live HLS (Eyevinn sgai-ad-proxy): interstitial plays,plays,ext-live,hls.js,1.7.5,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): interstitial plays,plays,ext-live,"hls.js, append in place off,",1.7.5,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): interstitial plays,plays,ext-live,hls.js,1.7.3,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): interstitial plays,plays,ext-live,Shaka,5.4.0,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): interstitial plays,plays,ext-live,Shaka,5.3.9,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): each 10 s interstitial shown for 10 s,ext_full_ad,ext-live,hls.js,1.7.5,fail,0,3
+External live HLS (Eyevinn sgai-ad-proxy): each 10 s interstitial shown for 10 s,ext_full_ad,ext-live,"hls.js, append in place off,",1.7.5,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): each 10 s interstitial shown for 10 s,ext_full_ad,ext-live,hls.js,1.7.3,fail,0,3
+External live HLS (Eyevinn sgai-ad-proxy): each 10 s interstitial shown for 10 s,ext_full_ad,ext-live,Shaka,5.4.0,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): each 10 s interstitial shown for 10 s,ext_full_ad,ext-live,Shaka,5.3.9,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): picture never still or blank over 2 s,no_blank,ext-live,hls.js,1.7.5,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): picture never still or blank over 2 s,no_blank,ext-live,"hls.js, append in place off,",1.7.5,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): picture never still or blank over 2 s,no_blank,ext-live,hls.js,1.7.3,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): picture never still or blank over 2 s,no_blank,ext-live,Shaka,5.4.0,pass,3,3
+External live HLS (Eyevinn sgai-ad-proxy): picture never still or blank over 2 s,no_blank,ext-live,Shaka,5.3.9,pass,3,3
+Anchor: Apple public interstitial sample plays,anchor_plays,apple,hls.js,1.7.5,pass,3,3
+Anchor: Apple public interstitial sample plays,anchor_plays,apple,Shaka,5.3.9,pass,3,3
+Anchor: Apple public interstitial sample plays,anchor_plays,apple,Media3,1.11.1,pass,3,3
+"Anchor: Apple sample via local mirror, pre-roll asset and mid-roll list requested",anchor_requests,apple-local,hls.js,1.7.5,pass,3,3
+"Anchor: Apple sample via local mirror, pre-roll asset and mid-roll list requested",anchor_requests,apple-local,Shaka,5.3.9,pass,3,3
+"Anchor: Apple sample via local mirror, pre-roll asset and mid-roll list requested",anchor_requests,apple-local,Media3,1.11.1,pass,3,3

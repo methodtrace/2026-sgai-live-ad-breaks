@@ -1,0 +1,7 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur4-phase,l-uri-p05,hlsjs,1.7.5,1,2,,,1,0,1,0,13.6,0.0,ad_a 8.5; ad_a 5.1
+cur4-phase,l-uri-p05,hlsjs,1.7.5,2,2,,,1,0,1,0,12.4,0.0,ad_a 8.4; ad_a 4.0
+cur4-phase,l-uri-p05,hlsjs,1.7.5,3,2,,,1,0,1,0,12.4,0.0,ad_a 7.8; ad_a 4.5
+cur4-phase,l-uri-p15,hlsjs,1.7.5,1,1,,,1,1,0,0,0,64.4,
+cur4-phase,l-uri-p15,hlsjs,1.7.5,2,1,,,1,1,0,0,0,65.6,
+cur4-phase,l-uri-p15,hlsjs,1.7.5,3,1,,,1,1,0,0,0,64.0,

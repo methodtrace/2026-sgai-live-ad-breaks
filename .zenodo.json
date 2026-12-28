@@ -1,0 +1,8 @@
+{
+  "title": "A Hidden Cost of Server-Guided Ad Insertion in Live Video Streaming: reproducibility artifact",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [{"name": "Chaudhary, Prashant", "orcid": "0009-0001-1980-109X"}],
+  "keywords": ["server-guided ad insertion", "HLS Interstitials", "MPEG-DASH", "video players", "conformance testing"],
+  "language": "eng"
+}

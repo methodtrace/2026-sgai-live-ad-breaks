@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.local-data/
+node_modules/
+local/
+figures/
+!docs/figures/
+code/media3probe/app/build/
+code/media3probe/.gradle/
+code/media3probe/local.properties

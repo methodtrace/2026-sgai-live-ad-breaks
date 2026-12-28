@@ -1,0 +1,298 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+apple-local-native-r1-1798103052,safari,apple-local,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-native-r1-1798103052,safari,apple-local,native,27.3,1,anchor_requests,fail,pre=False list=False req=0,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-native-r2-1798105033,safari,apple-local,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-native-r2-1798105033,safari,apple-local,native,27.3,2,anchor_requests,fail,pre=False list=False req=0,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-native-r3-1798107012,safari,apple-local,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-native-r3-1798107012,safari,apple-local,native,27.3,3,anchor_requests,fail,pre=False list=False req=0,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-native-r1-1798102991,safari,apple,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-native-r2-1798104971,safari,apple,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-native-r3-1798106951,safari,apple,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-join-native-r1-1798102812,safari,l-join,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-join-native-r1-1798102812,safari,l-join,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-join-native-r1-1798102812,safari,l-join,native,27.3,1,join_returns,fail,labels=mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm,"HLS D.2: after an interstitial joined midway ends, primary playback resumes (the primary is on screen again before the run ends)"
+l-join-native-r1-1798102812,safari,l-join,native,27.3,1,join_plays_ad,fail,first shown=main labels=mmmmmmmmmmmmmmmmmmmmmmmm,"HLS D.1/D.4: a client joining during a live interstitial presents the interstitial, not the primary underneath"
+l-join-native-r2-1798104792,safari,l-join,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-join-native-r2-1798104792,safari,l-join,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-join-native-r2-1798104792,safari,l-join,native,27.3,2,join_returns,fail,labels=mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm,"HLS D.2: after an interstitial joined midway ends, primary playback resumes (the primary is on screen again before the run ends)"
+l-join-native-r2-1798104792,safari,l-join,native,27.3,2,join_plays_ad,fail,first shown=main labels=mmmmmmmmmmmmmmmmmmmmmmmm,"HLS D.1/D.4: a client joining during a live interstitial presents the interstitial, not the primary underneath"
+l-join-native-r3-1798106772,safari,l-join,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-join-native-r3-1798106772,safari,l-join,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-join-native-r3-1798106772,safari,l-join,native,27.3,3,join_returns,fail,labels=mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm,"HLS D.2: after an interstitial joined midway ends, primary playback resumes (the primary is on screen again before the run ends)"
+l-join-native-r3-1798106772,safari,l-join,native,27.3,3,join_plays_ad,fail,first shown=main labels=mmmmmmmmmmmmmmmmmmmmmmmm,"HLS D.1/D.4: a client joining during a live interstitial presents the interstitial, not the primary underneath"
+l-list-native-r1-1798102600,safari,l-list,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-native-r1-1798102600,safari,l-list,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-list-native-r1-1798102600,safari,l-list,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-native-r1-1798102600,safari,l-list,native,27.3,1,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-native-r2-1798104580,safari,l-list,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-native-r2-1798104580,safari,l-list,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-list-native-r2-1798104580,safari,l-list,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-native-r2-1798104580,safari,l-list,native,27.3,2,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-native-r3-1798106560,safari,l-list,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-native-r3-1798106560,safari,l-list,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-list-native-r3-1798106560,safari,l-list,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-native-r3-1798106560,safari,l-list,native,27.3,3,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-none-native-r1-1798102360,safari,l-none,native,27.3,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-native-r2-1798104340,safari,l-none,native,27.3,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-native-r3-1798106320,safari,l-none,native,27.3,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-pre-native-r1-1798102900,safari,l-pre,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-pre-native-r1-1798102900,safari,l-pre,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-pre-native-r1-1798102900,safari,l-pre,native,27.3,1,live_pre_first,fail,first=main breaks=[],HLS 4.4.5.1 CUE=PRE in a live stream: played before primary playback begins
+l-pre-native-r2-1798104880,safari,l-pre,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-pre-native-r2-1798104880,safari,l-pre,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-pre-native-r2-1798104880,safari,l-pre,native,27.3,2,live_pre_first,fail,first=main breaks=[],HLS 4.4.5.1 CUE=PRE in a live stream: played before primary playback begins
+l-pre-native-r3-1798106860,safari,l-pre,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-pre-native-r3-1798106860,safari,l-pre,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-pre-native-r3-1798106860,safari,l-pre,native,27.3,3,live_pre_first,fail,first=main breaks=[],HLS 4.4.5.1 CUE=PRE in a live stream: played before primary playback begins
+l-preload-native-r1-1798102720,safari,l-preload,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-preload-native-r1-1798102720,safari,l-preload,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-preload-native-r2-1798104700,safari,l-preload,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-preload-native-r2-1798104700,safari,l-preload,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-preload-native-r3-1798106680,safari,l-preload,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-preload-native-r3-1798106680,safari,l-preload,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-native-r1-1798102480,safari,l-uri,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-native-r1-1798102480,safari,l-uri,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-uri-native-r1-1798102480,safari,l-uri,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-native-r2-1798104460,safari,l-uri,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-native-r2-1798104460,safari,l-uri,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-uri-native-r2-1798104460,safari,l-uri,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-native-r3-1798106440,safari,l-uri,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-native-r3-1798106440,safari,l-uri,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-uri-native-r3-1798106440,safari,l-uri,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-ad-noaudio-native-r1-1798102244,safari,v-ad-noaudio,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-ad-noaudio-native-r1-1798102244,safari,v-ad-noaudio,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-ad-noaudio-native-r1-1798102244,safari,v-ad-noaudio,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-ad-noaudio-native-r2-1798104200,safari,v-ad-noaudio,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-ad-noaudio-native-r2-1798104200,safari,v-ad-noaudio,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-ad-noaudio-native-r2-1798104200,safari,v-ad-noaudio,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-ad-noaudio-native-r3-1798106178,safari,v-ad-noaudio,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-ad-noaudio-native-r3-1798106178,safari,v-ad-noaudio,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-ad-noaudio-native-r3-1798106178,safari,v-ad-noaudio,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-native-r1-1798101699,safari,v-asset404,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-asset404-native-r1-1798101699,safari,v-asset404,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-native-r2-1798103654,safari,v-asset404,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-asset404-native-r2-1798103654,safari,v-asset404,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-native-r3-1798105632,safari,v-asset404,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-asset404-native-r3-1798105632,safari,v-asset404,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-native-r1-1798101823,safari,v-empty,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-native-r1-1798101823,safari,v-empty,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-native-r2-1798103778,safari,v-empty,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-native-r2-1798103778,safari,v-empty,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-native-r3-1798105757,safari,v-empty,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-native-r3-1798105757,safari,v-empty,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-hd-native-r1-1798102198,safari,v-hd,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-hd-native-r1-1798102198,safari,v-hd,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-hd-native-r1-1798102198,safari,v-hd,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-hd-native-r2-1798104153,safari,v-hd,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-hd-native-r2-1798104153,safari,v-hd,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-hd-native-r2-1798104153,safari,v-hd,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-hd-native-r3-1798106131,safari,v-hd,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-hd-native-r3-1798106131,safari,v-hd,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-hd-native-r3-1798106131,safari,v-hd,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-native-r1-1798101781,safari,v-item404,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-native-r1-1798101781,safari,v-item404,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-native-r1-1798101781,safari,v-item404,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-native-r1-1798101781,safari,v-item404,native,27.3,1,item_skip,fail,sequence=,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-native-r2-1798103737,safari,v-item404,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-native-r2-1798103737,safari,v-item404,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-native-r2-1798103737,safari,v-item404,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-native-r2-1798103737,safari,v-item404,native,27.3,2,item_skip,fail,sequence=,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-native-r3-1798105715,safari,v-item404,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-native-r3-1798105715,safari,v-item404,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-native-r3-1798105715,safari,v-item404,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-native-r3-1798105715,safari,v-item404,native,27.3,3,item_skip,fail,sequence=,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-jump-again-native-r1-1798102008,safari,v-jump-again,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-again-native-r1-1798102008,safari,v-jump-again,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-again-native-r1-1798102008,safari,v-jump-again,native,27.3,1,restrict_jump_again,fail,breaks=0 final=64.3,HLS D.2 X-RESTRICT=JUMP: ... even if the interstitial was played through earlier
+v-jump-again-native-r2-1798103964,safari,v-jump-again,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-again-native-r2-1798103964,safari,v-jump-again,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-again-native-r2-1798103964,safari,v-jump-again,native,27.3,2,restrict_jump_again,fail,breaks=0 final=64.33,HLS D.2 X-RESTRICT=JUMP: ... even if the interstitial was played through earlier
+v-jump-again-native-r3-1798105942,safari,v-jump-again,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-again-native-r3-1798105942,safari,v-jump-again,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-again-native-r3-1798105942,safari,v-jump-again,native,27.3,3,restrict_jump_again,fail,breaks=0 final=63.92,HLS D.2 X-RESTRICT=JUMP: ... even if the interstitial was played through earlier
+v-jump-native-r1-1798101967,safari,v-jump,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-native-r1-1798101967,safari,v-jump,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-native-r1-1798101967,safari,v-jump,native,27.3,1,restrict_jump,fail,breaks=0 len=None,HLS D.2 X-RESTRICT=JUMP: MUST NOT seek from before START-DATE to after it without first playing the interstitial
+v-jump-native-r2-1798103923,safari,v-jump,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-native-r2-1798103923,safari,v-jump,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-native-r2-1798103923,safari,v-jump,native,27.3,2,restrict_jump,fail,breaks=0 len=None,HLS D.2 X-RESTRICT=JUMP: MUST NOT seek from before START-DATE to after it without first playing the interstitial
+v-jump-native-r3-1798105901,safari,v-jump,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-native-r3-1798105901,safari,v-jump,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-native-r3-1798105901,safari,v-jump,native,27.3,3,restrict_jump,fail,breaks=0 len=None,HLS D.2 X-RESTRICT=JUMP: MUST NOT seek from before START-DATE to after it without first playing the interstitial
+v-limit-native-r1-1798101508,safari,v-limit,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-native-r1-1798101508,safari,v-limit,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-native-r1-1798101508,safari,v-limit,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-native-r1-1798101508,safari,v-limit,native,27.3,1,playout_limit,fail,len=None,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-native-r2-1798103464,safari,v-limit,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-native-r2-1798103464,safari,v-limit,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-native-r2-1798103464,safari,v-limit,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-native-r2-1798103464,safari,v-limit,native,27.3,2,playout_limit,fail,len=None,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-native-r3-1798105443,safari,v-limit,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-native-r3-1798105443,safari,v-limit,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-native-r3-1798105443,safari,v-limit,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-native-r3-1798105443,safari,v-limit,native,27.3,3,playout_limit,fail,len=None,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-list-native-r1-1798101245,safari,v-list,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-native-r1-1798101245,safari,v-list,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-native-r1-1798101245,safari,v-list,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-native-r1-1798101245,safari,v-list,native,27.3,1,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-native-r2-1798103201,safari,v-list,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-native-r2-1798103201,safari,v-list,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-native-r2-1798103201,safari,v-list,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-native-r2-1798103201,safari,v-list,native,27.3,2,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-native-r3-1798105181,safari,v-list,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-native-r3-1798105181,safari,v-list,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-native-r3-1798105181,safari,v-list,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-native-r3-1798105181,safari,v-list,native,27.3,3,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list404-native-r1-1798101740,safari,v-list404,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list404-native-r1-1798101740,safari,v-list404,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-native-r2-1798103696,safari,v-list404,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list404-native-r2-1798103696,safari,v-list404,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-native-r3-1798105674,safari,v-list404,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list404-native-r3-1798105674,safari,v-list404,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-mid-native-r1-1798101606,safari,v-mid,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-mid-native-r1-1798101606,safari,v-mid,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-mid-native-r1-1798101606,safari,v-mid,native,27.3,1,entry_at_start,fail,before=None after=None,HLS D.2: without X-SNAP the interstitial starts at START-DATE (20.6 s) and resumes there (offset 0)
+v-mid-native-r2-1798103562,safari,v-mid,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-mid-native-r2-1798103562,safari,v-mid,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-mid-native-r2-1798103562,safari,v-mid,native,27.3,2,entry_at_start,fail,before=None after=None,HLS D.2: without X-SNAP the interstitial starts at START-DATE (20.6 s) and resumes there (offset 0)
+v-mid-native-r3-1798105540,safari,v-mid,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-mid-native-r3-1798105540,safari,v-mid,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-mid-native-r3-1798105540,safari,v-mid,native,27.3,3,entry_at_start,fail,before=None after=None,HLS D.2: without X-SNAP the interstitial starts at START-DATE (20.6 s) and resumes there (offset 0)
+v-none-native-r1-1798101157,safari,v-none,native,27.3,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-native-r2-1798103113,safari,v-none,native,27.3,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-native-r3-1798105094,safari,v-none,native,27.3,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-once-native-r1-1798101354,safari,v-once,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-native-r1-1798101354,safari,v-once,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-native-r1-1798101354,safari,v-once,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-native-r1-1798101354,safari,v-once,native,27.3,1,cue_once,fail,breaks=0,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-native-r2-1798103310,safari,v-once,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-native-r2-1798103310,safari,v-once,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-native-r2-1798103310,safari,v-once,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-native-r2-1798103310,safari,v-once,native,27.3,2,cue_once,fail,breaks=0,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-native-r3-1798105290,safari,v-once,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-native-r3-1798105290,safari,v-once,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-native-r3-1798105290,safari,v-once,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-native-r3-1798105290,safari,v-once,native,27.3,3,cue_once,fail,breaks=0,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-pod-native-r1-1798102111,safari,v-pod,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pod-native-r1-1798102111,safari,v-pod,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pod-native-r1-1798102111,safari,v-pod,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pod-native-r1-1798102111,safari,v-pod,native,27.3,1,pod_pre_mid,fail,first=main seq=,"HLS 4.4.5.1 CUE=PRE and D.2: pre-roll first, then the two-ad mid-roll, in one VOD session"
+v-pod-native-r1-1798102111,safari,v-pod,native,27.3,1,pod_post,fail,breaks=[] seq=,HLS 4.4.5.1 CUE=POST in a session that also had PRE and mid-roll interstitials: played to its end
+v-pod-native-r2-1798104067,safari,v-pod,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pod-native-r2-1798104067,safari,v-pod,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pod-native-r2-1798104067,safari,v-pod,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pod-native-r2-1798104067,safari,v-pod,native,27.3,2,pod_pre_mid,fail,first=main seq=,"HLS 4.4.5.1 CUE=PRE and D.2: pre-roll first, then the two-ad mid-roll, in one VOD session"
+v-pod-native-r2-1798104067,safari,v-pod,native,27.3,2,pod_post,fail,breaks=[] seq=,HLS 4.4.5.1 CUE=POST in a session that also had PRE and mid-roll interstitials: played to its end
+v-pod-native-r3-1798106045,safari,v-pod,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pod-native-r3-1798106045,safari,v-pod,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pod-native-r3-1798106045,safari,v-pod,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pod-native-r3-1798106045,safari,v-pod,native,27.3,3,pod_pre_mid,fail,first=main seq=,"HLS 4.4.5.1 CUE=PRE and D.2: pre-roll first, then the two-ad mid-roll, in one VOD session"
+v-pod-native-r3-1798106045,safari,v-pod,native,27.3,3,pod_post,fail,breaks=[] seq=,HLS 4.4.5.1 CUE=POST in a session that also had PRE and mid-roll interstitials: played to its end
+v-post-native-r1-1798101323,safari,v-post,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-native-r1-1798101323,safari,v-post,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-native-r1-1798101323,safari,v-post,native,27.3,1,cue_post,fail,before=None len=None,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-native-r2-1798103279,safari,v-post,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-native-r2-1798103279,safari,v-post,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-native-r2-1798103279,safari,v-post,native,27.3,2,cue_post,fail,before=None len=None,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-native-r3-1798105258,safari,v-post,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-native-r3-1798105258,safari,v-post,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-native-r3-1798105258,safari,v-post,native,27.3,3,cue_post,fail,before=None len=None,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-pre-native-r1-1798101291,safari,v-pre,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-native-r1-1798101291,safari,v-pre,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-native-r1-1798101291,safari,v-pre,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-native-r1-1798101291,safari,v-pre,native,27.3,1,cue_pre,fail,break1=[],HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-native-r2-1798103248,safari,v-pre,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-native-r2-1798103248,safari,v-pre,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-native-r2-1798103248,safari,v-pre,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-native-r2-1798103248,safari,v-pre,native,27.3,2,cue_pre,fail,break1=[],HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-native-r3-1798105227,safari,v-pre,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-native-r3-1798105227,safari,v-pre,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-native-r3-1798105227,safari,v-pre,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-native-r3-1798105227,safari,v-pre,native,27.3,3,cue_pre,fail,break1=[],HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-replay-native-r1-1798101864,safari,v-replay,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-replay-native-r1-1798101864,safari,v-replay,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-replay-native-r1-1798101864,safari,v-replay,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-replay-native-r1-1798101864,safari,v-replay,native,27.3,1,replay_after_seek_back,fail,breaks=0,informative (no requirement; HLS 4.4.5.1 and D.2 allow it): without CUE=ONCE an interstitial plays again when the user moves the playhead back before it (control for cue_once)
+v-replay-native-r2-1798103820,safari,v-replay,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-replay-native-r2-1798103820,safari,v-replay,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-replay-native-r2-1798103820,safari,v-replay,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-replay-native-r2-1798103820,safari,v-replay,native,27.3,2,replay_after_seek_back,fail,breaks=0,informative (no requirement; HLS 4.4.5.1 and D.2 allow it): without CUE=ONCE an interstitial plays again when the user moves the playhead back before it (control for cue_once)
+v-replay-native-r3-1798105798,safari,v-replay,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-replay-native-r3-1798105798,safari,v-replay,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-replay-native-r3-1798105798,safari,v-replay,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-replay-native-r3-1798105798,safari,v-replay,native,27.3,3,replay_after_seek_back,fail,breaks=0,informative (no requirement; HLS 4.4.5.1 and D.2 allow it): without CUE=ONCE an interstitial plays again when the user moves the playhead back before it (control for cue_once)
+v-resume-omit-native-r1-1798101415,safari,v-resume-omit,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-native-r1-1798101415,safari,v-resume-omit,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-native-r1-1798101415,safari,v-resume-omit,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-native-r2-1798103372,safari,v-resume-omit,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-native-r2-1798103372,safari,v-resume-omit,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-native-r2-1798103372,safari,v-resume-omit,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-native-r3-1798105351,safari,v-resume-omit,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-native-r3-1798105351,safari,v-resume-omit,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-native-r3-1798105351,safari,v-resume-omit,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-native-r1-1798101462,safari,v-resume-pos,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-native-r1-1798101462,safari,v-resume-pos,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-native-r1-1798101462,safari,v-resume-pos,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-native-r2-1798103418,safari,v-resume-pos,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-native-r2-1798103418,safari,v-resume-pos,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-native-r2-1798103418,safari,v-resume-pos,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-native-r3-1798105397,safari,v-resume-pos,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-native-r3-1798105397,safari,v-resume-pos,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-native-r3-1798105397,safari,v-resume-pos,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekinto-native-r1-1798102070,safari,v-seekinto,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekinto-native-r1-1798102070,safari,v-seekinto,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekinto-native-r1-1798102070,safari,v-seekinto,native,27.3,1,seek_into_range,fail,breaks=0 len=None,HLS D.5: seeking between START-DATE and the resumption point SHOULD begin playback at the start of the interstitial
+v-seekinto-native-r2-1798104026,safari,v-seekinto,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekinto-native-r2-1798104026,safari,v-seekinto,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekinto-native-r2-1798104026,safari,v-seekinto,native,27.3,2,seek_into_range,fail,breaks=0 len=None,HLS D.5: seeking between START-DATE and the resumption point SHOULD begin playback at the start of the interstitial
+v-seekinto-native-r3-1798106004,safari,v-seekinto,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekinto-native-r3-1798106004,safari,v-seekinto,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekinto-native-r3-1798106004,safari,v-seekinto,native,27.3,3,seek_into_range,fail,breaks=0 len=None,HLS D.5: seeking between START-DATE and the resumption point SHOULD begin playback at the start of the interstitial
+v-seekover-native-r1-1798101926,safari,v-seekover,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekover-native-r1-1798101926,safari,v-seekover,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekover-native-r1-1798101926,safari,v-seekover,native,27.3,1,seek_over_plays,fail,breaks=0 final=77.18,informative (no requirement): seeking across an unrestricted interstitial plays it (control for restrict_jump / dash_nojump)
+v-seekover-native-r2-1798103881,safari,v-seekover,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekover-native-r2-1798103881,safari,v-seekover,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekover-native-r2-1798103881,safari,v-seekover,native,27.3,2,seek_over_plays,fail,breaks=0 final=77.27,informative (no requirement): seeking across an unrestricted interstitial plays it (control for restrict_jump / dash_nojump)
+v-seekover-native-r3-1798105860,safari,v-seekover,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekover-native-r3-1798105860,safari,v-seekover,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekover-native-r3-1798105860,safari,v-seekover,native,27.3,3,seek_over_plays,fail,breaks=0 final=77.24,informative (no requirement): seeking across an unrestricted interstitial plays it (control for restrict_jump / dash_nojump)
+v-seg404-native-r1-1798102290,safari,v-seg404,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seg404-native-r1-1798102290,safari,v-seg404,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seg404-native-r2-1798104246,safari,v-seg404,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seg404-native-r2-1798104246,safari,v-seg404,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seg404-native-r3-1798106224,safari,v-seg404,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seg404-native-r3-1798106224,safari,v-seg404,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-native-r1-1798101560,safari,v-snap,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-native-r1-1798101560,safari,v-snap,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-native-r1-1798101560,safari,v-snap,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-native-r1-1798101560,safari,v-snap,native,27.3,1,snap,fail,before=None after=None,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-native-r2-1798103515,safari,v-snap,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-native-r2-1798103515,safari,v-snap,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-native-r2-1798103515,safari,v-snap,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-native-r2-1798103515,safari,v-snap,native,27.3,2,snap,fail,before=None after=None,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-native-r3-1798105494,safari,v-snap,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-native-r3-1798105494,safari,v-snap,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-native-r3-1798105494,safari,v-snap,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-native-r3-1798105494,safari,v-snap,native,27.3,3,snap,fail,before=None after=None,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-two-native-r1-1798101652,safari,v-two,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-native-r1-1798101652,safari,v-two,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-native-r1-1798101652,safari,v-two,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-native-r1-1798101652,safari,v-two,native,27.3,1,tag_order,fail,sequence= after=None,HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-native-r2-1798103608,safari,v-two,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-native-r2-1798103608,safari,v-two,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-native-r2-1798103608,safari,v-two,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-native-r2-1798103608,safari,v-two,native,27.3,2,tag_order,fail,sequence= after=None,HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-native-r3-1798105586,safari,v-two,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-native-r3-1798105586,safari,v-two,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-native-r3-1798105586,safari,v-two,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-native-r3-1798105586,safari,v-two,native,27.3,3,tag_order,fail,sequence= after=None,HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-uri-native-r1-1798101198,safari,v-uri,native,27.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-native-r1-1798101198,safari,v-uri,native,27.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-native-r1-1798101198,safari,v-uri,native,27.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-native-r2-1798103155,safari,v-uri,native,27.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-native-r2-1798103155,safari,v-uri,native,27.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-native-r2-1798103155,safari,v-uri,native,27.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-native-r3-1798105135,safari,v-uri,native,27.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-native-r3-1798105135,safari,v-uri,native,27.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-native-r3-1798105135,safari,v-uri,native,27.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"

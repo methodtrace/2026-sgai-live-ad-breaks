@@ -1,0 +1,37 @@
+class,rows,player,version,pass,fail,mixed,not_observed
+On-demand playback,16,hlsjs,1.7.5,13,3,0,0
+On-demand playback,16,hlsjs-noinplace,1.7.5,14,2,0,0
+On-demand playback,16,hlsjs,1.7.3,13,3,0,0
+On-demand playback,16,shaka,5.4.0,15,1,0,0
+On-demand playback,16,shaka,5.3.9,15,1,0,0
+On-demand playback,16,media3,1.11.1,16,0,0,0
+Return to the primary,6,hlsjs,1.7.5,5,0,0,1
+Return to the primary,6,hlsjs-noinplace,1.7.5,6,0,0,0
+Return to the primary,6,hlsjs,1.7.3,5,0,0,1
+Return to the primary,6,shaka,5.4.0,6,0,0,0
+Return to the primary,6,shaka,5.3.9,6,0,0,0
+Return to the primary,6,media3,1.11.1,6,0,0,0
+Seeks and state,3,hlsjs,1.7.5,3,0,0,0
+Seeks and state,3,hlsjs-noinplace,1.7.5,3,0,0,0
+Seeks and state,3,hlsjs,1.7.3,3,0,0,0
+Seeks and state,3,shaka,5.4.0,1,2,0,0
+Seeks and state,3,shaka,5.3.9,1,2,0,0
+Seeks and state,3,media3,1.11.1,3,0,0,0
+Failed or empty ads,4,hlsjs,1.7.5,2,0,0,2
+Failed or empty ads,4,hlsjs-noinplace,1.7.5,4,0,0,0
+Failed or empty ads,4,hlsjs,1.7.3,2,0,0,2
+Failed or empty ads,4,shaka,5.4.0,4,0,0,0
+Failed or empty ads,4,shaka,5.3.9,4,0,0,0
+Failed or empty ads,4,media3,1.11.1,2,2,0,0
+"Session identifiers, preload",4,hlsjs,1.7.5,2,2,0,0
+"Session identifiers, preload",4,hlsjs-noinplace,1.7.5,2,2,0,0
+"Session identifiers, preload",4,hlsjs,1.7.3,2,2,0,0
+"Session identifiers, preload",4,shaka,5.4.0,2,2,0,0
+"Session identifiers, preload",4,shaka,5.3.9,2,2,0,0
+"Session identifiers, preload",4,media3,1.11.1,0,4,0,0
+Live breaks,8,hlsjs,1.7.5,3,4,0,1
+Live breaks,8,hlsjs-noinplace,1.7.5,8,0,0,0
+Live breaks,8,hlsjs,1.7.3,4,3,0,1
+Live breaks,8,shaka,5.4.0,8,0,0,0
+Live breaks,8,shaka,5.3.9,8,0,0,0
+Live breaks,8,media3,1.11.1,5,1,0,2

@@ -1,0 +1,19 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+media3-live,l-join,media3,1.11.1,1,3,,,2,0,2,0,21.9,0.0,ad_a 8.1; ad_b 8.6; ad_a 5.2
+media3-live,l-join,media3,1.11.1,2,3,,,2,0,2,0,22.1,0.0,ad_a 8.1; ad_b 8.6; ad_a 5.5
+media3-live,l-join,media3,1.11.1,3,3,,,2,0,2,0,21.4,0.0,ad_a 8.1; ad_b 8.1; ad_a 5.3
+media3-live,l-list,media3,1.11.1,1,3,,,2,0,2,0,19.6,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.4
+media3-live,l-list,media3,1.11.1,2,3,,,2,0,2,0,19.2,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.0
+media3-live,l-list,media3,1.11.1,3,3,,,2,0,2,0,19.2,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.0
+media3-live,l-none,media3,1.11.1,1,0,,,0,0,0,0,0,0.0,
+media3-live,l-none,media3,1.11.1,2,0,,,0,0,0,0,0,0.0,
+media3-live,l-none,media3,1.11.1,3,0,,,0,0,0,0,0,0.0,
+media3-live,l-pre,media3,1.11.1,1,2,,,2,0,2,0,16.7,9.5,ad_a 8.6; ad_a 8.1
+media3-live,l-pre,media3,1.11.1,2,3,,,3,0,3,0,24.7,0.0,ad_a 8.5; ad_a 8.1; ad_a 8.1
+media3-live,l-pre,media3,1.11.1,3,3,,,3,0,3,0,24.8,0.0,ad_a 8.6; ad_a 8.1; ad_a 8.1
+media3-live,l-preload,media3,1.11.1,1,3,,,2,0,2,0,19.5,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.3
+media3-live,l-preload,media3,1.11.1,2,3,,,2,0,2,0,19.2,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.0
+media3-live,l-preload,media3,1.11.1,3,3,,,2,0,2,0,19.1,0.0,ad_a 7.6; ad_b 8.1; ad_a 3.4
+media3-live,l-uri,media3,1.11.1,1,2,,,1,0,1,0,11.0,0.0,ad_a 8.1; ad_a 2.9
+media3-live,l-uri,media3,1.11.1,2,2,,,1,0,1,0,11.2,0.0,ad_a 8.1; ad_a 3.1
+media3-live,l-uri,media3,1.11.1,3,2,,,1,0,1,0,11.7,0.0,ad_a 8.2; ad_a 3.6

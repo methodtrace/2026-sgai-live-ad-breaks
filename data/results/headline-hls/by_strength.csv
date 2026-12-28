@@ -1,0 +1,15 @@
+asked_for,player,version,failing_rows
+SHOULD,hlsjs,1.7.5,5
+SHOULD,hlsjs,1.7.3,5
+SHOULD,shaka,5.4.0,4
+SHOULD,shaka,5.3.9,4
+defined,hlsjs,1.7.5,3
+defined,hlsjs-noinplace,1.7.5,2
+defined,hlsjs,1.7.3,2
+SHOULD,media3,1.11.1,6
+SHOULD,hlsjs-noinplace,1.7.5,2
+defined,shaka,5.4.0,1
+defined,shaka,5.3.9,1
+implied,media3,1.11.1,1
+implied,hlsjs,1.7.5,1
+implied,hlsjs,1.7.3,1

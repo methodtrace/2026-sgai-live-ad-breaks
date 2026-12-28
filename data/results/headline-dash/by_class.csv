@@ -1,0 +1,21 @@
+class,rows,player,version,pass,fail,mixed,not_observed
+Execution,4,shaka,5.4.0,4,0,0,0
+Execution,4,shaka,5.3.9,4,0,0,0
+Execution,4,shaka,5.2.12,4,0,0,0
+Execution,4,dashjs-pr4868,pr4868-5.1.0,1,2,0,1
+"Resolution, callbacks",5,shaka,5.4.0,3,2,0,0
+"Resolution, callbacks",5,shaka,5.3.9,3,2,0,0
+"Resolution, callbacks",5,shaka,5.2.12,0,5,0,0
+"Resolution, callbacks",5,dashjs-pr4868,pr4868-5.1.0,0,0,0,5
+Late entry,4,shaka,5.4.0,4,0,0,0
+Late entry,4,shaka,5.3.9,2,2,0,0
+Late entry,4,shaka,5.2.12,1,3,0,0
+Late entry,4,dashjs-pr4868,pr4868-5.1.0,2,1,0,1
+"Ad length, return point",7,shaka,5.4.0,3,4,0,0
+"Ad length, return point",7,shaka,5.3.9,3,4,0,0
+"Ad length, return point",7,shaka,5.2.12,5,2,0,0
+"Ad length, return point",7,dashjs-pr4868,pr4868-5.1.0,4,2,0,1
+Seeks and state,5,shaka,5.4.0,5,0,0,0
+Seeks and state,5,shaka,5.3.9,4,1,0,0
+Seeks and state,5,shaka,5.2.12,4,1,0,0
+Seeks and state,5,dashjs-pr4868,pr4868-5.1.0,4,1,0,0

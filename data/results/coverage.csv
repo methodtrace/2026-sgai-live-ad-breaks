@@ -1,0 +1,70 @@
+specification,clause,requirement,strength,cases,status,note
+HLS draft-22,D.1,Load the interstitial resource after the primary is buffered to the scheduled time,SHOULD,"v-uri, v-list",tested,
+HLS draft-22,D.1,Play interstitial whose variants differ from the primary,definition,"v-hd, v-ad-noaudio",partly,Resolution and missing audio only; different codec and multi-variant ad not tested
+HLS draft-22,D.1,Client without interstitial support ignores the events,SHOULD,v-uri and others on non-implementing players,tested,Reported in text only
+HLS draft-22,D.1,Ignore interstitials scheduled inside other interstitials,MUST,,untested,No asset playlist carries an interstitial tag
+HLS draft-22,D.2 X-ASSET-URI,Schedule and play a single asset,definition; no-CUE start is SHOULD,"v-uri, l-uri, ext-live, apple",tested,
+HLS draft-22,D.2 X-ASSET-LIST,Play listed assets back-to-back in array order,SHOULD,"v-list, l-list",partly,Order tested; a gap between items is not scored on its own
+HLS draft-22,D.2 X-RESUME-OFFSET,Resume primary at START-DATE plus the offset,definition,"v-uri, v-resume-pos",partly,0 and positive values; negative (signed) values not tested
+HLS draft-22,D.2 X-RESUME-OFFSET,Absent offset equals the interstitial duration,definition,"v-resume-omit, l-list, l-join",tested,"l-join row checks only that the primary returns, not where"
+HLS draft-22,D.2 X-PLAYOUT-LIMIT,End the interstitial at the limit,SHOULD,v-limit,tested,Single asset; limit across a list not tested
+HLS draft-22,D.2 X-PLAYOUT-LIMIT,"Without a limit, end at the end of the asset(s)",MUST,"ext-live, v-uri",tested,"Row scores an early cut; the sentence states the end point, so an early cut violates it by implication"
+HLS draft-22,D.2 (last paragraph),Limit below duration with no offset: resumption offset is the limit,definition,v-limit,tested,
+HLS draft-22,D.2 X-SNAP OUT,Enter at the segment boundary nearest START-DATE,SHOULD,"v-snap, v-mid (control)",tested,"One phase, 0.6 s into a segment; OUT and IN scored together"
+HLS draft-22,D.2 X-SNAP IN,Resume at the segment boundary nearest the resumption point,SHOULD,v-snap,partly,Resume offset 0 makes the IN boundary equal to the OUT boundary; IN alone not tested
+HLS draft-22,D.2 X-SNAP,"Several playlists contributing: earliest boundary out, latest boundary in",SHOULD,,untested,Audio and video boundaries coincide in the test media
+HLS draft-22,D.2 X-RESTRICT SKIP,No forward seek or faster rate while the interstitial plays,MUST NOT,,untested,v-jump and v-jump-again carry SKIP but no run seeks or changes rate during an ad
+HLS draft-22,D.2 X-RESTRICT JUMP,No user seek across START-DATE without first playing the interstitial,MUST NOT,"v-jump, v-seekover (control)",partly,Draft places enforcement at the player UI; the runs make script seeks on the library. Landing point is implied only
+HLS draft-22,D.2 X-RESTRICT JUMP,JUMP also holds when the interstitial was already played,MUST NOT,v-jump-again,partly,Same UI-level limit
+HLS draft-22,D.2 X-RESTRICT JUMP,Seek across several interstitials: play at least one,SHOULD,,untested,All restricted streams hold one interstitial
+HLS draft-22,"D.2 X-CONTENT-MAY-VARY, X-TIMELINE-OCCUPIES, X-TIMELINE-STYLE",Defaults and unrecognized values; timeline presentation,should / MAY,,untested,Concern application UI and coordinated playback; not observable in this harness
+HLS draft-22,D.2 (no CUE),Interstitial without CUE starts at START-DATE,SHOULD,"v-uri, v-mid",tested,
+HLS draft-22,D.2 (same time),Same-time interstitials play in tag order; offsets are cumulative,SHOULD; definition,v-two,partly,"Both offsets are 0, so a non-cumulative client also passes"
+HLS draft-22,D.2 (resumption before start),Do not play again unless the user moves the playhead back before the start,SHOULD NOT,v-replay,partly,Replay after a seek back tested; the prohibition needs a negative offset and is not tested
+HLS draft-22,"D.2, F (preload)",Load at a random point inside the Preload date range,SHOULD,l-preload,partly,Load inside the window tested; randomness needs more runs
+HLS draft-22,D.2 (preload),Do not load later than without the Preload tag; steps A and B; ignore Preload in a playlist with EXT-X-ENDLIST,SHOULD / SHOULD NOT,,untested,No VOD preload stream; the fallback load time is observed but not scored
+HLS draft-22,F,"Discard the preload if URI, target class or tag no longer match",SHOULD / SHOULD NOT,,untested,"No player preloads, so there is nothing to discard"
+HLS draft-22,D.3,"Skip button offset, duration, label and JSON override",definition; default label SHOULD,,untested,Skip button belongs to application UI
+HLS draft-22,D.4,_HLS_primary_id on interstitial requests,SHOULD,v-uri,partly,"Presence tested; equality with the session header, and one value per session, not tested. the check also accepts the header alone"
+HLS draft-22,D.4,Client without the session header puts _HLS_primary_id on the primary request,SHOULD (conditional),v-uri,tested,
+HLS draft-22,D.4,_HLS_start_offset when live playback starts in an interstitial,SHOULD,l-join,partly,Presence tested; the value is recorded but not compared with the true offset
+HLS draft-22,D.5,Seek into the replaced range begins the interstitial from its start,SHOULD,v-seekinto,tested,
+HLS draft-22,D.5,Failed asset or list request cancels with resume offset 0,SHOULD,"v-asset404, v-list404",tested,
+HLS draft-22,D.5,Failed item in a list is skipped,SHOULD,v-item404,tested,First item only
+HLS draft-22,D.5,Empty ASSETS: apply the resume offset without ad content,SHOULD,v-empty,partly,"Offset is 0, so ignoring it looks the same; needs a non-zero offset, and an absent one"
+HLS draft-22,D.5,Allow up to a minute for asset and list responses,SHOULD,,untested,No delayed response injected
+HLS draft-22,4.4.5.1 CUE=PRE,"Trigger before primary playback begins, wherever it begins",definition,"v-pre, v-pod, l-pre",partly,Start at 0 and live join; a non-zero VOD start position not tested
+HLS draft-22,4.4.5.1 CUE=POST,Trigger after the primary played to its end without error,definition,"v-post, v-pod",tested,
+HLS draft-22,4.4.5.1 CUE=ONCE,Do not trigger again on replay,SHOULD NOT,"v-once, v-replay (control)",tested,Discriminating only for players that pass v-replay; Media3 does not
+HLS draft-22,4.4.5.1,Consolidate several tags with the same ID,definition,,untested,Each stream carries one tag per ID
+HLS draft-22,4.4.5.1,Ignore tags with illegal syntax; treat a missing time zone as UTC,SHOULD,,untested,All generated tags are valid and use Z
+HLS draft-22,none,Ad media segment fails after start; still picture,no clause,"v-seg404, l-list, l-pre, ext-live",tested,Informative rows
+ISO/IEC 23009-1:2026,5.16.2.2.1 step 2; Table 57 ERT,Resolve the alternative MPD between ERT and PRT,definition,"d-sgai, d-resolve",partly,Early bound scored; the 60 s default for an absent attribute not tested
+ISO/IEC 23009-1:2026,5.16.2.2.1 step 2,Failed or invalid resolution: main continues seamlessly,definition,d-noad,partly,"404 only; invalid MPD, missing ad segments and timeout not tested"
+ISO/IEC 23009-1:2026,5.16.2.2.1 step 3; 5.16.4,Replace: alternative plays at PRT and main is not displayed,shall (5.16.1); definition,"d-sgai, dv-uri",tested,@url row is informative
+ISO/IEC 23009-1:2026,Table 57 RT,Replace: resume at PRT + APDA,definition,"dv-uri, dv-nojump",tested,
+ISO/IEC 23009-1:2026,5.16.3; Table 57,Insert: play and resume at PRTA,definition,dv-insert,tested,Insert with maxDuration not tested
+ISO/IEC 23009-1:2026,5.16.1,Transitions without gaps,"definition (""expected"")",all DASH cases,partly,"computed for every DASH run, not a row of Table A2"
+ISO/IEC 23009-1:2026,5.16.2.2.1 step 5,Live resumption trimmed to live edge or time-shift buffer start,definition,,untested,No live event with a returnOffset beyond the edge or outside the buffer
+ISO/IEC 23009-1:2026,5.16.2.2.1; Table 61,Execute on join inside the active interval,definition,d-join,tested,"One phase, about 5 s into the event"
+ISO/IEC 23009-1:2026,5.16.2.2.1; 5.16.2.2.6,"Seek beyond EAP does not execute; seek to PRT..EAP executes late, from the start of the ad",definition,"dv-seekover, dv-late",tested,
+ISO/IEC 23009-1:2026,5.16.2.2.1,Seeking inside the alternative does not re-execute the event,definition,,untested,No run seeks during an ad
+ISO/IEC 23009-1:2026,5.16.2.2.4,Event update changes duration or return point of a running event,definition,,untested,Test streams send no Event@status=update
+ISO/IEC 23009-1:2026,5.16.2.2.5,"Several overlapping active events: priority by PRT, next one on failure",definition,,untested,One event active at a time
+ISO/IEC 23009-1:2026,Table 62 @returnOffset,Resume at PRT + returnOffset; does not shorten the alternative,definition,dv-return,tested,Shorter-than-ad offset only; offset with late execution not tested
+ISO/IEC 23009-1:2026,Table 62 @clip=true,Late execution ends at PRT + maxDuration,shall,dv-late,tested,Return point left without a verdict because Tables 57 and 62 disagree
+ISO/IEC 23009-1:2026,Table 62 @clip=false,Late execution ends at PRTA + maxDuration; resume at PRTA + APDA,shall,,untested,Return point left without a verdict because Tables 57 and 62 disagree
+ISO/IEC 23009-1:2026,Table 62 @startWithOffset,Start the alternative at PRTA - PRT,definition,,untested,No stream sets it; the default (start from the beginning) is tested with dv-late and d-join
+ISO/IEC 23009-1:2026,Table 63 @maxDuration,Terminate a longer alternative at maxDuration,shall,dv-maxdur,tested,Replace only
+ISO/IEC 23009-1:2026,Table 63 @maxDuration=0,Event not executed,definition,dv-zero,tested,
+ISO/IEC 23009-1:2026,Table 63 @executeOnce,Execute only on first traversal; default is unrestricted,definition,"dv-once, dv-replay",tested,
+ISO/IEC 23009-1:2026,Table 63 @noJump=1,Seek across executes the event,definition,dv-nojump,partly,One event; several no-jump events not tested
+ISO/IEC 23009-1:2026,Table 63 @noJump=2,Only the latest no-jump event executes,shall,,untested,No stream sets 2 or holds several no-jump events
+ISO/IEC 23009-1:2026,Table 63 @skipAfter,Rest of the alternative may be skipped after this offset,definition,,untested,User action; no run seeks during an ad
+ISO/IEC 23009-1:2026,Table 63 @serviceDescriptionId,Apply the referenced ServiceDescription,definition,,untested,No stream sets it
+ISO/IEC 23009-1:2026,Table 63 @uri; C.4,MPD anchors change the start and length of the alternative,definition,,untested,No anchor in any event URI
+ISO/IEC 23009-1:2026,5.3.2.6.1,Do not resolve a Linked Period before PeriodStart minus its offset,"prohibition (""are not to be"")",d-sgai,partly,Offset 0 only (Livesim2); default of 60 s not tested. First ad frame stands in for PeriodStart
+ISO/IEC 23009-1:2026,5.3.2.6.3,Merge the imported MPD into the Linked Period,reference model,d-sgai,partly,Two plain ads play; element precedence and failed import not tested
+ISO/IEC 23009-1:2026,8.14,"Play a List MPD, including regular Periods",shall (content); client by implication,d-sgai,partly,Linked Periods only; mostly constrains content
+ISO/IEC 23009-1:2026,8.15,Accept a Single-Period Static MPD as imported content,shall (content); client by implication,d-sgai,partly,"Ad MPDs carry mediaPresentationDuration, which the profile forbids, so no conforming SPS MPD was tested"
+ISO/IEC 23009-1:2026,5.10.4.5 callback,Callback events at each ad start and end are sent,expected,d-sgai,tested,Outside 5.16

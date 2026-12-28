@@ -1,0 +1,40 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,plays,pass,"breaks=1 len=16.32 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,no_stall,fail,stall=22.43,continuity: no primary stall over 2 s outside breaks
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,no_blank,fail,without moving picture=23.47,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-hlsjs-r1-1798136200,cur5-offset,l-list,hlsjs,1.7.5,1,live_resume,fail,pdt jump=-7.42,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,plays,pass,"breaks=1 len=16.31 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,no_stall,fail,stall=22.31,continuity: no primary stall over 2 s outside breaks
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,no_blank,fail,without moving picture=23.35,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-hlsjs-r2-1798136320,cur5-offset,l-list,hlsjs,1.7.5,2,live_resume,fail,pdt jump=-7.5,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,plays,pass,"breaks=1 len=16.61 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,no_stall,fail,stall=22.53,continuity: no primary stall over 2 s outside breaks
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,no_blank,fail,without moving picture=23.58,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-hlsjs-r3-1798136440,cur5-offset,l-list,hlsjs,1.7.5,3,live_resume,fail,pdt jump=-7.23,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-uri-hlsjs-r1-1798136200,cur5-offset,l-uri,hlsjs,1.7.5,1,plays,pass,"breaks=2 len=8.26 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-hlsjs-r1-1798136200,cur5-offset,l-uri,hlsjs,1.7.5,1,no_stall,fail,stall=21.99,continuity: no primary stall over 2 s outside breaks
+l-uri-hlsjs-r1-1798136200,cur5-offset,l-uri,hlsjs,1.7.5,1,no_blank,fail,without moving picture=23.02,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-hlsjs-r1-1798136200,cur5-offset,l-uri,hlsjs,1.7.5,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-hlsjs-r1-1798136200,cur5-offset,l-uri,hlsjs,1.7.5,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-hlsjs-r1-1798136200,cur5-offset,l-uri,hlsjs,1.7.5,1,live_resume,fail,pdt jump=-15.44,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-uri-hlsjs-r2-1798136320,cur5-offset,l-uri,hlsjs,1.7.5,2,plays,pass,breaks=1 len=8.32 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-hlsjs-r2-1798136320,cur5-offset,l-uri,hlsjs,1.7.5,2,no_stall,fail,stall=21.95,continuity: no primary stall over 2 s outside breaks
+l-uri-hlsjs-r2-1798136320,cur5-offset,l-uri,hlsjs,1.7.5,2,no_blank,fail,without moving picture=22.98,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-hlsjs-r2-1798136320,cur5-offset,l-uri,hlsjs,1.7.5,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-hlsjs-r2-1798136320,cur5-offset,l-uri,hlsjs,1.7.5,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-hlsjs-r2-1798136320,cur5-offset,l-uri,hlsjs,1.7.5,2,live_resume,fail,pdt jump=-15.33,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-uri-hlsjs-r3-1798136440,cur5-offset,l-uri,hlsjs,1.7.5,3,plays,pass,breaks=1 len=8.48 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-hlsjs-r3-1798136440,cur5-offset,l-uri,hlsjs,1.7.5,3,no_stall,fail,stall=21.95,continuity: no primary stall over 2 s outside breaks
+l-uri-hlsjs-r3-1798136440,cur5-offset,l-uri,hlsjs,1.7.5,3,no_blank,fail,without moving picture=23.02,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-hlsjs-r3-1798136440,cur5-offset,l-uri,hlsjs,1.7.5,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-hlsjs-r3-1798136440,cur5-offset,l-uri,hlsjs,1.7.5,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-hlsjs-r3-1798136440,cur5-offset,l-uri,hlsjs,1.7.5,3,live_resume,fail,pdt jump=-15.25,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"

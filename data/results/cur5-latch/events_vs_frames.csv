@@ -1,0 +1,10 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur5-latch,l-list,hlsjs,1.7.5,1,3,,,2,0,2,0,19.4,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.3
+cur5-latch,l-list,hlsjs,1.7.5,2,3,,,2,0,2,0,19.8,0.0,ad_a 8.0; ad_b 8.6; ad_a 3.2
+cur5-latch,l-list,hlsjs,1.7.5,3,3,,,2,0,2,0,19.5,0.0,ad_a 7.9; ad_b 8.4; ad_a 3.3
+cur5-latch,l-uri,hlsjs,1.7.5,1,2,,,1,0,1,0,11.3,0.0,ad_a 8.1; ad_a 3.2
+cur5-latch,l-uri,hlsjs,1.7.5,2,2,,,1,0,1,0,11.3,0.0,ad_a 8.0; ad_a 3.3
+cur5-latch,l-uri,hlsjs,1.7.5,3,2,,,1,0,1,0,10.6,0.0,ad_a 7.8; ad_a 2.8
+cur5-latch,l-uri-p15,hlsjs,1.7.5,1,2,,,1,0,1,0,9.7,0.0,ad_a 8.0; ad_a 1.6
+cur5-latch,l-uri-p15,hlsjs,1.7.5,2,2,,,1,0,1,0,10.3,0.0,ad_a 8.1; ad_a 2.2
+cur5-latch,l-uri-p15,hlsjs,1.7.5,3,2,,,1,0,1,0,10.1,0.0,ad_a 8.5; ad_a 1.7

@@ -1,0 +1,338 @@
+[
+{
+"id": "n01-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=60,form=list1,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n02-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=10,win=36,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": null
+},
+{
+"id": "n03-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=40,win=24,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n04-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=40,win=24,form=uri,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n05-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=0,win=36,form=uri,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n06-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=10,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "pass"
+},
+{
+"id": "n07-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n08-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=36,form=list2,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n09-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n10-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=0,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "pass"
+},
+{
+"id": "n11-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=60,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n12-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=10,win=24,form=list1,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": null
+},
+{
+"id": "n13-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n14-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=60,form=uri,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n01-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=60,form=list1,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n02-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=10,win=36,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": null
+},
+{
+"id": "n03-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=40,win=24,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n04-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=40,win=24,form=uri,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n05-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=0,win=36,form=uri,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n06-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=10,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "pass"
+},
+{
+"id": "n07-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n08-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=36,form=list2,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n09-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n10-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=0,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "pass"
+},
+{
+"id": "n11-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=60,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n12-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=10,win=24,form=list1,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": null
+},
+{
+"id": "n13-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n14-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=60,form=uri,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n01-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=60,form=list1,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n02-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=10,win=36,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": null
+},
+{
+"id": "n03-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=40,win=24,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n04-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=40,win=24,form=uri,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n05-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=0,win=36,form=uri,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n06-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=10,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "pass"
+},
+{
+"id": "n07-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n08-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=36,form=list2,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n09-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n10-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=0,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted": "pass"
+},
+{
+"id": "n11-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=60,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n12-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=10,win=24,form=list1,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": null
+},
+{
+"id": "n13-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted": "fail"
+},
+{
+"id": "n14-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=60,form=uri,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted": "fail"
+}
+]

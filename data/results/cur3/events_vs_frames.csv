@@ -1,0 +1,235 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur3,d-join,shaka,v5.3.9,1,1,1,1,1,0,2,0,15.6,0.0,ad_a 8.1; ad_b 7.6
+cur3,d-join,shaka,v5.3.9,2,1,1,1,1,0,2,0,16.2,0.0,ad_b 8.1; ad_a 8.1
+cur3,d-join,shaka,v5.3.9,3,1,1,1,1,0,2,0,16.2,0.0,ad_b 8.1; ad_a 8.1
+cur3,d-noad,shaka,v5.3.9,1,2,2,0,0,2,0,0,0,0.0,
+cur3,d-noad,shaka,v5.3.9,2,2,2,0,0,2,0,0,0,0.0,
+cur3,d-noad,shaka,v5.3.9,3,2,2,0,0,2,0,0,0,0.0,
+cur3,d-none,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,d-none,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,d-none,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,d-resolve,shaka,v5.3.9,1,2,2,2,1,0,2,0,18.7,0.0,ad_b 8.1; ad_a 8.1; ad_b 2.5
+cur3,d-resolve,shaka,v5.3.9,2,2,2,2,1,0,2,0,17.6,0.0,ad_a 8.1; ad_b 8.1; ad_a 1.5
+cur3,d-resolve,shaka,v5.3.9,3,2,2,2,1,0,2,0,18.7,0.0,ad_b 8.1; ad_a 8.1; ad_b 2.5
+cur3,d-sgai,shaka,v5.3.9,1,2,2,2,1,0,2,0,17.7,0.0,ad_a 7.6; ad_b 8.1; ad_a 2.0
+cur3,d-sgai,shaka,v5.3.9,2,2,2,2,1,0,2,0,18.1,0.0,ad_b 8.1; ad_a 8.1; ad_b 2.0
+cur3,d-sgai,shaka,v5.3.9,3,2,2,2,1,0,2,0,18.7,0.0,ad_a 8.1; ad_b 8.1; ad_a 2.5
+cur3,dv-insert,shaka,v5.3.9,1,1,1,1,1,0,1,0,7.6,0.0,ad_a 7.6
+cur3,dv-insert,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-insert,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-late,shaka,v5.3.9,1,1,1,1,1,0,0,1,5.1,0.0,ad_a 5.1
+cur3,dv-late,shaka,v5.3.9,2,1,1,1,1,0,0,1,5.0,0.0,ad_a 5.0
+cur3,dv-late,shaka,v5.3.9,3,1,1,1,1,0,0,1,5.0,0.0,ad_a 5.0
+cur3,dv-maxdur,shaka,v5.3.9,1,1,1,1,1,0,0,1,8.1,0.0,ad_long 8.1
+cur3,dv-maxdur,shaka,v5.3.9,2,1,1,1,1,0,0,1,7.6,0.0,ad_long 7.6
+cur3,dv-maxdur,shaka,v5.3.9,3,1,1,1,1,0,0,1,7.6,0.0,ad_long 7.6
+cur3,dv-nojump,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-nojump,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-nojump,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-once,shaka,v5.3.9,1,2,2,2,2,0,2,0,15.6,0.0,ad_a 7.6; ad_a 8.1
+cur3,dv-once,shaka,v5.3.9,2,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,dv-once,shaka,v5.3.9,3,2,2,2,2,0,2,0,15.6,0.0,ad_a 7.6; ad_a 8.1
+cur3,dv-replay,shaka,v5.3.9,1,2,2,2,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.1
+cur3,dv-replay,shaka,v5.3.9,2,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,dv-replay,shaka,v5.3.9,3,2,2,2,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.1
+cur3,dv-return,shaka,v5.3.9,1,1,1,1,1,0,0,1,4.5,0.0,ad_a 4.5
+cur3,dv-return,shaka,v5.3.9,2,1,1,1,1,0,0,1,4.5,0.0,ad_a 4.5
+cur3,dv-return,shaka,v5.3.9,3,1,1,1,1,0,0,1,4.0,0.0,ad_a 4.0
+cur3,dv-seekover,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,dv-seekover,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,dv-seekover,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,dv-uri,shaka,v5.3.9,1,1,1,1,1,0,1,0,7.6,0.0,ad_a 7.6
+cur3,dv-uri,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-uri,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-url,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-url,shaka,v5.3.9,2,1,1,1,1,0,1,0,7.6,0.0,ad_a 7.6
+cur3,dv-url,shaka,v5.3.9,3,1,1,1,1,0,1,0,7.6,0.0,ad_a 7.6
+cur3,dv-zero,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-zero,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,dv-zero,shaka,v5.3.9,3,1,1,1,1,0,1,0,7.6,0.0,ad_a 7.6
+cur3,l-join,hlsjs,1.7.5,1,2,,,2,0,0,1,59.5,0.0,ad_a 2.0; ad_b 57.5
+cur3,l-join,hlsjs,1.7.5,2,2,,,2,0,0,1,59.4,0.0,ad_a 2.0; ad_b 57.4
+cur3,l-join,hlsjs,1.7.5,3,2,,,2,0,0,1,59.5,0.0,ad_a 2.0; ad_b 57.5
+cur3,l-join,shaka,v5.3.9,1,3,3,3,2,0,1,1,15.2,0.0,ad_a 1.5; ad_b 8.1; ad_a 5.6
+cur3,l-join,shaka,v5.3.9,2,3,3,3,2,0,1,1,14.6,0.0,ad_a 1.0; ad_b 8.1; ad_a 5.5
+cur3,l-join,shaka,v5.3.9,3,3,3,3,2,0,1,1,14.6,0.0,ad_a 1.0; ad_b 8.1; ad_a 5.5
+cur3,l-list,hlsjs,1.7.5,1,2,,,1,4,0,0,0,31.2,
+cur3,l-list,hlsjs,1.7.5,2,2,,,1,4,0,0,0,31.2,
+cur3,l-list,hlsjs,1.7.5,3,2,,,1,4,0,0,0,31.2,
+cur3,l-list,shaka,v5.3.9,1,3,3,3,2,0,2,0,19.7,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.5
+cur3,l-list,shaka,v5.3.9,2,3,3,3,2,0,2,0,19.7,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.5
+cur3,l-list,shaka,v5.3.9,3,3,3,3,2,0,2,0,19.2,0.0,ad_a 8.1; ad_b 7.6; ad_a 3.5
+cur3,l-none,hlsjs,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur3,l-none,hlsjs,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur3,l-none,hlsjs,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur3,l-none,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,l-none,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,l-none,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,l-pre,hlsjs,1.7.5,1,1,,,1,2,1,0,8.1,12.1,ad_a 8.1
+cur3,l-pre,hlsjs,1.7.5,2,1,,,1,2,1,0,8.1,12.1,ad_a 8.1
+cur3,l-pre,hlsjs,1.7.5,3,1,,,1,2,1,0,8.1,12.1,ad_a 8.1
+cur3,l-pre,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,l-pre,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,l-pre,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,l-preload,hlsjs,1.7.5,1,2,,,1,4,0,0,0,31.2,
+cur3,l-preload,hlsjs,1.7.5,2,2,,,1,4,0,0,0,31.2,
+cur3,l-preload,hlsjs,1.7.5,3,2,,,1,4,0,0,0,31.2,
+cur3,l-preload,shaka,v5.3.9,1,3,3,3,2,0,2,0,19.7,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.5
+cur3,l-preload,shaka,v5.3.9,2,3,3,3,2,0,2,0,19.7,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.5
+cur3,l-preload,shaka,v5.3.9,3,3,3,3,2,0,2,0,19.7,0.0,ad_a 8.1; ad_b 8.1; ad_a 3.5
+cur3,l-uri,hlsjs,1.7.5,1,2,,,1,4,0,0,0,31.2,
+cur3,l-uri,hlsjs,1.7.5,2,2,,,1,4,0,0,0,31.2,
+cur3,l-uri,hlsjs,1.7.5,3,2,,,1,4,0,0,0,31.2,
+cur3,l-uri,shaka,v5.3.9,1,2,2,2,1,0,1,0,11.6,0.0,ad_a 8.1; ad_a 3.5
+cur3,l-uri,shaka,v5.3.9,2,2,2,2,1,0,1,0,11.1,0.0,ad_a 7.6; ad_a 3.5
+cur3,l-uri,shaka,v5.3.9,3,2,2,2,1,0,1,0,11.6,0.0,ad_a 8.1; ad_a 3.5
+cur3,v-ad-noaudio,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_vo 8.1
+cur3,v-ad-noaudio,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_vo 8.1
+cur3,v-ad-noaudio,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_vo 8.1
+cur3,v-ad-noaudio,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_vo 8.1
+cur3,v-ad-noaudio,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_vo 8.1
+cur3,v-ad-noaudio,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_vo 8.1
+cur3,v-asset404,hlsjs,1.7.5,1,0,,,0,1,0,0,0,0.0,
+cur3,v-asset404,hlsjs,1.7.5,2,0,,,0,1,0,0,0,0.0,
+cur3,v-asset404,hlsjs,1.7.5,3,0,,,0,1,0,0,0,0.0,
+cur3,v-asset404,shaka,v5.3.9,1,1,1,0,0,1,0,0,0,0.0,
+cur3,v-asset404,shaka,v5.3.9,2,1,1,0,0,1,0,0,0,0.0,
+cur3,v-asset404,shaka,v5.3.9,3,1,1,0,0,1,0,0,0,0.0,
+cur3,v-empty,hlsjs,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur3,v-empty,hlsjs,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur3,v-empty,hlsjs,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur3,v-empty,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,v-empty,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,v-empty,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,v-hd,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_hd 8.1
+cur3,v-hd,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_hd 8.1
+cur3,v-hd,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_hd 8.1
+cur3,v-hd,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_hd 8.1
+cur3,v-hd,shaka,v5.3.9,2,1,1,1,1,0,1,0,7.6,0.0,ad_hd 7.6
+cur3,v-hd,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_hd 8.1
+cur3,v-item404,hlsjs,1.7.5,1,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+cur3,v-item404,hlsjs,1.7.5,2,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+cur3,v-item404,hlsjs,1.7.5,3,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+cur3,v-item404,shaka,v5.3.9,1,2,2,1,1,1,1,0,8.1,0.0,ad_b 8.1
+cur3,v-item404,shaka,v5.3.9,2,2,2,1,1,1,1,0,8.1,0.0,ad_b 8.1
+cur3,v-item404,shaka,v5.3.9,3,2,2,1,1,1,1,0,8.1,0.0,ad_b 8.1
+cur3,v-jump-again,hlsjs,1.7.5,1,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-jump-again,hlsjs,1.7.5,2,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-jump-again,hlsjs,1.7.5,3,2,,,2,0,2,0,15.6,0.0,ad_a 8.1; ad_a 7.6
+cur3,v-jump-again,shaka,v5.3.9,1,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-jump-again,shaka,v5.3.9,2,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-jump-again,shaka,v5.3.9,3,2,2,2,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-jump,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-jump,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-jump,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-jump,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-jump,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-jump,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-limit,hlsjs,1.7.5,1,1,,,1,0,0,1,12.1,0.0,ad_long 12.1
+cur3,v-limit,hlsjs,1.7.5,2,1,,,1,0,0,1,12.1,0.0,ad_long 12.1
+cur3,v-limit,hlsjs,1.7.5,3,1,,,1,0,0,1,12.1,0.0,ad_long 12.1
+cur3,v-limit,shaka,v5.3.9,1,1,1,1,1,0,0,1,11.6,0.0,ad_long 11.6
+cur3,v-limit,shaka,v5.3.9,2,1,1,1,1,0,0,1,11.6,0.0,ad_long 11.6
+cur3,v-limit,shaka,v5.3.9,3,1,1,1,1,0,0,1,12.1,0.0,ad_long 12.1
+cur3,v-list,hlsjs,1.7.5,1,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-list,hlsjs,1.7.5,2,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-list,hlsjs,1.7.5,3,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-list,shaka,v5.3.9,1,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-list,shaka,v5.3.9,2,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-list,shaka,v5.3.9,3,2,2,2,2,0,2,0,16.1,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-list404,hlsjs,1.7.5,1,0,,,0,1,0,0,0,0.0,
+cur3,v-list404,hlsjs,1.7.5,2,0,,,0,1,0,0,0,0.0,
+cur3,v-list404,hlsjs,1.7.5,3,0,,,0,1,0,0,0,0.0,
+cur3,v-list404,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,v-list404,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,v-list404,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,v-mid,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-mid,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-mid,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-mid,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-mid,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-mid,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-none,hlsjs,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur3,v-none,hlsjs,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur3,v-none,hlsjs,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur3,v-none,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,v-none,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,v-none,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,v-once,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-once,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-once,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-once,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-once,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-once,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pod,hlsjs,1.7.5,1,4,,,3,0,3,0,43.9,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 19.6
+cur3,v-pod,hlsjs,1.7.5,2,4,,,3,0,3,0,43.9,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 19.7
+cur3,v-pod,hlsjs,1.7.5,3,4,,,3,0,3,0,43.8,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 19.6
+cur3,v-pod,shaka,v5.3.9,1,4,4,4,4,0,4,0,32.3,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1
+cur3,v-pod,shaka,v5.3.9,2,4,4,4,4,0,4,0,32.3,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1
+cur3,v-pod,shaka,v5.3.9,3,4,4,4,4,0,4,0,32.3,0.0,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1
+cur3,v-post,hlsjs,1.7.5,1,1,,,0,0,0,0,18.7,0.0,ad_a 18.7
+cur3,v-post,hlsjs,1.7.5,2,1,,,0,0,0,0,18.6,0.0,ad_a 18.6
+cur3,v-post,hlsjs,1.7.5,3,1,,,0,0,0,0,18.6,0.0,ad_a 18.6
+cur3,v-post,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-post,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-post,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pre,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pre,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pre,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pre,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pre,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-pre,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-replay,hlsjs,1.7.5,1,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-replay,hlsjs,1.7.5,2,2,,,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-replay,hlsjs,1.7.5,3,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-replay,shaka,v5.3.9,1,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-replay,shaka,v5.3.9,2,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-replay,shaka,v5.3.9,3,2,2,2,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.1
+cur3,v-resume-omit,hlsjs,1.7.5,1,0,,,0,1,0,0,0,0.0,
+cur3,v-resume-omit,hlsjs,1.7.5,2,0,,,0,1,0,0,0,0.0,
+cur3,v-resume-omit,hlsjs,1.7.5,3,0,,,0,1,0,0,0,0.0,
+cur3,v-resume-omit,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-omit,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-omit,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-pos,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-pos,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-pos,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-pos,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-pos,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-resume-pos,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-seekinto,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-seekinto,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-seekinto,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-seekinto,shaka,v5.3.9,1,1,1,1,1,0,0,1,4.0,0.0,ad_a 4.0
+cur3,v-seekinto,shaka,v5.3.9,2,1,1,1,1,0,0,1,4.0,0.0,ad_a 4.0
+cur3,v-seekinto,shaka,v5.3.9,3,1,1,1,1,0,0,1,4.0,0.0,ad_a 4.0
+cur3,v-seekover,hlsjs,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur3,v-seekover,hlsjs,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur3,v-seekover,hlsjs,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur3,v-seekover,shaka,v5.3.9,1,0,0,0,0,0,0,0,0,0.0,
+cur3,v-seekover,shaka,v5.3.9,2,0,0,0,0,0,0,0,0,0.0,
+cur3,v-seekover,shaka,v5.3.9,3,0,0,0,0,0,0,0,0,0.0,
+cur3,v-seg404,hlsjs,1.7.5,1,1,,,0,7,1,0,13.1,0.0,ad_a 13.1
+cur3,v-seg404,hlsjs,1.7.5,2,1,,,0,7,1,0,13.1,0.0,ad_a 13.1
+cur3,v-seg404,hlsjs,1.7.5,3,1,,,0,7,1,0,13.6,0.0,ad_a 13.6
+cur3,v-seg404,shaka,v5.3.9,1,1,1,0,0,1,0,0,0,0.0,
+cur3,v-seg404,shaka,v5.3.9,2,1,1,0,0,1,0,0,0,0.0,
+cur3,v-seg404,shaka,v5.3.9,3,1,1,0,0,1,0,0,0,0.0,
+cur3,v-snap,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-snap,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-snap,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-snap,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-snap,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-snap,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-two,hlsjs,1.7.5,1,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-two,hlsjs,1.7.5,2,2,,,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-two,hlsjs,1.7.5,3,2,,,2,0,2,0,16.1,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-two,shaka,v5.3.9,1,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-two,shaka,v5.3.9,2,2,2,2,2,0,2,0,16.2,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-two,shaka,v5.3.9,3,2,2,2,2,0,2,0,16.1,0.0,ad_a 8.1; ad_b 8.1
+cur3,v-uri,hlsjs,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-uri,hlsjs,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-uri,hlsjs,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-uri,shaka,v5.3.9,1,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-uri,shaka,v5.3.9,2,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1
+cur3,v-uri,shaka,v5.3.9,3,1,1,1,1,0,1,0,8.1,0.0,ad_a 8.1

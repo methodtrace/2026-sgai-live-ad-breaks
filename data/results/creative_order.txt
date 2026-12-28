@@ -1,0 +1,7 @@
+companion study, HLS on demand: {'as expected': 216}
+companion study, HLS live: {'as expected': 42}
+companion study, DASH live: {'as expected': 3, 'order not fixed by the stream': 6}
+companion study, DASH on demand: {'as expected': 24}
+companion study, HLS live, proxy: {'as expected': 21}
+this paper, one ad or none due: as expected: 1054
+this paper, two ads due: as expected: 204

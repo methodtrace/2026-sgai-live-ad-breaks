@@ -1,0 +1,13 @@
+check,case,player,version,n,passes,verdict
+ext_full_ad,ext-live,hlsjs,1.7.5,3,0,fail
+ext_full_ad,ext-live,hlsjs-noinplace,1.7.5,3,3,pass
+ext_full_ad,ext-live,shaka,v5.3.9,3,3,pass
+no_blank,ext-live,hlsjs,1.7.5,3,3,pass
+no_blank,ext-live,hlsjs-noinplace,1.7.5,3,3,pass
+no_blank,ext-live,shaka,v5.3.9,3,3,pass
+no_stall,ext-live,hlsjs,1.7.5,3,3,pass
+no_stall,ext-live,hlsjs-noinplace,1.7.5,3,3,pass
+no_stall,ext-live,shaka,v5.3.9,3,3,pass
+plays,ext-live,hlsjs,1.7.5,3,3,pass
+plays,ext-live,hlsjs-noinplace,1.7.5,3,3,pass
+plays,ext-live,shaka,v5.3.9,3,3,pass

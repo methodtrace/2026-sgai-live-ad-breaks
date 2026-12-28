@@ -1,0 +1,13 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+ext-live-shaka-r1-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,1,plays,pass,"breaks=4 len=19.39 seq=ad_a,ad_a,ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+ext-live-shaka-r1-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+ext-live-shaka-r1-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+ext-live-shaka-r1-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,1,ext_full_ad,pass,"lens=[19.4, 10.1, 9.9, 10.3]","HLS D.2 (DURATION=10, X-RESUME-OFFSET=10): every interstitial on the external source that starts more than 25 s after the join is presented for its 10 s"
+ext-live-shaka-r2-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,2,plays,pass,"breaks=4 len=19.52 seq=ad_a,ad_a,ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+ext-live-shaka-r2-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+ext-live-shaka-r2-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+ext-live-shaka-r2-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,2,ext_full_ad,pass,"lens=[19.5, 10.0, 9.9, 10.3]","HLS D.2 (DURATION=10, X-RESUME-OFFSET=10): every interstitial on the external source that starts more than 25 s after the join is presented for its 10 s"
+ext-live-shaka-r3-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,3,plays,pass,"breaks=4 len=17.49 seq=ad_a,ad_a,ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+ext-live-shaka-r3-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+ext-live-shaka-r3-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,3,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+ext-live-shaka-r3-1798137737,cur6-ext-old,ext-live,shaka,v5.3.9,3,ext_full_ad,pass,"lens=[17.5, 10.6, 9.9, 10.3]","HLS D.2 (DURATION=10, X-RESUME-OFFSET=10): every interstitial on the external source that starts more than 25 s after the join is presented for its 10 s"

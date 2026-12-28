@@ -1,0 +1,13 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+ext-live-hlsjs-r1-1797893447,cur4-ext-old,ext-live,hlsjs,1.7.3,1,plays,pass,"breaks=4 len=8.64 seq=ad_a,ad_a,ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+ext-live-hlsjs-r1-1797893447,cur4-ext-old,ext-live,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+ext-live-hlsjs-r1-1797893447,cur4-ext-old,ext-live,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+ext-live-hlsjs-r1-1797893447,cur4-ext-old,ext-live,hlsjs,1.7.3,1,ext_full_ad,fail,"lens=[8.6, 6.7, 6.7, 6.0]","HLS D.2 (DURATION=10, X-RESUME-OFFSET=10): every interstitial on the external source that starts more than 25 s after the join is presented for its 10 s"
+ext-live-hlsjs-r2-1797893569,cur4-ext-old,ext-live,hlsjs,1.7.3,2,plays,pass,"breaks=4 len=6.02 seq=ad_a,ad_a,ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+ext-live-hlsjs-r2-1797893569,cur4-ext-old,ext-live,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+ext-live-hlsjs-r2-1797893569,cur4-ext-old,ext-live,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+ext-live-hlsjs-r2-1797893569,cur4-ext-old,ext-live,hlsjs,1.7.3,2,ext_full_ad,fail,"lens=[6.0, 6.6, 6.6, 6.6]","HLS D.2 (DURATION=10, X-RESUME-OFFSET=10): every interstitial on the external source that starts more than 25 s after the join is presented for its 10 s"
+ext-live-hlsjs-r3-1797893691,cur4-ext-old,ext-live,hlsjs,1.7.3,3,plays,pass,"breaks=4 len=8.2 seq=ad_a,ad_a,ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+ext-live-hlsjs-r3-1797893691,cur4-ext-old,ext-live,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+ext-live-hlsjs-r3-1797893691,cur4-ext-old,ext-live,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+ext-live-hlsjs-r3-1797893691,cur4-ext-old,ext-live,hlsjs,1.7.3,3,ext_full_ad,fail,"lens=[8.2, 6.1, 6.5, 6.8]","HLS D.2 (DURATION=10, X-RESUME-OFFSET=10): every interstitial on the external source that starts more than 25 s after the join is presented for its 10 s"

@@ -1,0 +1,110 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>harness player</title></head>
+<body>
+<div id="wrap" style="position:relative;width:640px;height:360px"><video id="v" muted playsinline style="width:640px;height:360px"></video><div id="ad" style="position:absolute;inset:0"></div></div>
+<script>
+// One page, one player. Query: p=<shaka|dashjs|hlsjs|videojs|native>, src=<manifest URL>.
+// Everything observable is pushed to window.__ev as {t, src, type, data}; t is ms since page start.
+const q = new URLSearchParams(location.search), P = q.get('p'), SRC = q.get('src');
+const T0 = performance.now(); window.__ev = [];
+function ev(src, type, data) { window.__ev.push({t: Math.round(performance.now() - T0), src, type, data: data === undefined ? null : data}); }
+window.onerror = (m) => ev('page', 'error', String(m));
+const v = document.getElementById('v');
+if (q.get('autoplay')) v.autoplay = true;   // diagnostic: the video element's autoplay attribute, off by default
+['loadedmetadata','playing','pause','waiting','seeking','seeked','ended','error','stalled'].forEach(n => v.addEventListener(n, () => ev('video', n, {ct: v.currentTime})));
+const cv = document.createElement('canvas'); cv.width = 16; cv.height = 9; const cx = cv.getContext('2d', {willReadFrequently: true});
+// Presented content: the colour of the top-left 16x9 cell of the frame (main grey, ad_a red, ad_b blue, ad_long green).
+function px() { return [...document.querySelectorAll('video')].map(el => { try { if (el.readyState < 2) return {rs: el.readyState, ct: el.currentTime}; cx.drawImage(el, 0, 0, 16, 9); const d = cx.getImageData(1, 1, 1, 1).data; return {c: [d[0], d[1], d[2]], ct: el.currentTime, paused: el.paused, shown: el.offsetParent !== null && getComputedStyle(el).visibility !== 'hidden' && getComputedStyle(el).display !== 'none'}; } catch (e) { return {err: String(e).slice(0, 60)}; } }); }
+window.__sample = () => ({px: px(), nvid: document.querySelectorAll('video').length, ct: v.currentTime, paused: v.paused, rs: v.readyState, buffered: v.buffered.length ? [v.buffered.start(0), v.buffered.end(v.buffered.length - 1)] : null, extra: window.__extra ? window.__extra() : null});
+function load(srcs) { return Promise.all(srcs.map(s => new Promise((ok, no) => { const e = document.createElement('script'); e.src = s; e.onload = ok; e.onerror = () => no(new Error('load ' + s)); document.head.appendChild(e); }))); }
+async function main() {
+  if (P === 'shaka') {
+    await load([`node_modules/${q.get('lib') || 'shaka-player'}/dist/shaka-player.compiled.js`]);
+    shaka.polyfill.installAll();
+    const player = new shaka.Player(); await player.attach(v);
+    player.addEventListener('error', e => ev('player', 'error', {code: e.detail && e.detail.code, msg: String(e.detail && e.detail.message)}));
+    const am = player.getAdManager();
+    // Shaka plays ads in a second video element when the page gives it a container (its own UI does) and in the content's
+    // element when it has none. single=1 leaves the container out, as in every batch before cur6.
+    if (!q.get('single')) am.setContainers(document.getElementById('ad'), null);
+    Object.keys(shaka.ads.Utils).filter(k => /^AD|^ADS|^ALL|^CUE/.test(k)).forEach(k => am.addEventListener(shaka.ads.Utils[k], e => ev('ads', k, e.ad ? {id: e.ad.getAdId && e.ad.getAdId(), dur: e.ad.getDuration && e.ad.getDuration()} : (e.originalEvent ? {orig: String(e.originalEvent.type || ''), detail: (() => { try { const d = e.originalEvent.detail; return d ? {code: d.code, category: d.category, data: JSON.stringify(d.data).slice(0, 300)} : null; } catch (x) { return null; } })()} : null))));
+    player.addEventListener('timelineregionadded', e => ev('player', 'timelineregionadded', {scheme: e.detail.schemeIdUri, id: e.detail.id, start: e.detail.startTime, end: e.detail.endTime}));
+    window.__extra = () => { let ad = null; try { ad = am.getCurrentAd(); } catch (e) {} let pdt = null; try { const d = player.getPlayheadTimeAsDate(); pdt = d ? d.getTime() / 1000 : null; } catch (e) {} return {pdt, inBreak: !!ad, adRemain: ad && ad.getRemainingTime ? ad.getRemainingTime() : null, adId: ad && ad.getAdId ? ad.getAdId() : null}; };
+    window.__seek = (t) => { v.currentTime = t; };
+    window.__version = shaka.Player.version;
+    await player.load(SRC);
+  } else if (P === 'dashjs' || P === 'dashjs-pr4868') {
+    // dashjs: released npm build; dashjs-pr4868: open pull request 4868 (Alternative MPD events), vendor/dashjs-pr4868
+    await load([P === 'dashjs' ? 'node_modules/dashjs/dist/modern/umd/dash.all.min.js' : 'vendor/dashjs-pr4868/dash.all.min.js']);
+    const pl = dashjs.MediaPlayer().create();
+    if (P === 'dashjs-pr4868') {
+      const av = document.createElement('video'); av.id = 'altv'; av.muted = true; av.playsInline = true; av.style.cssText = 'position:absolute;inset:0;width:640px;height:360px';
+      document.getElementById('ad').appendChild(av);
+      window.__altv = av;
+      ['play','playing','pause','ended','error','loadedmetadata'].forEach(n => av.addEventListener(n, () => ev('altvideo', n, {ct: av.currentTime})));
+      window.__extra = () => ({inBreak: !av.paused && av.readyState >= 2 && getComputedStyle(av).display !== 'none', altCT: av.currentTime});
+    }
+    Object.values(dashjs.MediaPlayer.events).forEach(n => { if (!/FRAGMENT_LOADING_PROGRESS|PLAYBACK_TIME_UPDATED|PLAYBACK_PROGRESS|METRIC|BUFFER_LEVEL|THROUGHPUT/.test(n)) pl.on(n, e => ev('player', n, e && e.error ? {code: e.error.code, msg: e.error.message} : (e && e.event ? {scheme: e.event.eventStream && e.event.eventStream.schemeIdUri, id: e.event.id} : null))); });
+    window.__version = (P === 'dashjs-pr4868' ? 'pr4868-' : '') + (dashjs.Version || (pl.getVersion && pl.getVersion()));
+    pl.initialize(v, SRC, true);
+    if (window.__altv) { try { pl.setAlternativeVideoElement(window.__altv); } catch (e) { ev('player', 'setAlternativeVideoElement-error', String(e)); } }
+  } else if (P === 'hlsjs' || P === 'hlsjs-noinplace') {
+    // hlsjs: defaults; hlsjs-noinplace: the documented option interstitialAppendInPlace set to false
+    await load([`node_modules/${q.get('lib') || 'hls.js'}/dist/hls.js`]);
+    const h = new Hls(Object.assign({enableInterstitialPlayback: true}, P === 'hlsjs-noinplace' ? {interstitialAppendInPlace: false} : {}, q.get('debug') ? {debug: true} : {}));
+    Object.values(Hls.Events).forEach(n => { if (/nterstitial|Asset|ERROR|MANIFEST_PARSED|LEVEL_LOADED/i.test(n)) h.on(n, (_, d) => ev('player', n, Object.assign({}, d && d.event ? {id: d.event.identifier, cue: d.event.cue, start: d.event.startTime, dur: d.event.duration} : {}, d && d.details ? {details: d.details, fatal: d.fatal} : {}, d && d.asset ? {asset: d.asset.identifier, uri: d.asset.uri} : {}, d && d.error ? {err: String(d.error.message || d.error)} : {}, d && d.errorDetails ? {ed: d.errorDetails} : {}))); });
+    window.__extra = () => { const im = h.interstitialsManager; const pd = h.playingDate; const pdt = pd ? pd.getTime() / 1000 : null; return im ? {pdt, inBreak: !!(im.playingItem && im.playingItem.event), item: im.playingItem && im.playingItem.event ? im.playingItem.event.identifier : null, primaryCT: im.primary && im.primary.currentTime, integratedCT: im.integrated && im.integrated.currentTime} : null; };
+    window.__seek = (t) => { const im = h.interstitialsManager; if (im && im.primary && im.primary.seekTo) im.primary.seekTo(t); else v.currentTime = t; };
+    if (q.get('autoresume')) h.on(Hls.Events.INTERSTITIAL_ASSET_STARTED, () => { if (v.paused) { ev('page', 'autoresume', null); v.play().catch(e => ev('page', 'autoresume-rejected', String(e))); } });   // diagnostic only
+    window.__version = Hls.version;
+    h.loadSource(SRC); h.attachMedia(v);
+  } else if (P === 'native') {
+    // the browser's own HLS playback (Safari / WebKit), no JavaScript player
+    window.__version = 'native';
+    v.crossOrigin = 'anonymous';   // keeps the canvas untainted so frame colours can be read
+    // record the date ranges Safari exposes as metadata cues (shows whether it parsed the interstitial
+    // tags even when it does not schedule them)
+    const seen = new Set();
+    const watch = (tr) => {
+      if (!tr || tr.kind !== 'metadata') return;
+      tr.mode = 'hidden';
+      ev('native', 'metadata-track', {label: tr.label, type: tr.inBandMetadataTrackDispatchType || null});
+      tr.addEventListener('cuechange', () => {
+        for (const c of Array.from(tr.activeCues || [])) {
+          const key = `${c.id}|${c.startTime}|${c.type || ''}|${c.value && c.value.key}`;
+          if (seen.has(key)) continue; seen.add(key);
+          let val = null; try { val = c.value ? {key: c.value.key, data: String(c.value.data ?? c.value.info ?? '').slice(0, 200)} : null; } catch (e) {}
+          ev('native', 'cue', {id: c.id, start: c.startTime, end: c.endTime, type: c.type || null, value: val, ct: v.currentTime});
+        }
+      });
+    };
+    v.textTracks.addEventListener('addtrack', (e) => watch(e.track));
+    v.textTracks.addEventListener('change', () => { for (const tr of Array.from(v.textTracks)) if (tr.kind === 'metadata' && tr.mode === 'disabled') tr.mode = 'hidden'; });
+    v.src = SRC;
+  } else if (P === 'videojs') {
+    await load(['node_modules/video.js/dist/video.min.js']);
+    const pl = videojs(v, {muted: true, autoplay: true});
+    pl.on('error', () => ev('player', 'error', pl.error() && {code: pl.error().code, msg: pl.error().message}));
+    window.__version = videojs.VERSION;
+    pl.src({src: SRC, type: /\.mpd/.test(SRC) ? 'application/dash+xml' : 'application/x-mpegURL'});
+  } else if (/^vj10-/.test(P)) {
+    // Video.js 10 media elements, default configuration: vj10-hlsjs <hlsjs-video> (bundled hls.js), vj10-spf <hls-video>
+    // (Video.js's own SPF engine), vj10-dash <dash-video> (bundled dash.js). The page's video is slotted in as the
+    // element's media target, so frame sampling and video events are the same as for the other players.
+    const tag = {'vj10-hlsjs': 'hlsjs-video', 'vj10-spf': 'hls-video', 'vj10-dash': 'dash-video'}[P];
+    await import('./node_modules/@videojs/cdn/media/' + tag + '.js');
+    const el = document.createElement(tag); el.setAttribute('muted', ''); el.setAttribute('autoplay', '');
+    v.autoplay = true; v.slot = 'media'; v.replaceWith(el); el.appendChild(v); document.getElementById('wrap').prepend(el);
+    el.addEventListener('error', () => ev('player', 'error', el.error ? {code: el.error.code, msg: el.error.message} : null));
+    window.__version = 'videojs-10.10.0/' + tag;
+    el.src = SRC;
+  }
+  ev('page', 'loaded', {player: P, version: window.__version});
+  const acts = JSON.parse(q.get('act') || '[]');
+  if (acts.length) { let started = false; v.addEventListener('playing', () => { if (started) return; started = true; acts.forEach(([ms, kind, x]) => setTimeout(() => { ev('page', 'action', {kind, x}); if (kind === 'seek') (window.__seek || (t => { v.currentTime = t; }))(x); }, ms)); }); }
+  // dash.js starts by itself (autoPlay). It begins its manifest updates on the video's play event, and a play() here, before the
+  // manifest is in, fires that event too early, and dash.js then fetches a live manifest only once.
+  if (!P.startsWith('dashjs')) v.play().catch(e => ev('video', 'play-rejected', String(e)));
+}
+main().catch(e => ev('page', 'fatal', String(e)));
+</script></body></html>

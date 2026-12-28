@@ -1,0 +1,31 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+apple-hlsjs-r1-1798018692,apple-sample,apple,hlsjs,1.7.5,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-hlsjs-r1-1798018692,apple-sample,apple,hlsjs,1.7.5,1,anchor_plays,pass,"breaks=[[0.74, 0.99], [26.86, 26.88], [57.25, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-hlsjs-r2-1798018815,apple-sample,apple,hlsjs,1.7.5,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-hlsjs-r2-1798018815,apple-sample,apple,hlsjs,1.7.5,2,anchor_plays,pass,"breaks=[[0.45, 0.54], [26.16, 26.19], [56.58, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-hlsjs-r3-1798018936,apple-sample,apple,hlsjs,1.7.5,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-hlsjs-r3-1798018936,apple-sample,apple,hlsjs,1.7.5,3,anchor_plays,pass,"breaks=[[0.72, 0.92], [26.71, 26.73], [57.1, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-local-hlsjs-r1-1798018754,apple-sample,apple-local,hlsjs,1.7.5,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-hlsjs-r1-1798018754,apple-sample,apple-local,hlsjs,1.7.5,1,anchor_requests,pass,pre=True list=True req=8,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-hlsjs-r1-1798018754,apple-sample,apple-local,hlsjs,1.7.5,1,anchor_plays,pass,"breaks=[[0.43, 0.73], [26.83, 26.98], [57.61, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-local-hlsjs-r2-1798018875,apple-sample,apple-local,hlsjs,1.7.5,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-hlsjs-r2-1798018875,apple-sample,apple-local,hlsjs,1.7.5,2,anchor_requests,pass,pre=True list=True req=8,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-hlsjs-r2-1798018875,apple-sample,apple-local,hlsjs,1.7.5,2,anchor_plays,pass,"breaks=[[0.51, 0.7], [26.5, 26.62], [57.06, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-local-hlsjs-r3-1798018996,apple-sample,apple-local,hlsjs,1.7.5,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-hlsjs-r3-1798018996,apple-sample,apple-local,hlsjs,1.7.5,3,anchor_requests,pass,pre=True list=True req=8,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-hlsjs-r3-1798018996,apple-sample,apple-local,hlsjs,1.7.5,3,anchor_plays,pass,"breaks=[[0.33, 0.41], [26.5, 26.61], [56.98, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-local-shaka-r1-1798018754,apple-sample,apple-local,shaka,v5.3.9,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-shaka-r1-1798018754,apple-sample,apple-local,shaka,v5.3.9,1,anchor_requests,pass,pre=True list=True req=14,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-shaka-r1-1798018754,apple-sample,apple-local,shaka,v5.3.9,1,anchor_plays,pass,"breaks=[[1.05, 1.06], [26.22, 26.23], [56.43, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-local-shaka-r2-1798018875,apple-sample,apple-local,shaka,v5.3.9,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-shaka-r2-1798018875,apple-sample,apple-local,shaka,v5.3.9,2,anchor_requests,pass,pre=True list=True req=14,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-shaka-r2-1798018875,apple-sample,apple-local,shaka,v5.3.9,2,anchor_plays,pass,"breaks=[[1.27, 1.27], [26.52, 26.52], [56.78, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-local-shaka-r3-1798018996,apple-sample,apple-local,shaka,v5.3.9,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-local-shaka-r3-1798018996,apple-sample,apple-local,shaka,v5.3.9,3,anchor_requests,pass,pre=True list=True req=14,"anchor: Apple public sample through the local mirror, the player requests the pre-roll asset and the mid-roll asset list"
+apple-local-shaka-r3-1798018996,apple-sample,apple-local,shaka,v5.3.9,3,anchor_plays,pass,"breaks=[[0.92, 0.93], [26.05, 26.06], [56.25, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-shaka-r1-1798018692,apple-sample,apple,shaka,v5.3.9,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-shaka-r1-1798018692,apple-sample,apple,shaka,v5.3.9,1,anchor_plays,pass,"breaks=[[1.44, 1.49], [26.75, 26.75], [56.94, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-shaka-r2-1798018815,apple-sample,apple,shaka,v5.3.9,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-shaka-r2-1798018815,apple-sample,apple,shaka,v5.3.9,2,anchor_plays,pass,"breaks=[[0.82, 0.83], [25.95, 25.96], [56.2, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-shaka-r3-1798018936,apple-sample,apple,shaka,v5.3.9,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-shaka-r3-1798018936,apple-sample,apple,shaka,v5.3.9,3,anchor_plays,pass,"breaks=[[1.12, 1.16], [26.28, 26.29], [56.5, null]]","anchor: Apple public sample, at least one interstitial plays"

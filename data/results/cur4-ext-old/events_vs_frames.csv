@@ -1,0 +1,4 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur4-ext-old,ext-live,hlsjs,1.7.3,1,4,,,4,4,0,4,28.0,0.0,ad_a 8.6; ad_a 6.7; ad_a 6.7; ad_a 6.0
+cur4-ext-old,ext-live,hlsjs,1.7.3,2,4,,,4,4,0,4,25.9,0.0,ad_a 6.0; ad_a 6.6; ad_a 6.6; ad_a 6.6
+cur4-ext-old,ext-live,hlsjs,1.7.3,3,4,,,4,3,0,4,27.6,0.0,ad_a 8.2; ad_a 6.1; ad_a 6.5; ad_a 6.8

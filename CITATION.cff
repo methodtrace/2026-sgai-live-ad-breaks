@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it and the associated paper."
+type: software
+title: "A Hidden Cost of Server-Guided Ad Insertion in Live Video Streaming: reproducibility artifact"
+version: 1.0.0
+doi: 10.5281/zenodo.23520097
+date-released: "2026-12-28"
+repository-code: "https://github.com/methodtrace/2026-sgai-live-ad-breaks"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - family-names: Chaudhary
+    given-names: Prashant
+    orcid: "https://orcid.org/0009-0001-1980-109X"
+keywords:
+  - server-guided ad insertion
+  - HLS Interstitials
+  - MPEG-DASH
+  - video players
+  - conformance testing
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23520097
+    description: "This version (1.0.0) of this artifact"
+  - type: doi
+    value: 10.5281/zenodo.23520096
+    description: "All versions of this artifact"
+preferred-citation:
+  type: article
+  title: "A Hidden Cost of Server-Guided Ad Insertion in Live Video Streaming"
+  authors:
+    - family-names: Chaudhary
+      given-names: Prashant
+      orcid: "https://orcid.org/0009-0001-1980-109X"
+  year: 2026

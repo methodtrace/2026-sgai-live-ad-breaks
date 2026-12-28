@@ -1,0 +1,130 @@
+[
+{
+"id": "end-before-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "chg=end,when=before,ad=ad_l,win=60,cutform=full,cutlead=4,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "end-during-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "chg=end,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "extend-during-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "chg=extend,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "zero-before-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "chg=zero,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "drop-before-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "chg=drop,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "swap-before-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "chg=swap,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-vj10-hlsjs-r1",
+"player": "vj10-hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+}
+]

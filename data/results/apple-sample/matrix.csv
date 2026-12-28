@@ -1,0 +1,11 @@
+check,case,player,version,n,passes,verdict
+anchor_plays,apple,hlsjs,1.7.5,3,3,pass
+anchor_plays,apple,shaka,v5.3.9,3,3,pass
+anchor_plays,apple-local,hlsjs,1.7.5,3,3,pass
+anchor_plays,apple-local,shaka,v5.3.9,3,3,pass
+anchor_requests,apple-local,hlsjs,1.7.5,3,3,pass
+anchor_requests,apple-local,shaka,v5.3.9,3,3,pass
+no_stall,apple,hlsjs,1.7.5,3,3,pass
+no_stall,apple,shaka,v5.3.9,3,3,pass
+no_stall,apple-local,hlsjs,1.7.5,3,3,pass
+no_stall,apple-local,shaka,v5.3.9,3,3,pass

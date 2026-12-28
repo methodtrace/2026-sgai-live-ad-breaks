@@ -1,0 +1,11 @@
+asked_for,player,version,failing_rows
+defined,dashjs-pr4868,pr4868-5.1.0,6
+defined,shaka,5.2.12,8
+defined,shaka,5.4.0,4
+defined,shaka,5.3.9,7
+expected,shaka,5.2.12,2
+expected,shaka,5.4.0,1
+expected,shaka,5.3.9,1
+shall,shaka,5.4.0,1
+shall,shaka,5.3.9,1
+shall,shaka,5.2.12,1

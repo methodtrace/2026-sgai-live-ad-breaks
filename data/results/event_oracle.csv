@@ -1,0 +1,197 @@
+set,player,group,test,runs,screen_fails,missed,false_alarms,cases,cases_fail,cases_missed,cases_false_alarm,cases_split
+plan,hlsjs,live,requests,15,15,3,0,5,5,1,0,0
+plan,hlsjs,live,events,15,15,15,0,5,5,5,0,0
+plan,hlsjs,live,+requests,15,15,3,0,5,5,1,0,0
+plan,hlsjs,live,+length,15,15,3,0,5,5,1,0,0
+plan,hlsjs,live,+plan,15,15,3,0,5,5,1,0,0
+plan,hlsjs,live,+error free,15,15,15,0,5,5,5,0,0
+plan,hlsjs,live,+errors,15,15,3,0,5,5,1,0,0
+plan,hlsjs,live,+both,15,15,0,0,5,5,0,0,0
+plan,hlsjs,on demand,requests,39,9,6,0,13,3,2,0,0
+plan,hlsjs,on demand,events,39,9,0,0,13,3,0,0,0
+plan,hlsjs,on demand,+requests,39,9,0,0,13,3,0,0,0
+plan,hlsjs,on demand,+length,39,9,0,0,13,3,0,0,0
+plan,hlsjs,on demand,+plan,39,9,0,0,13,3,0,0,0
+plan,hlsjs,on demand,+error free,39,9,0,0,13,3,0,0,0
+plan,hlsjs,on demand,+errors,39,9,0,0,13,3,0,0,0
+plan,hlsjs,on demand,+both,39,9,0,0,13,3,0,0,0
+plan,hlsjs,failed ad,requests,12,6,6,0,4,2,2,0,0
+plan,hlsjs,failed ad,events,12,6,6,0,4,2,2,0,0
+plan,hlsjs,failed ad,+requests,12,6,6,0,4,2,2,0,0
+plan,hlsjs,failed ad,+length,12,6,6,0,4,2,2,0,0
+plan,hlsjs,failed ad,+plan,12,6,6,0,4,2,2,0,0
+plan,hlsjs,failed ad,+error free,12,6,6,0,4,2,2,0,0
+plan,hlsjs,failed ad,+errors,12,6,0,3,4,2,0,1,0
+plan,hlsjs,failed ad,+both,12,6,0,3,4,2,0,1,0
+plan,hlsjs,seek,requests,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,events,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,+requests,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,+length,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,+plan,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,+error free,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,+errors,9,0,0,0,3,0,0,0,0
+plan,hlsjs,seek,+both,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,live,requests,15,3,3,0,5,1,1,0,0
+plan,hlsjs-noinplace,live,events,15,3,3,0,5,1,1,0,0
+plan,hlsjs-noinplace,live,+requests,15,3,3,0,5,1,1,0,0
+plan,hlsjs-noinplace,live,+length,15,3,3,0,5,1,1,0,0
+plan,hlsjs-noinplace,live,+plan,15,3,3,0,5,1,1,0,0
+plan,hlsjs-noinplace,live,+error free,15,3,3,0,5,1,1,0,0
+plan,hlsjs-noinplace,live,+errors,15,3,0,0,5,1,0,0,0
+plan,hlsjs-noinplace,live,+both,15,3,0,0,5,1,0,0,0
+plan,hlsjs-noinplace,on demand,requests,39,6,6,0,13,2,2,0,0
+plan,hlsjs-noinplace,on demand,events,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,on demand,+requests,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,on demand,+length,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,on demand,+plan,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,on demand,+error free,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,on demand,+errors,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,on demand,+both,39,6,0,0,13,2,0,0,0
+plan,hlsjs-noinplace,failed ad,requests,12,0,0,0,4,0,0,0,0
+plan,hlsjs-noinplace,failed ad,events,12,0,0,0,4,0,0,0,0
+plan,hlsjs-noinplace,failed ad,+requests,12,0,0,0,4,0,0,0,0
+plan,hlsjs-noinplace,failed ad,+length,12,0,0,0,4,0,0,0,0
+plan,hlsjs-noinplace,failed ad,+plan,12,0,0,0,4,0,0,0,0
+plan,hlsjs-noinplace,failed ad,+error free,12,0,0,3,4,0,0,1,0
+plan,hlsjs-noinplace,failed ad,+errors,12,0,0,9,4,0,0,3,0
+plan,hlsjs-noinplace,failed ad,+both,12,0,0,9,4,0,0,3,0
+plan,hlsjs-noinplace,seek,requests,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,events,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,+requests,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,+length,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,+plan,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,+error free,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,+errors,9,0,0,0,3,0,0,0,0
+plan,hlsjs-noinplace,seek,+both,9,0,0,0,3,0,0,0,0
+plan,shaka,failed ad,events,15,0,0,3,5,0,0,1,0
+plan,shaka,failed ad,+length,15,0,0,3,5,0,0,1,0
+plan,shaka,failed ad,+plan,15,0,0,3,5,0,0,1,0
+plan,shaka,failed ad,+error free,15,0,0,9,5,0,0,3,0
+plan,shaka,failed ad,+errors,15,0,0,9,5,0,0,3,0
+plan,shaka,failed ad,+both,15,0,0,9,5,0,0,3,0
+plan,shaka,DASH,events,24,9,6,0,8,3,2,0,0
+plan,shaka,DASH,+length,24,9,0,0,8,3,0,0,0
+plan,shaka,DASH,+plan,24,9,0,0,8,3,0,0,0
+plan,shaka,DASH,+error free,24,9,6,0,8,3,2,0,0
+plan,shaka,DASH,+errors,24,9,6,0,8,3,2,0,0
+plan,shaka,DASH,+both,24,9,0,0,8,3,0,0,0
+plan,shaka,seek,events,24,3,3,0,8,1,1,0,0
+plan,shaka,seek,+length,24,3,0,0,8,1,0,0,0
+plan,shaka,seek,+plan,24,3,0,0,8,1,0,0,0
+plan,shaka,seek,+error free,24,3,3,0,8,1,1,0,0
+plan,shaka,seek,+errors,24,3,3,0,8,1,1,0,0
+plan,shaka,seek,+both,24,3,0,0,8,1,0,0,0
+plan,shaka,live,requests,15,0,0,0,5,0,0,0,0
+plan,shaka,live,events,15,0,0,0,5,0,0,0,0
+plan,shaka,live,+requests,15,0,0,0,5,0,0,0,0
+plan,shaka,live,+length,15,0,0,0,5,0,0,0,0
+plan,shaka,live,+plan,15,0,0,0,5,0,0,0,0
+plan,shaka,live,+error free,15,0,0,0,5,0,0,0,0
+plan,shaka,live,+errors,15,0,0,0,5,0,0,0,0
+plan,shaka,live,+both,15,0,0,0,5,0,0,0,0
+plan,shaka,on demand,requests,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,events,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,+requests,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,+length,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,+plan,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,+error free,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,+errors,39,0,0,0,13,0,0,0,0
+plan,shaka,on demand,+both,39,0,0,0,13,0,0,0,0
+plan,shaka,failed ad,requests,12,0,0,0,4,0,0,0,0
+plan,shaka,failed ad,+requests,12,0,0,3,4,0,0,1,0
+plan,shaka,seek,requests,9,3,3,0,3,1,1,0,0
+plan,shaka,seek,+requests,9,3,3,0,3,1,1,0,0
+plan,media3,on demand,requests,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,events,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,+requests,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,+length,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,+plan,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,+error free,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,+errors,39,0,0,0,13,0,0,0,0
+plan,media3,on demand,+both,39,0,0,0,13,0,0,0,0
+plan,media3,failed ad,requests,12,0,0,0,4,0,0,0,0
+plan,media3,failed ad,events,12,0,0,0,4,0,0,0,0
+plan,media3,failed ad,+requests,12,0,0,0,4,0,0,0,0
+plan,media3,failed ad,+length,12,0,0,0,4,0,0,0,0
+plan,media3,failed ad,+plan,12,0,0,0,4,0,0,0,0
+plan,media3,failed ad,+error free,12,0,0,0,4,0,0,0,0
+plan,media3,failed ad,+errors,12,0,0,6,4,0,0,2,0
+plan,media3,failed ad,+both,12,0,0,6,4,0,0,2,0
+plan,media3,seek,requests,9,0,0,0,3,0,0,0,0
+plan,media3,seek,events,9,0,0,6,3,0,0,2,0
+plan,media3,seek,+requests,9,0,0,6,3,0,0,2,0
+plan,media3,seek,+length,9,0,0,6,3,0,0,2,0
+plan,media3,seek,+plan,9,0,0,6,3,0,0,2,0
+plan,media3,seek,+error free,9,0,0,6,3,0,0,2,0
+plan,media3,seek,+errors,9,0,0,6,3,0,0,2,0
+plan,media3,seek,+both,9,0,0,6,3,0,0,2,0
+plan,media3,live,requests,15,3,3,0,5,1,1,0,0
+plan,media3,live,events,15,3,3,0,5,1,1,0,0
+plan,media3,live,+requests,15,3,3,0,5,1,1,0,0
+plan,media3,live,+length,15,3,3,0,5,1,1,0,0
+plan,media3,live,+plan,15,3,0,0,5,1,0,0,0
+plan,media3,live,+error free,15,3,3,0,5,1,1,0,0
+plan,media3,live,+errors,15,3,3,0,5,1,1,0,0
+plan,media3,live,+both,15,3,0,0,5,1,0,0,0
+proxy-late,hlsjs-noinplace,live,events,3,0,0,0,1,0,0,0,0
+proxy-late,hlsjs-noinplace,live,+length,3,0,0,0,1,0,0,0,0
+proxy-late,hlsjs-noinplace,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-late,hlsjs-noinplace,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-late,hlsjs-noinplace,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-late,hlsjs-noinplace,live,+both,3,0,0,0,1,0,0,0,0
+proxy-late,hlsjs,live,events,3,3,3,0,1,1,1,0,0
+proxy-late,hlsjs,live,+length,3,3,3,0,1,1,1,0,0
+proxy-late,hlsjs,live,+plan,3,3,3,0,1,1,1,0,0
+proxy-late,hlsjs,live,+error free,3,3,0,0,1,1,0,0,0
+proxy-late,hlsjs,live,+errors,3,3,0,0,1,1,0,0,0
+proxy-late,hlsjs,live,+both,3,3,0,0,1,1,0,0,0
+proxy-late,shaka,live,events,3,0,0,0,1,0,0,0,0
+proxy-late,shaka,live,+length,3,0,0,0,1,0,0,0,0
+proxy-late,shaka,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-late,shaka,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-late,shaka,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-late,shaka,live,+both,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs-noinplace,live,events,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs-noinplace,live,+length,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs-noinplace,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs-noinplace,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs-noinplace,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs-noinplace,live,+both,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs,live,events,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs,live,+length,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-early,hlsjs,live,+both,3,0,0,0,1,0,0,0,0
+proxy-early,shaka,live,events,3,0,0,0,1,0,0,0,0
+proxy-early,shaka,live,+length,3,0,0,0,1,0,0,0,0
+proxy-early,shaka,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-early,shaka,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-early,shaka,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-early,shaka,live,+both,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs-noinplace,live,events,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs-noinplace,live,+length,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs-noinplace,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs-noinplace,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs-noinplace,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs-noinplace,live,+both,3,0,0,0,1,0,0,0,0
+proxy-boundary,hlsjs,live,events,3,3,3,0,1,1,1,0,0
+proxy-boundary,hlsjs,live,+length,3,3,3,0,1,1,1,0,0
+proxy-boundary,hlsjs,live,+plan,3,3,3,0,1,1,1,0,0
+proxy-boundary,hlsjs,live,+error free,3,3,1,0,1,1,0,0,1
+proxy-boundary,hlsjs,live,+errors,3,3,0,0,1,1,0,0,0
+proxy-boundary,hlsjs,live,+both,3,3,0,0,1,1,0,0,0
+proxy-boundary,shaka,live,events,3,0,0,0,1,0,0,0,0
+proxy-boundary,shaka,live,+length,3,0,0,0,1,0,0,0,0
+proxy-boundary,shaka,live,+plan,3,0,0,0,1,0,0,0,0
+proxy-boundary,shaka,live,+error free,3,0,0,0,1,0,0,0,0
+proxy-boundary,shaka,live,+errors,3,0,0,0,1,0,0,0,0
+proxy-boundary,shaka,live,+both,3,0,0,0,1,0,0,0,0
+phase,hlsjs,live,requests,6,3,0,0,2,1,0,0,0
+phase,hlsjs,live,events,6,3,3,0,2,1,1,0,0
+phase,hlsjs,live,+requests,6,3,0,0,2,1,0,0,0
+phase,hlsjs,live,+length,6,3,0,0,2,1,0,0,0
+phase,hlsjs,live,+plan,6,3,0,0,2,1,0,0,0
+phase,hlsjs,live,+error free,6,3,3,0,2,1,1,0,0
+phase,hlsjs,live,+errors,6,3,0,0,2,1,0,0,0
+phase,hlsjs,live,+both,6,3,0,0,2,1,0,0,0

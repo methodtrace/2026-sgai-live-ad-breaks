@@ -1,0 +1,193 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+d-join-dashjs-pr4868-r1-1791562984,oct-9,d-join,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-join-dashjs-pr4868-r1-1791562984,oct-9,d-join,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-join-shaka-r1-1791562984,oct-9,d-join,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-join-shaka-r1-1791562984,oct-9,d-join,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-insert-dashjs-pr4868-r1-1791562540,oct-9,dv-insert,dashjs-pr4868,pr4868-5.1.0,1,plays,pass,breaks=1 len=9.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-insert-dashjs-pr4868-r1-1791562540,oct-9,dv-insert,dashjs-pr4868,pr4868-5.1.0,1,no_stall,fail,stall=9.58,continuity: no primary stall over 2 s outside breaks
+dv-insert-dashjs-pr4868-r1-1791562540,oct-9,dv-insert,dashjs-pr4868,pr4868-5.1.0,1,no_blank,fail,without moving picture=10.59,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-insert-dashjs-pr4868-r1-1791562540,oct-9,dv-insert,dashjs-pr4868,pr4868-5.1.0,1,resume_position,fail,after=None expected=20 final=19.59,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-insert-shaka-r1-1791562539,oct-9,dv-insert,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.59 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-insert-shaka-r1-1791562539,oct-9,dv-insert,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-insert-shaka-r1-1791562539,oct-9,dv-insert,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-insert-shaka-r1-1791562539,oct-9,dv-insert,shaka,v5.2.12,1,resume_position,pass,after=20.45 expected=20 final=31.57,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-late-dashjs-pr4868-r1-1791562923,oct-9,dv-late,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-late-dashjs-pr4868-r1-1791562923,oct-9,dv-late,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-late-dashjs-pr4868-r1-1791562923,oct-9,dv-late,dashjs-pr4868,pr4868-5.1.0,1,resume_position,fail,after=28.22 expected=25 final=59.54,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-late-dashjs-pr4868-r1-1791562923,oct-9,dv-late,dashjs-pr4868,pr4868-5.1.0,1,dash_late_clip,pass,len=5.07,"DASH Table 57 / 5.16.4 @clip=true: executed at PRTA = 23 s, the ad ends at PRT + maxDuration (5 s shown)"
+dv-late-shaka-r1-1791562918,oct-9,dv-late,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-late-shaka-r1-1791562918,oct-9,dv-late,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-late-shaka-r1-1791562918,oct-9,dv-late,shaka,v5.2.12,1,resume_position,fail,after=28.44 expected=25 final=62.29,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-late-shaka-r1-1791562918,oct-9,dv-late,shaka,v5.2.12,1,dash_late_clip,fail,len=2.53,"DASH Table 57 / 5.16.4 @clip=true: executed at PRTA = 23 s, the ad ends at PRT + maxDuration (5 s shown)"
+dv-maxdur-dashjs-pr4868-r1-1791562581,oct-9,dv-maxdur,dashjs-pr4868,pr4868-5.1.0,1,plays,pass,breaks=1 len=12.64 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-maxdur-dashjs-pr4868-r1-1791562581,oct-9,dv-maxdur,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-maxdur-dashjs-pr4868-r1-1791562581,oct-9,dv-maxdur,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-maxdur-dashjs-pr4868-r1-1791562581,oct-9,dv-maxdur,dashjs-pr4868,pr4868-5.1.0,1,resume_position,pass,after=32.43 expected=32 final=49.63,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-maxdur-dashjs-pr4868-r1-1791562581,oct-9,dv-maxdur,dashjs-pr4868,pr4868-5.1.0,1,dash_max_duration,pass,len=12.64,DASH 5.16.5 @maxDuration: the alternative presentation shall be terminated at maxDuration (12 s of a 32 s ad)
+dv-maxdur-shaka-r1-1791562580,oct-9,dv-maxdur,shaka,v5.2.12,1,plays,pass,breaks=1 len=12.63 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-maxdur-shaka-r1-1791562580,oct-9,dv-maxdur,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-maxdur-shaka-r1-1791562580,oct-9,dv-maxdur,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-maxdur-shaka-r1-1791562580,oct-9,dv-maxdur,shaka,v5.2.12,1,resume_position,fail,after=28.38 expected=32 final=45.57,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-maxdur-shaka-r1-1791562580,oct-9,dv-maxdur,shaka,v5.2.12,1,dash_max_duration,pass,len=12.63,DASH 5.16.5 @maxDuration: the alternative presentation shall be terminated at maxDuration (12 s of a 32 s ad)
+dv-nojump-dashjs-pr4868-r1-1791562839,oct-9,dv-nojump,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-nojump-dashjs-pr4868-r1-1791562839,oct-9,dv-nojump,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-nojump-dashjs-pr4868-r1-1791562839,oct-9,dv-nojump,dashjs-pr4868,pr4868-5.1.0,1,resume_position,pass,after=28.39 expected=28 final=72.49,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-nojump-dashjs-pr4868-r1-1791562839,oct-9,dv-nojump,dashjs-pr4868,pr4868-5.1.0,1,dash_nojump,fail,breaks=1 len=0.51,DASH 5.16.5 @noJump: the playhead may not move from before PRT to after EAP without executing the event
+dv-nojump-shaka-r1-1791562836,oct-9,dv-nojump,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-nojump-shaka-r1-1791562836,oct-9,dv-nojump,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-nojump-shaka-r1-1791562836,oct-9,dv-nojump,shaka,v5.2.12,1,resume_position,pass,after=28.09 expected=28 final=56.38,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-nojump-shaka-r1-1791562836,oct-9,dv-nojump,shaka,v5.2.12,1,dash_nojump,pass,breaks=1 len=8.1,DASH 5.16.5 @noJump: the playhead may not move from before PRT to after EAP without executing the event
+dv-once-dashjs-pr4868-r1-1791562716,oct-9,dv-once,dashjs-pr4868,pr4868-5.1.0,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-once-dashjs-pr4868-r1-1791562716,oct-9,dv-once,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-once-dashjs-pr4868-r1-1791562716,oct-9,dv-once,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-once-dashjs-pr4868-r1-1791562716,oct-9,dv-once,dashjs-pr4868,pr4868-5.1.0,1,resume_position,pass,after=28.42 expected=28 final=37.47,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-once-dashjs-pr4868-r1-1791562716,oct-9,dv-once,dashjs-pr4868,pr4868-5.1.0,1,dash_execute_once,pass,breaks=1,DASH 5.16.5 @executeOnce: executed only the first time the media time is traversed
+dv-once-shaka-r1-1791562713,oct-9,dv-once,shaka,v5.2.12,1,plays,pass,"breaks=2 len=8.61 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-once-shaka-r1-1791562713,oct-9,dv-once,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-once-shaka-r1-1791562713,oct-9,dv-once,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-once-shaka-r1-1791562713,oct-9,dv-once,shaka,v5.2.12,1,resume_position,pass,after=28.33 expected=28 final=37.64,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-once-shaka-r1-1791562713,oct-9,dv-once,shaka,v5.2.12,1,dash_execute_once,fail,breaks=2,DASH 5.16.5 @executeOnce: executed only the first time the media time is traversed
+dv-replay-dashjs-pr4868-r1-1791562777,oct-9,dv-replay,dashjs-pr4868,pr4868-5.1.0,1,plays,pass,"breaks=2 len=8.1 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-replay-dashjs-pr4868-r1-1791562777,oct-9,dv-replay,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-replay-dashjs-pr4868-r1-1791562777,oct-9,dv-replay,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-replay-dashjs-pr4868-r1-1791562777,oct-9,dv-replay,dashjs-pr4868,pr4868-5.1.0,1,resume_position,pass,after=28.44 expected=28 final=37.55,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-replay-dashjs-pr4868-r1-1791562777,oct-9,dv-replay,dashjs-pr4868,pr4868-5.1.0,1,dash_replay,pass,breaks=2,"DASH 5.16.5 @executeOnce absent (""no restrictions""): executed again after seeking back (control for dash_execute_once)"
+dv-replay-shaka-r1-1791562774,oct-9,dv-replay,shaka,v5.2.12,1,plays,pass,"breaks=2 len=8.63 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-replay-shaka-r1-1791562774,oct-9,dv-replay,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-replay-shaka-r1-1791562774,oct-9,dv-replay,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-replay-shaka-r1-1791562774,oct-9,dv-replay,shaka,v5.2.12,1,resume_position,pass,after=28.43 expected=28 final=37.69,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-replay-shaka-r1-1791562774,oct-9,dv-replay,shaka,v5.2.12,1,dash_replay,pass,breaks=2,"DASH 5.16.5 @executeOnce absent (""no restrictions""): executed again after seeking back (control for dash_execute_once)"
+dv-return-dashjs-pr4868-r1-1791562633,oct-9,dv-return,dashjs-pr4868,pr4868-5.1.0,1,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-return-dashjs-pr4868-r1-1791562633,oct-9,dv-return,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-return-dashjs-pr4868-r1-1791562633,oct-9,dv-return,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-return-dashjs-pr4868-r1-1791562633,oct-9,dv-return,dashjs-pr4868,pr4868-5.1.0,1,resume_position,pass,after=24.43 expected=24 final=36.06,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-return-shaka-r1-1791562631,oct-9,dv-return,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.6 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+dv-return-shaka-r1-1791562631,oct-9,dv-return,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-return-shaka-r1-1791562631,oct-9,dv-return,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-return-shaka-r1-1791562631,oct-9,dv-return,shaka,v5.2.12,1,resume_position,pass,after=24.33 expected=24 final=35.46,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+dv-seekover-dashjs-pr4868-r1-1791562881,oct-9,dv-seekover,dashjs-pr4868,pr4868-5.1.0,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-seekover-dashjs-pr4868-r1-1791562881,oct-9,dv-seekover,dashjs-pr4868,pr4868-5.1.0,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-seekover-dashjs-pr4868-r1-1791562881,oct-9,dv-seekover,dashjs-pr4868,pr4868-5.1.0,1,dash_seekover_skips,pass,breaks=0 final=76.69,DASH 5.16.2.2.1: a seek re-executes the event only if it lands at or before EAP; seeking from 3 s to 40 s (EAP 28 s) without noJump does not execute it
+dv-seekover-shaka-r1-1791562877,oct-9,dv-seekover,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-seekover-shaka-r1-1791562877,oct-9,dv-seekover,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-seekover-shaka-r1-1791562877,oct-9,dv-seekover,shaka,v5.2.12,1,dash_seekover_skips,pass,breaks=0 final=76.65,DASH 5.16.2.2.1: a seek re-executes the event only if it lands at or before EAP; seeking from 3 s to 40 s (EAP 28 s) without noJump does not execute it
+dv-zero-dashjs-pr4868-r1-1791562674,oct-9,dv-zero,dashjs-pr4868,pr4868-5.1.0,1,no_stall,fail,stall=10.09,continuity: no primary stall over 2 s outside breaks
+dv-zero-dashjs-pr4868-r1-1791562674,oct-9,dv-zero,dashjs-pr4868,pr4868-5.1.0,1,no_blank,fail,without moving picture=11.09,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-zero-dashjs-pr4868-r1-1791562674,oct-9,dv-zero,dashjs-pr4868,pr4868-5.1.0,1,dash_max_duration_zero,fail,breaks=1 ad_requested=True,"DASH 5.16.5: if @maxDuration is zero, the event is not executed"
+dv-zero-shaka-r1-1791562672,oct-9,dv-zero,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+dv-zero-shaka-r1-1791562672,oct-9,dv-zero,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+dv-zero-shaka-r1-1791562672,oct-9,dv-zero,shaka,v5.2.12,1,dash_max_duration_zero,fail,breaks=1 ad_requested=True,"DASH 5.16.5: if @maxDuration is zero, the event is not executed"
+l-pre-hlsjs-r1-1791562448,oct-9,l-pre,hlsjs,1.7.3,1,no_stall,fail,stall=17.65,continuity: no primary stall over 2 s outside breaks
+l-pre-hlsjs-r1-1791562448,oct-9,l-pre,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-pre-hlsjs-r1-1791562448,oct-9,l-pre,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-pre-hlsjs-r1-1791562448,oct-9,l-pre,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-pre-hlsjs-r1-1791562448,oct-9,l-pre,hlsjs,1.7.3,1,live_pre_first,pass,"first=ad_a breaks=[[0.66, 8.78]]",HLS 4.4.5.1 CUE=PRE in a live stream: played before primary playback begins
+l-pre-hlsjs-r1-1791562448,oct-9,l-pre,hlsjs,1.7.3,1,live_pre_once,pass,"breaks=[[0.66, 8.78]]",HLS 4.4.5.1 CUE=PRE: PRE interstitials appearing after playback began are not played
+l-pre-shaka-r1-1791562449,oct-9,l-pre,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-pre-shaka-r1-1791562449,oct-9,l-pre,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-pre-shaka-r1-1791562449,oct-9,l-pre,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-pre-shaka-r1-1791562449,oct-9,l-pre,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-pre-shaka-r1-1791562449,oct-9,l-pre,shaka,v5.2.12,1,live_pre_first,pass,"first=ad_a breaks=[[0.66, 8.77]]",HLS 4.4.5.1 CUE=PRE in a live stream: played before primary playback begins
+l-pre-shaka-r1-1791562449,oct-9,l-pre,shaka,v5.2.12,1,live_pre_once,pass,"breaks=[[0.66, 8.77]]",HLS 4.4.5.1 CUE=PRE: PRE interstitials appearing after playback began are not played
+v-ad-noaudio-hlsjs-r1-1791562356,oct-9,v-ad-noaudio,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.09 seq=ad_vo,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-ad-noaudio-hlsjs-r1-1791562356,oct-9,v-ad-noaudio,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-ad-noaudio-hlsjs-r1-1791562356,oct-9,v-ad-noaudio,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-ad-noaudio-hlsjs-r1-1791562356,oct-9,v-ad-noaudio,hlsjs,1.7.3,1,resume_position,pass,after=20.26 expected=20 final=36.46,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-ad-noaudio-hlsjs-r1-1791562356,oct-9,v-ad-noaudio,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-ad-noaudio-hlsjs-r1-1791562356,oct-9,v-ad-noaudio,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-ad-noaudio-shaka-r1-1791562357,oct-9,v-ad-noaudio,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.1 seq=ad_vo,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-ad-noaudio-shaka-r1-1791562357,oct-9,v-ad-noaudio,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-ad-noaudio-shaka-r1-1791562357,oct-9,v-ad-noaudio,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-ad-noaudio-shaka-r1-1791562357,oct-9,v-ad-noaudio,shaka,v5.2.12,1,resume_position,pass,after=20.37 expected=20 final=36.59,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-ad-noaudio-shaka-r1-1791562357,oct-9,v-ad-noaudio,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-ad-noaudio-shaka-r1-1791562357,oct-9,v-ad-noaudio,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-hd-hlsjs-r1-1791562309,oct-9,v-hd,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.15 seq=ad_hd,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-hd-hlsjs-r1-1791562309,oct-9,v-hd,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-hd-hlsjs-r1-1791562309,oct-9,v-hd,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-hd-hlsjs-r1-1791562309,oct-9,v-hd,hlsjs,1.7.3,1,resume_position,pass,after=20.27 expected=20 final=36.48,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-hd-hlsjs-r1-1791562309,oct-9,v-hd,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-hd-hlsjs-r1-1791562309,oct-9,v-hd,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-hd-shaka-r1-1791562310,oct-9,v-hd,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.14 seq=ad_hd,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-hd-shaka-r1-1791562310,oct-9,v-hd,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-hd-shaka-r1-1791562310,oct-9,v-hd,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-hd-shaka-r1-1791562310,oct-9,v-hd,shaka,v5.2.12,1,resume_position,pass,after=20.31 expected=20 final=36.49,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-hd-shaka-r1-1791562310,oct-9,v-hd,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-hd-shaka-r1-1791562310,oct-9,v-hd,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-jump-again-hlsjs-r1-1791562121,oct-9,v-jump-again,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-again-hlsjs-r1-1791562121,oct-9,v-jump-again,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-again-hlsjs-r1-1791562121,oct-9,v-jump-again,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-jump-again-hlsjs-r1-1791562121,oct-9,v-jump-again,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-jump-again-hlsjs-r1-1791562121,oct-9,v-jump-again,hlsjs,1.7.3,1,restrict_jump_again,pass,breaks=2 final=35.76,HLS D.2 X-RESTRICT=JUMP: ... even if the interstitial was played through earlier
+v-jump-again-shaka-r1-1791562121,oct-9,v-jump-again,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-again-shaka-r1-1791562121,oct-9,v-jump-again,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-again-shaka-r1-1791562121,oct-9,v-jump-again,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-jump-again-shaka-r1-1791562121,oct-9,v-jump-again,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-jump-again-shaka-r1-1791562121,oct-9,v-jump-again,shaka,v5.2.12,1,restrict_jump_again,pass,breaks=2 final=55.39,HLS D.2 X-RESTRICT=JUMP: ... even if the interstitial was played through earlier
+v-jump-hlsjs-r1-1791562079,oct-9,v-jump,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-hlsjs-r1-1791562079,oct-9,v-jump,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-hlsjs-r1-1791562079,oct-9,v-jump,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-jump-hlsjs-r1-1791562079,oct-9,v-jump,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-jump-hlsjs-r1-1791562079,oct-9,v-jump,hlsjs,1.7.3,1,restrict_jump,pass,breaks=1 len=8.1,HLS D.2 X-RESTRICT=JUMP: MUST NOT seek from before START-DATE to after it without first playing the interstitial
+v-jump-hlsjs-r1-1791562079,oct-9,v-jump,hlsjs,1.7.3,1,restrict_jump_target,fail,after=20.08,"informative (HLS D.2 does not say where): after the interstitial, the seek lands at the 40 s target"
+v-jump-shaka-r1-1791562080,oct-9,v-jump,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-jump-shaka-r1-1791562080,oct-9,v-jump,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-jump-shaka-r1-1791562080,oct-9,v-jump,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-jump-shaka-r1-1791562080,oct-9,v-jump,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-jump-shaka-r1-1791562080,oct-9,v-jump,shaka,v5.2.12,1,restrict_jump,pass,breaks=1 len=8.1,HLS D.2 X-RESTRICT=JUMP: MUST NOT seek from before START-DATE to after it without first playing the interstitial
+v-jump-shaka-r1-1791562080,oct-9,v-jump,shaka,v5.2.12,1,restrict_jump_target,pass,after=40.34,"informative (HLS D.2 does not say where): after the interstitial, the seek lands at the 40 s target"
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,plays,pass,"breaks=3 len=8.1 seq=ad_a,ad_a,ad_b,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,pod_pre_mid,pass,"first=ad_a seq=ad_a,ad_a,ad_b,ad_b","HLS 4.4.5.1 CUE=PRE and D.2: pre-roll first, then the two-ad mid-roll, in one VOD session"
+v-pod-hlsjs-r1-1791562223,oct-9,v-pod,hlsjs,1.7.3,1,pod_post,fail,"breaks=[[0.64, 8.74], [28.97, 45.15], [65.87, null]] seq=ad_a,ad_a,ad_b,ad_b",HLS 4.4.5.1 CUE=POST in a session that also had PRE and mid-roll interstitials: played to its end
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,plays,pass,"breaks=3 len=8.62 seq=ad_a,ad_a,ad_b,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,no_stall,fail,stall=10.58,continuity: no primary stall over 2 s outside breaks
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,pod_pre_mid,pass,"first=ad_a seq=ad_a,ad_a,ad_b,ad_b","HLS 4.4.5.1 CUE=PRE and D.2: pre-roll first, then the two-ad mid-roll, in one VOD session"
+v-pod-shaka-r1-1791562224,oct-9,v-pod,shaka,v5.2.12,1,pod_post,pass,"breaks=[[0.67, 9.29], [29.0, 45.68], [65.95, 74.04]] seq=ad_a,ad_a,ad_b,ad_b",HLS 4.4.5.1 CUE=POST in a session that also had PRE and mid-roll interstitials: played to its end
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,plays,pass,"breaks=2 len=8.09 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,resume_position,pass,after=20.11 expected=20 final=28.82,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-replay-hlsjs-r1-1791561976,oct-9,v-replay,hlsjs,1.7.3,1,replay_after_seek_back,pass,breaks=2,informative (no requirement; HLS 4.4.5.1 and D.2 allow it): without CUE=ONCE an interstitial plays again when the user moves the playhead back before it (control for cue_once)
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,plays,pass,"breaks=2 len=8.09 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,resume_position,pass,after=20.23 expected=20 final=28.96,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-replay-shaka-r1-1791561976,oct-9,v-replay,shaka,v5.2.12,1,replay_after_seek_back,pass,breaks=2,informative (no requirement; HLS 4.4.5.1 and D.2 allow it): without CUE=ONCE an interstitial plays again when the user moves the playhead back before it (control for cue_once)
+v-seekinto-hlsjs-r1-1791562182,oct-9,v-seekinto,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekinto-hlsjs-r1-1791562182,oct-9,v-seekinto,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekinto-hlsjs-r1-1791562182,oct-9,v-seekinto,hlsjs,1.7.3,1,resume_position,pass,after=30.16 expected=30 final=58.51,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-seekinto-hlsjs-r1-1791562182,oct-9,v-seekinto,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-seekinto-hlsjs-r1-1791562182,oct-9,v-seekinto,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-seekinto-hlsjs-r1-1791562182,oct-9,v-seekinto,hlsjs,1.7.3,1,seek_into_range,pass,breaks=1 len=8.1,HLS D.5: seeking between START-DATE and the resumption point SHOULD begin playback at the start of the interstitial
+v-seekinto-shaka-r1-1791562183,oct-9,v-seekinto,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekinto-shaka-r1-1791562183,oct-9,v-seekinto,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekinto-shaka-r1-1791562183,oct-9,v-seekinto,shaka,v5.2.12,1,resume_position,fail,after=34.18 expected=30 final=66.03,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-seekinto-shaka-r1-1791562183,oct-9,v-seekinto,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-seekinto-shaka-r1-1791562183,oct-9,v-seekinto,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-seekinto-shaka-r1-1791562183,oct-9,v-seekinto,shaka,v5.2.12,1,seek_into_range,fail,breaks=1 len=4.04,HLS D.5: seeking between START-DATE and the resumption point SHOULD begin playback at the start of the interstitial
+v-seekover-hlsjs-r1-1791562038,oct-9,v-seekover,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekover-hlsjs-r1-1791562038,oct-9,v-seekover,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekover-hlsjs-r1-1791562038,oct-9,v-seekover,hlsjs,1.7.3,1,seek_over_plays,fail,breaks=0 final=76.57,informative (no requirement): seeking across an unrestricted interstitial plays it (control for restrict_jump / dash_nojump)
+v-seekover-shaka-r1-1791562038,oct-9,v-seekover,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seekover-shaka-r1-1791562038,oct-9,v-seekover,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seekover-shaka-r1-1791562038,oct-9,v-seekover,shaka,v5.2.12,1,seek_over_plays,fail,breaks=0 final=76.59,informative (no requirement): seeking across an unrestricted interstitial plays it (control for restrict_jump / dash_nojump)
+v-seg404-hlsjs-r1-1791562402,oct-9,v-seg404,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seg404-hlsjs-r1-1791562402,oct-9,v-seg404,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seg404-hlsjs-r1-1791562402,oct-9,v-seg404,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-seg404-hlsjs-r1-1791562402,oct-9,v-seg404,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-seg404-hlsjs-r1-1791562402,oct-9,v-seg404,hlsjs,1.7.3,1,asset_failure_recovers,pass,labels=mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmAAAAAAAAAAAAAAAAAAAAAAAAAAAmmmmmmmmmmmmmmmmmmmmmm final=30.87,"informative (no clause): after an asset whose second segment fails, the primary is on screen and moving again before the run ends"
+v-seg404-shaka-r1-1791562403,oct-9,v-seg404,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-seg404-shaka-r1-1791562403,oct-9,v-seg404,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-seg404-shaka-r1-1791562403,oct-9,v-seg404,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-seg404-shaka-r1-1791562403,oct-9,v-seg404,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-seg404-shaka-r1-1791562403,oct-9,v-seg404,shaka,v5.2.12,1,asset_failure_recovers,pass,labels=mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm final=44.56,"informative (no clause): after an asset whose second segment fails, the primary is on screen and moving again before the run ends"

@@ -1,0 +1,6 @@
+A Hidden Cost of Server-Guided Ad Insertion in Live Video Streaming: reproducibility artifact
+Copyright (C) 2026 Prashant Chaudhary
+
+Code is licensed under the Apache License, Version 2.0 (LICENSE).
+The contents of data/ and docs/ are licensed under CC BY 4.0 (LICENSE-DATA).
+code/harness/vendor/dashjs-pr4868/ holds a build of dash.js pull request #4868 under the dash.js license (LICENSE.md in that directory).

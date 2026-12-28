@@ -1,0 +1,94 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur4-noinplace,l-join,hlsjs-noinplace,1.7.5,1,3,,,2,0,1,1,15.0,0.0,ad_a 2.3; ad_b 7.7; ad_a 5.0
+cur4-noinplace,l-join,hlsjs-noinplace,1.7.5,2,3,,,2,0,1,1,15.8,0.0,ad_a 2.2; ad_b 8.2; ad_a 5.4
+cur4-noinplace,l-join,hlsjs-noinplace,1.7.5,3,3,,,2,0,1,1,15.6,0.0,ad_a 2.2; ad_b 8.0; ad_a 5.4
+cur4-noinplace,l-list,hlsjs-noinplace,1.7.5,1,3,,,2,0,2,0,18.8,0.0,ad_a 8.3; ad_b 7.8; ad_a 2.7
+cur4-noinplace,l-list,hlsjs-noinplace,1.7.5,2,3,,,2,0,2,0,19.0,0.0,ad_a 7.7; ad_b 8.0; ad_a 3.2
+cur4-noinplace,l-list,hlsjs-noinplace,1.7.5,3,3,,,2,0,2,0,19.4,0.0,ad_a 8.1; ad_b 8.0; ad_a 3.3
+cur4-noinplace,l-none,hlsjs-noinplace,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,l-none,hlsjs-noinplace,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,l-none,hlsjs-noinplace,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,l-pre,hlsjs-noinplace,1.7.5,1,1,,,1,2,1,0,8.5,54.9,ad_a 8.5
+cur4-noinplace,l-pre,hlsjs-noinplace,1.7.5,2,1,,,1,2,1,0,8.4,54.8,ad_a 8.4
+cur4-noinplace,l-pre,hlsjs-noinplace,1.7.5,3,1,,,1,2,1,0,8.0,55.5,ad_a 8.0
+cur4-noinplace,l-preload,hlsjs-noinplace,1.7.5,1,3,,,2,0,2,0,19.5,0.0,ad_a 7.8; ad_b 8.4; ad_a 3.3
+cur4-noinplace,l-preload,hlsjs-noinplace,1.7.5,2,3,,,2,0,2,0,19.5,0.0,ad_a 8.2; ad_b 8.1; ad_a 3.2
+cur4-noinplace,l-preload,hlsjs-noinplace,1.7.5,3,3,,,2,0,2,0,19.5,0.0,ad_a 8.1; ad_b 8.0; ad_a 3.4
+cur4-noinplace,l-uri,hlsjs-noinplace,1.7.5,1,2,,,1,0,1,0,10.4,0.0,ad_a 7.8; ad_a 2.7
+cur4-noinplace,l-uri,hlsjs-noinplace,1.7.5,2,2,,,1,0,1,0,11.4,0.0,ad_a 8.2; ad_a 3.2
+cur4-noinplace,l-uri,hlsjs-noinplace,1.7.5,3,2,,,1,0,1,0,10.8,0.0,ad_a 8.1; ad_a 2.7
+cur4-noinplace,v-ad-noaudio,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,7.8,0.0,ad_vo 7.8
+cur4-noinplace,v-ad-noaudio,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,7.6,0.0,ad_vo 7.6
+cur4-noinplace,v-ad-noaudio,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.0,0.0,ad_vo 8.0
+cur4-noinplace,v-asset404,hlsjs-noinplace,1.7.5,1,1,,,0,1,0,0,0,0.0,
+cur4-noinplace,v-asset404,hlsjs-noinplace,1.7.5,2,1,,,0,1,0,0,0,0.0,
+cur4-noinplace,v-asset404,hlsjs-noinplace,1.7.5,3,1,,,0,1,0,0,0,0.0,
+cur4-noinplace,v-empty,hlsjs-noinplace,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-empty,hlsjs-noinplace,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-empty,hlsjs-noinplace,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-hd,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,7.9,0.0,ad_hd 7.9
+cur4-noinplace,v-hd,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,7.7,0.0,ad_hd 7.7
+cur4-noinplace,v-hd,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.0,0.0,ad_hd 8.0
+cur4-noinplace,v-item404,hlsjs-noinplace,1.7.5,1,1,,,1,1,1,0,7.8,0.0,ad_b 7.8
+cur4-noinplace,v-item404,hlsjs-noinplace,1.7.5,2,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+cur4-noinplace,v-item404,hlsjs-noinplace,1.7.5,3,1,,,1,1,1,0,8.1,0.0,ad_b 8.1
+cur4-noinplace,v-jump-again,hlsjs-noinplace,1.7.5,1,2,,,2,0,2,0,16.5,0.0,ad_a 8.3; ad_a 8.2
+cur4-noinplace,v-jump-again,hlsjs-noinplace,1.7.5,2,2,,,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.0
+cur4-noinplace,v-jump-again,hlsjs-noinplace,1.7.5,3,2,,,2,0,2,0,16.2,0.0,ad_a 8.2; ad_a 8.0
+cur4-noinplace,v-jump,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,7.8,0.0,ad_a 7.8
+cur4-noinplace,v-jump,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+cur4-noinplace,v-jump,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+cur4-noinplace,v-limit,hlsjs-noinplace,1.7.5,1,1,,,1,0,0,1,11.8,0.0,ad_long 11.8
+cur4-noinplace,v-limit,hlsjs-noinplace,1.7.5,2,1,,,1,0,0,1,11.9,0.0,ad_long 11.9
+cur4-noinplace,v-limit,hlsjs-noinplace,1.7.5,3,1,,,1,0,0,1,12.5,0.0,ad_long 12.5
+cur4-noinplace,v-list,hlsjs-noinplace,1.7.5,1,2,,,2,0,2,0,16.1,0.0,ad_a 7.6; ad_b 8.4
+cur4-noinplace,v-list,hlsjs-noinplace,1.7.5,2,2,,,2,0,2,0,16.2,0.0,ad_a 7.9; ad_b 8.3
+cur4-noinplace,v-list,hlsjs-noinplace,1.7.5,3,2,,,2,0,2,0,15.9,0.0,ad_a 8.3; ad_b 7.7
+cur4-noinplace,v-list404,hlsjs-noinplace,1.7.5,1,0,,,0,1,0,0,0,0.0,
+cur4-noinplace,v-list404,hlsjs-noinplace,1.7.5,2,0,,,0,1,0,0,0,0.0,
+cur4-noinplace,v-list404,hlsjs-noinplace,1.7.5,3,0,,,0,1,0,0,0,0.0,
+cur4-noinplace,v-mid,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,7.8,0.0,ad_a 7.8
+cur4-noinplace,v-mid,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-mid,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-none,hlsjs-noinplace,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-none,hlsjs-noinplace,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-none,hlsjs-noinplace,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-once,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,8.3,0.0,ad_a 8.3
+cur4-noinplace,v-once,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.2,0.0,ad_a 8.2
+cur4-noinplace,v-once,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-pod,hlsjs-noinplace,1.7.5,1,4,,,3,0,3,1,24.3,19.2,ad_a 8.2; ad_a 7.9; ad_b 8.2; ad_b 0.0
+cur4-noinplace,v-pod,hlsjs-noinplace,1.7.5,2,4,,,3,0,3,1,24.5,19.3,ad_a 8.1; ad_a 8.3; ad_b 8.1; ad_b 0.0
+cur4-noinplace,v-pod,hlsjs-noinplace,1.7.5,3,4,,,3,0,3,1,24.3,19.2,ad_a 8.2; ad_a 8.1; ad_b 8.1; ad_b 0.0
+cur4-noinplace,v-post,hlsjs-noinplace,1.7.5,1,1,,,0,0,0,1,0.0,17.9,ad_a 0.0
+cur4-noinplace,v-post,hlsjs-noinplace,1.7.5,2,1,,,0,0,0,1,0.0,18.7,ad_a 0.0
+cur4-noinplace,v-post,hlsjs-noinplace,1.7.5,3,1,,,0,0,0,1,0.0,17.8,ad_a 0.0
+cur4-noinplace,v-pre,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,8.2,0.0,ad_a 8.2
+cur4-noinplace,v-pre,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.5,0.0,ad_a 8.5
+cur4-noinplace,v-pre,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.3,0.0,ad_a 8.3
+cur4-noinplace,v-replay,hlsjs-noinplace,1.7.5,1,2,,,2,0,2,0,15.6,0.0,ad_a 7.8; ad_a 7.8
+cur4-noinplace,v-replay,hlsjs-noinplace,1.7.5,2,2,,,2,0,2,0,15.7,0.0,ad_a 8.1; ad_a 7.6
+cur4-noinplace,v-replay,hlsjs-noinplace,1.7.5,3,2,,,2,0,2,0,16.1,0.0,ad_a 8.1; ad_a 8.0
+cur4-noinplace,v-resume-omit,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,8.2,0.0,ad_a 8.2
+cur4-noinplace,v-resume-omit,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.3,0.0,ad_a 8.3
+cur4-noinplace,v-resume-omit,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.2,0.0,ad_a 8.2
+cur4-noinplace,v-resume-pos,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-resume-pos,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-resume-pos,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-seekinto,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,7.7,0.0,ad_a 7.7
+cur4-noinplace,v-seekinto,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-seekinto,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,7.7,0.0,ad_a 7.7
+cur4-noinplace,v-seekover,hlsjs-noinplace,1.7.5,1,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-seekover,hlsjs-noinplace,1.7.5,2,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-seekover,hlsjs-noinplace,1.7.5,3,0,,,0,0,0,0,0,0.0,
+cur4-noinplace,v-seg404,hlsjs-noinplace,1.7.5,1,1,,,0,7,0,1,1.6,11.6,ad_a 1.6
+cur4-noinplace,v-seg404,hlsjs-noinplace,1.7.5,2,1,,,0,7,0,1,2.2,11.8,ad_a 2.2
+cur4-noinplace,v-seg404,hlsjs-noinplace,1.7.5,3,1,,,0,7,0,1,1.6,11.8,ad_a 1.6
+cur4-noinplace,v-snap,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,7.6,0.0,ad_a 7.6
+cur4-noinplace,v-snap,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-snap,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,7.7,0.0,ad_a 7.7
+cur4-noinplace,v-two,hlsjs-noinplace,1.7.5,1,2,,,2,0,2,0,16.2,0.0,ad_a 8.3; ad_b 7.8
+cur4-noinplace,v-two,hlsjs-noinplace,1.7.5,2,2,,,2,0,2,0,16.4,0.0,ad_a 8.2; ad_b 8.2
+cur4-noinplace,v-two,hlsjs-noinplace,1.7.5,3,2,,,2,0,2,0,15.7,0.0,ad_a 7.6; ad_b 8.1
+cur4-noinplace,v-uri,hlsjs-noinplace,1.7.5,1,1,,,1,0,1,0,8.1,0.0,ad_a 8.1
+cur4-noinplace,v-uri,hlsjs-noinplace,1.7.5,2,1,,,1,0,1,0,7.7,0.0,ad_a 7.7
+cur4-noinplace,v-uri,hlsjs-noinplace,1.7.5,3,1,,,1,0,1,0,7.8,0.0,ad_a 7.8

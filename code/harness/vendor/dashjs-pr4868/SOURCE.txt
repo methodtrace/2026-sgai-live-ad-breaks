@@ -1,0 +1,1 @@
+dash.js built from Dash-Industry-Forum/dash.js pull request 4868 (Feature/alternative media presentations, by sebastianpiq), head commit 1ef1b9052e8320bff26664a122a4b5ba277bbabe (2025-10-16), with: npm ci --ignore-scripts; npx webpack --config build/webpack/modern/webpack.modern.prod.cjs (built 2026-10-09). Package version string 5.1.0.

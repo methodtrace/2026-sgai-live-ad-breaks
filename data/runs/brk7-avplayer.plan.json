@@ -1,0 +1,296 @@
+[
+{
+"id": "at6-end-before-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=before,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-end-before-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=before,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-end-before-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=before,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "end-late-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=late,ad=ad_l,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "end-late-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=late,ad=ad_l,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "end-late-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=late,ad=ad_l,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-end-during-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-end-during-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-end-during-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=end,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-extend-during-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=extend,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-extend-during-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=extend,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-extend-during-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=extend,when=during,ad=ad_l,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-zero-before-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=zero,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-zero-before-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=zero,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-zero-before-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=zero,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "zero-late-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=zero,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "zero-late-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=zero,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "zero-late-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=zero,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-drop-before-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=drop,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 125
+},
+{
+"id": "at6-drop-before-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=drop,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 125
+},
+{
+"id": "at6-drop-before-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=drop,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 125
+},
+{
+"id": "drop-late-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=drop,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 125
+},
+{
+"id": "drop-late-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=drop,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 125
+},
+{
+"id": "drop-late-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=drop,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 125
+},
+{
+"id": "at6-swap-before-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=swap,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-swap-before-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=swap,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "at6-swap-before-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=swap,when=before,ad=ad_a,win=60,cutform=full,cutlead=4,seg=6,phase=0.3,mech=guided",
+"secs": 100
+},
+{
+"id": "swap-late-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=swap,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "swap-late-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=swap,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "swap-late-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "chg=swap,when=late,ad=ad_a,win=60,cutform=full,cutlead=4,mech=guided",
+"secs": 100
+},
+{
+"id": "hang-mid-5s-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=5,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125
+},
+{
+"id": "hang-mid-5s-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=5,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125
+},
+{
+"id": "hang-mid-5s-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=5,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125
+},
+{
+"id": "hang-mid-5s-hls-stitched-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=5,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125
+},
+{
+"id": "hang-mid-5s-hls-stitched-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=5,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125
+},
+{
+"id": "hang-mid-5s-hls-stitched-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=5,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125
+},
+{
+"id": "hang-mid-15s-hls-guided-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=15,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125
+},
+{
+"id": "hang-mid-15s-hls-guided-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=15,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125
+},
+{
+"id": "hang-mid-15s-hls-guided-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=15,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=guided",
+"secs": 125
+},
+{
+"id": "hang-mid-15s-hls-stitched-avplayer-r1",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=15,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125
+},
+{
+"id": "hang-mid-15s-hls-stitched-avplayer-r2",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=15,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125
+},
+{
+"id": "hang-mid-15s-hls-stitched-avplayer-r3",
+"player": "avplayer",
+"proto": "hls",
+"spec": "drop=15,dropat=16,dropform=hang,form=list1,lead=10,win=60,ad=ad_l,mech=stitched",
+"secs": 125
+}
+]

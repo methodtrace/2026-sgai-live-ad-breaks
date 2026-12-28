@@ -1,0 +1,19 @@
+{
+  "name": "sgai-live-ad-breaks-harness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Players and browser driver used by the harness. The unsuffixed players are the releases in the paper's main tables; the others are selected with the *_LIB_HLSJS and *_LIB_SHAKA variables.",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@videojs/cdn": "10.10.0",
+    "dashjs": "5.3.0",
+    "hls.js": "1.7.5",
+    "hls.js-1.7.3": "npm:hls.js@1.7.3",
+    "hls.js-1.7.4": "npm:hls.js@1.7.4",
+    "playwright": "1.66.1",
+    "shaka-player": "5.4.0",
+    "shaka-player-5.2.12": "npm:shaka-player@5.2.12",
+    "shaka-player-5.3.9": "npm:shaka-player@5.3.9",
+    "video.js": "8.24.1"
+  }
+}

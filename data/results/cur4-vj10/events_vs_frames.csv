@@ -1,0 +1,40 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur4-vj10,l-join,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,1,0,8.1,5.5,ad_b 8.1
+cur4-vj10,l-join,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,1,0,8.0,5.5,ad_b 8.0
+cur4-vj10,l-join,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,1,1,10.0,5.5,ad_a 1.7; ad_b 8.2
+cur4-vj10,l-list,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,46.2,
+cur4-vj10,l-list,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,45.4,
+cur4-vj10,l-list,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,45.0,
+cur4-vj10,l-none,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,0.0,
+cur4-vj10,l-none,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,0.0,
+cur4-vj10,l-none,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,0.0,
+cur4-vj10,l-pre,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,1,0,8.5,54.6,ad_a 8.5
+cur4-vj10,l-pre,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,1,0,8.2,55.1,ad_a 8.2
+cur4-vj10,l-pre,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,1,0,8.4,54.2,ad_a 8.4
+cur4-vj10,l-preload,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,45.6,
+cur4-vj10,l-preload,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,43.7,
+cur4-vj10,l-preload,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,44.7,
+cur4-vj10,l-uri,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,36.3,
+cur4-vj10,l-uri,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,36.4,
+cur4-vj10,l-uri,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,36.4,
+cur4-vj10,v-asset404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,19.6,
+cur4-vj10,v-asset404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,19.5,
+cur4-vj10,v-asset404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,19.7,
+cur4-vj10,v-list404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,19.5,
+cur4-vj10,v-list404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,20.0,
+cur4-vj10,v-list404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,19.6,
+cur4-vj10,v-pod,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,4,0,31.8,0.0,ad_a 7.7; ad_a 7.8; ad_b 8.1; ad_b 8.2
+cur4-vj10,v-pod,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,4,0,32.5,0.0,ad_a 8.2; ad_a 7.9; ad_b 8.3; ad_b 8.2
+cur4-vj10,v-pod,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,4,0,32.6,0.0,ad_a 8.3; ad_a 8.2; ad_b 8.1; ad_b 8.1
+cur4-vj10,v-post,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,1,0,8.0,0.0,ad_a 8.0
+cur4-vj10,v-post,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,1,0,8.0,0.0,ad_a 8.0
+cur4-vj10,v-post,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,1,0,7.8,0.0,ad_a 7.8
+cur4-vj10,v-resume-omit,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,0,0,24.9,
+cur4-vj10,v-resume-omit,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,0,0,24.9,
+cur4-vj10,v-resume-omit,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,0,0,24.5,
+cur4-vj10,v-seg404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,0,1,2.2,11.4,ad_a 2.2
+cur4-vj10,v-seg404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,0,1,2.2,11.4,ad_a 2.2
+cur4-vj10,v-seg404,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,0,1,2.2,11.4,ad_a 2.2
+cur4-vj10,v-uri,vj10-hlsjs,videojs-10.10.0/hlsjs-video,1,0,,,0,0,1,0,8.2,0.0,ad_a 8.2
+cur4-vj10,v-uri,vj10-hlsjs,videojs-10.10.0/hlsjs-video,2,0,,,0,0,1,0,8.1,0.0,ad_a 8.1
+cur4-vj10,v-uri,vj10-hlsjs,videojs-10.10.0/hlsjs-video,3,0,,,0,0,1,0,8.4,0.0,ad_a 8.4

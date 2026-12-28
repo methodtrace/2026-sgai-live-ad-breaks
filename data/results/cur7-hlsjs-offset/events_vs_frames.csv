@@ -1,0 +1,7 @@
+rundir,case,player,version,rep,ad_starts,ad_impressions,ad_playing,ad_completes,ad_errors,full,cut,ad_seconds,still_seconds,shown
+cur7-hlsjs-offset,l-uri-p15,hlsjs,1.7.5,1,2,,,1,1,1,0,8.7,24.8,ad_a 7.6; ad_a 1.1
+cur7-hlsjs-offset,l-uri-p15,hlsjs,1.7.5,2,2,,,1,1,1,0,8.7,24.6,ad_a 7.5; ad_a 1.1
+cur7-hlsjs-offset,l-uri-p15,hlsjs,1.7.5,3,2,,,1,1,1,0,8.6,24.8,ad_a 7.5; ad_a 1.1
+cur7-hlsjs-offset,l-uri-vo,hlsjs,1.7.5,1,2,,,1,3,1,0,9.8,23.7,ad_a 8.2; ad_a 1.6
+cur7-hlsjs-offset,l-uri-vo,hlsjs,1.7.5,2,2,,,1,3,1,0,9.7,24.2,ad_a 7.5; ad_a 2.2
+cur7-hlsjs-offset,l-uri-vo,hlsjs,1.7.5,3,2,,,1,3,1,0,9.7,24.2,ad_a 8.1; ad_a 1.6

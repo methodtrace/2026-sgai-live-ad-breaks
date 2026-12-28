@@ -1,0 +1,2210 @@
+[
+{
+"id": "o01-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o01-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=10,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=10,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o02-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=40,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=40,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o03-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.3,lead=4,win=36,form=list1,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o04-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o05-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0.7,lead=4,win=24,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o06-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o07-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.7,lead=4,win=60,form=uri,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=4,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=4,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o08-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o09-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=10,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=10,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o10-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o11-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0,lead=4,win=36,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-hls-guided-hlsjs-r1",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o12-hls-guided-hlsjs:sep-r1",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-hls-guided-shaka-r1",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-guided-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-stitched-shaka-r1",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=40,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-stitched-dashjs-r1",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=40,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o01-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=10,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=10,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o02-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=40,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=40,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o03-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.3,lead=4,win=36,form=list1,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o04-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o05-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0.7,lead=4,win=24,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o06-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o07-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.7,lead=4,win=60,form=uri,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=4,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=4,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o08-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o09-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=10,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=10,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o10-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o11-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0,lead=4,win=36,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-hls-guided-hlsjs-r2",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o12-hls-guided-hlsjs:sep-r2",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-hls-guided-shaka-r2",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-guided-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-stitched-shaka-r2",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=40,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-stitched-dashjs-r2",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=40,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o01-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.7,lead=10,win=36,form=list2,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o01-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=10,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o01-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=10,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o02-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0,lead=40,win=60,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o02-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=40,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o02-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=40,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o03-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=0,win=36,form=list1,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.3,lead=4,win=36,form=list1,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o03-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o03-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=4,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o04-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0,lead=40,win=24,form=list1,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o04-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o04-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=24,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o05-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0.7,lead=0,win=24,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0.7,lead=4,win=24,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o05-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o05-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=24,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o06-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.3,lead=10,win=24,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o06-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o06-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=24,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o07-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.7,lead=0,win=60,form=uri,res=equal,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.7,lead=4,win=60,form=uri,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o07-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=4,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o07-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=4,win=60,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o08-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0,lead=10,win=60,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o08-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o08-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=10,win=60,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o09-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,res=absent,snap=none,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0.3,lead=10,win=60,form=list1,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o09-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=10,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o09-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=10,win=60,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o10-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,res=equal,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,phase=0.3,lead=40,win=36,form=list2,maxdur=equal,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o10-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=2,lead=40,win=36,form=list2,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": false
+},
+{
+"id": "o11-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,phase=0,lead=0,win=36,form=uri,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,phase=0,lead=4,win=36,form=uri,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 100,
+"predicted_lost": null
+},
+{
+"id": "o11-hls-stitched-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=6,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o11-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=6,lead=4,win=36,form=uri,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-hls-guided-hlsjs-r3",
+"player": "hlsjs",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 100,
+"predicted_lost": true
+},
+{
+"id": "o12-hls-guided-hlsjs:sep-r3",
+"player": "hlsjs:sep",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-hls-guided-shaka-r3",
+"player": "shaka",
+"proto": "hls",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,res=absent,snap=both,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-guided-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,phase=0.7,lead=40,win=36,form=list1,maxdur=absent,mech=guided",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-stitched-shaka-r3",
+"player": "shaka",
+"proto": "dash",
+"spec": "seg=4,lead=40,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+},
+{
+"id": "o12-dash-stitched-dashjs-r3",
+"player": "dashjs",
+"proto": "dash",
+"spec": "seg=4,lead=40,win=36,form=list1,mech=stitched",
+"secs": 85,
+"predicted_lost": null
+}
+]

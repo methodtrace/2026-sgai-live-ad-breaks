@@ -1,0 +1,7 @@
+fault,check,runs_altered,caught
+primary resumes 8 s late,resume_position,57,57
+picture freezes 3 s into the ad,no_blank,57,57
+ad never on screen,plays,60,60
+last 3 s of the ad missing,plays,60,57
+two ads in the wrong order,list_order,9,9
+session identifier missing,primary_id_interstitial,9,9

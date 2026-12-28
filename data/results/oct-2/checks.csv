@@ -1,0 +1,787 @@
+sid,rundir,case,player,version,rep,check,result,value,clause
+apple-hlsjs-r1-1791535277,oct-2,apple,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-hlsjs-r1-1791535277,oct-2,apple,hlsjs,1.7.3,1,anchor_plays,pass,"breaks=[[1.11, 1.52], [27.66, 28.45], [58.9, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-hlsjs-r2-1791537317,oct-2,apple,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-hlsjs-r2-1791537317,oct-2,apple,hlsjs,1.7.3,2,anchor_plays,pass,"breaks=[[1.27, 1.69], [27.83, 28.63], [59.03, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-hlsjs-r3-1791539356,oct-2,apple,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-hlsjs-r3-1791539356,oct-2,apple,hlsjs,1.7.3,3,anchor_plays,pass,"breaks=[[1.5, 1.9], [28.14, 28.99], [59.43, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-shaka-r1-1791535338,oct-2,apple,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-shaka-r1-1791535338,oct-2,apple,shaka,v5.2.12,1,anchor_plays,pass,"breaks=[[1.72, 1.89], [27.32, 27.37], [57.7, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-shaka-r2-1791537378,oct-2,apple,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-shaka-r2-1791537378,oct-2,apple,shaka,v5.2.12,2,anchor_plays,pass,"breaks=[[1.68, 1.94], [27.37, 27.41], [57.87, null]]","anchor: Apple public sample, at least one interstitial plays"
+apple-shaka-r3-1791539417,oct-2,apple,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+apple-shaka-r3-1791539417,oct-2,apple,shaka,v5.2.12,3,anchor_plays,pass,"breaks=[[1.75, 1.96], [27.28, 27.33], [57.65, null]]","anchor: Apple public sample, at least one interstitial plays"
+d-noad-dashjs-r1-1791534910,oct-2,d-noad,dashjs,5.2.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-noad-dashjs-r2-1791536950,oct-2,d-noad,dashjs,5.2.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-noad-dashjs-r3-1791538989,oct-2,d-noad,dashjs,5.2.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-noad-shaka-r1-1791534902,oct-2,d-noad,shaka,v5.2.12,1,no_stall,pass,stall=1.01,continuity: no primary stall over 2 s outside breaks
+d-noad-shaka-r1-1791534902,oct-2,d-noad,shaka,v5.2.12,1,dash_resolve_window,fail,"leads=[-3.0, 57.0, 117.0, -3.8, -3.8, 55.9, 55.9, 115.6, 115.6, -5.2, 54.5, 114.3, -6.2, -7.4, -7.4, -8.2, -8.8, -9.0, -9.0, -9.6, 49.8, 48.9, 48.9, 47.8, 50.8, 50.3, 50.3, 48.9] ert=[60.0] over=[57.0, 55.6, 55.6, 54.3]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-noad-shaka-r1-1791534902,oct-2,d-noad,shaka,v5.2.12,1,dash_noad_continues,pass,stall=1.01,"DASH 5.16.2.2.1: if resolution fails, the event is not executed and the main presentation continues seamlessly"
+d-noad-shaka-r2-1791536939,oct-2,d-noad,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-noad-shaka-r2-1791536939,oct-2,d-noad,shaka,v5.2.12,2,dash_resolve_window,fail,"leads=[-0.7, 59.3, 119.3, -1.7, -1.7, 58.2, 58.2, 117.8, 117.8, -2.8, 56.9, 116.4, -3.8, -4.7, -4.7, -5.8, 51.2, 50.1, 50.1, 48.9, 118.9, 118.0, 118.0, 116.8, 51.2, 50.3, 50.3, 49.1] ert=[60.0] over=[59.3, 57.8, 57.8, 56.4, 58.9, 58.0, 58.0, 56.8]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-noad-shaka-r2-1791536939,oct-2,d-noad,shaka,v5.2.12,2,dash_noad_continues,pass,stall=0.0,"DASH 5.16.2.2.1: if resolution fails, the event is not executed and the main presentation continues seamlessly"
+d-noad-shaka-r3-1791538978,oct-2,d-noad,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-noad-shaka-r3-1791538978,oct-2,d-noad,shaka,v5.2.12,3,dash_resolve_window,fail,"leads=[0.1, 60.1, 58.9, 58.9, -1.4, -1.4, 118.1, -2.0, 57.8, -3.0, 116.8, 116.8, -3.8, -3.8, 115.4, -4.6, 51.0, 50.3, 50.3, 49.1, 119.0, 117.6, 117.6, 116.2, 50.9, 49.9, 49.9, 48.9] ert=[60.0] over=[58.1, 56.8, 56.8, 55.4, 59.0, 57.6, 57.6, 56.2]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-noad-shaka-r3-1791538978,oct-2,d-noad,shaka,v5.2.12,3,dash_noad_continues,pass,stall=0.0,"DASH 5.16.2.2.1: if resolution fails, the event is not executed and the main presentation continues seamlessly"
+d-noad-videojs-r1-1791534993,oct-2,d-noad,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-noad-videojs-r2-1791537030,oct-2,d-noad,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-noad-videojs-r3-1791539070,oct-2,d-noad,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-none-dashjs-r1-1791535185,oct-2,d-none,dashjs,5.2.1,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-dashjs-r2-1791537225,oct-2,d-none,dashjs,5.2.1,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-dashjs-r3-1791539264,oct-2,d-none,dashjs,5.2.1,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-shaka-r1-1791535176,oct-2,d-none,shaka,v5.2.12,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-shaka-r2-1791537214,oct-2,d-none,shaka,v5.2.12,2,baseline,pass,stall=0.5 breaks=0,control: primary without interstitials plays without stalls
+d-none-shaka-r3-1791539253,oct-2,d-none,shaka,v5.2.12,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-videojs-r1-1791535267,oct-2,d-none,videojs,8.24.1,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-videojs-r2-1791537305,oct-2,d-none,videojs,8.24.1,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-none-videojs-r3-1791539344,oct-2,d-none,videojs,8.24.1,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+d-resolve-dashjs-r1-1791535084,oct-2,d-resolve,dashjs,5.2.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-resolve-dashjs-r2-1791537122,oct-2,d-resolve,dashjs,5.2.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-resolve-dashjs-r3-1791539161,oct-2,d-resolve,dashjs,5.2.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,plays,pass,"breaks=2 len=16.2 seq=ad_a,ad_b,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,dash_resolve_window,fail,"leads=[15.9, 68.1, 0.9, 0.9] ert=[10.0] over=[5.9, 58.1]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,dash_imported_window,fail,"leads=[9.3, 17.4, 9.5]",DASH 5.3.2.6.1: a Linked Period is not to be resolved earlier than PeriodStart - ImportedMPD@earliestResolutionTimeOffset (0 s in Livesim2 List MPDs)
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,dash_impressions,fail,"missing=[""29858918:ad_a""]",Livesim2 SGAI callbacks: every ad played sends an impression beacon
+d-resolve-shaka-r1-1791535003,oct-2,d-resolve,shaka,v5.2.12,1,dash_completes,fail,"missing=[""29858918:ad_b""]",Livesim2 SGAI callbacks: every ad played to its end sends complete
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,plays,pass,"breaks=2 len=16.2 seq=ad_a,ad_b,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,dash_resolve_window,fail,"leads=[16.3, 68.1, 1.2, 1.2] ert=[10.0] over=[6.3, 58.1]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,dash_imported_window,fail,"leads=[9.7, 17.9, 9.9]",DASH 5.3.2.6.1: a Linked Period is not to be resolved earlier than PeriodStart - ImportedMPD@earliestResolutionTimeOffset (0 s in Livesim2 List MPDs)
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,dash_impressions,fail,"missing=[""29858952:ad_a""]",Livesim2 SGAI callbacks: every ad played sends an impression beacon
+d-resolve-shaka-r2-1791537042,oct-2,d-resolve,shaka,v5.2.12,2,dash_completes,fail,"missing=[""29858952:ad_b""]",Livesim2 SGAI callbacks: every ad played to its end sends complete
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,plays,pass,"breaks=2 len=16.22 seq=ad_b,ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,dash_resolve_window,fail,"leads=[17.0, 69.8, 1.0, 0.0] ert=[10.0] over=[7.0, 59.8]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,dash_imported_window,fail,"leads=[9.8, 17.9, 9.0]",DASH 5.3.2.6.1: a Linked Period is not to be resolved earlier than PeriodStart - ImportedMPD@earliestResolutionTimeOffset (0 s in Livesim2 List MPDs)
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,dash_impressions,fail,"missing=[""29858986:ad_b""]",Livesim2 SGAI callbacks: every ad played sends an impression beacon
+d-resolve-shaka-r3-1791539082,oct-2,d-resolve,shaka,v5.2.12,3,dash_completes,fail,"missing=[""29858986:ad_a""]",Livesim2 SGAI callbacks: every ad played to its end sends complete
+d-resolve-videojs-r1-1791535094,oct-2,d-resolve,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-resolve-videojs-r2-1791537133,oct-2,d-resolve,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-resolve-videojs-r3-1791539173,oct-2,d-resolve,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-sgai-dashjs-r1-1791534809,oct-2,d-sgai,dashjs,5.2.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-sgai-dashjs-r2-1791536847,oct-2,d-sgai,dashjs,5.2.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-sgai-dashjs-r3-1791538886,oct-2,d-sgai,dashjs,5.2.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,plays,fail,"breaks=2 len=12.68 seq=ad_a,ad_b,ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,no_stall,pass,stall=0.5,continuity: no primary stall over 2 s outside breaks
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,dash_resolve_window,fail,"leads=[-9.1, 50.9, 110.9, -10.8, 35.9, 34.9] ert=[60.0] over=[50.9]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,dash_imported_window,fail,"leads=[0.2, 6.8, 44.2, 52.3]",DASH 5.3.2.6.1: a Linked Period is not to be resolved earlier than PeriodStart - ImportedMPD@earliestResolutionTimeOffset (0 s in Livesim2 List MPDs)
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,dash_impressions,fail,"missing=[""29858913:ad_a"", ""29858914:ad_a""]",Livesim2 SGAI callbacks: every ad played sends an impression beacon
+d-sgai-shaka-r1-1791534728,oct-2,d-sgai,shaka,v5.2.12,1,dash_completes,fail,"missing=[""29858913:ad_b"", ""29858914:ad_b""]",Livesim2 SGAI callbacks: every ad played to its end sends complete
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,plays,fail,"breaks=2 len=12.67 seq=ad_a,ad_b,ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,no_stall,pass,stall=0.51,continuity: no primary stall over 2 s outside breaks
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,dash_resolve_window,fail,"leads=[-9.3, 50.7, 110.7, -11.0, 35.7, 35.7] ert=[60.0] over=[50.7]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,dash_imported_window,fail,"leads=[0.3, 6.4, 44.2, 52.3]",DASH 5.3.2.6.1: a Linked Period is not to be resolved earlier than PeriodStart - ImportedMPD@earliestResolutionTimeOffset (0 s in Livesim2 List MPDs)
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,dash_impressions,fail,"missing=[""29858947:ad_a"", ""29858948:ad_a""]",Livesim2 SGAI callbacks: every ad played sends an impression beacon
+d-sgai-shaka-r2-1791536768,oct-2,d-sgai,shaka,v5.2.12,2,dash_completes,fail,"missing=[""29858947:ad_b"", ""29858948:ad_b""]",Livesim2 SGAI callbacks: every ad played to its end sends complete
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,plays,fail,"breaks=2 len=13.71 seq=ad_a,ad_b,ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,dash_resolve_window,fail,"leads=[-8.6, 51.4, 111.4, -9.4, 36.4, 35.3] ert=[60.0] over=[51.4]",DASH 5.16.5 @earliestResolutionTimeOffset and 5.16.2.2.1: the alternative MPD is retrieved between PRT - T and PRT
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,dash_imported_window,fail,"leads=[0.2, 6.8, 44.7, 52.8]",DASH 5.3.2.6.1: a Linked Period is not to be resolved earlier than PeriodStart - ImportedMPD@earliestResolutionTimeOffset (0 s in Livesim2 List MPDs)
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,dash_impressions,fail,"missing=[""29858981:ad_a""]",Livesim2 SGAI callbacks: every ad played sends an impression beacon
+d-sgai-shaka-r3-1791538807,oct-2,d-sgai,shaka,v5.2.12,3,dash_completes,fail,"missing=[""29858981:ad_b"", ""29858982:ad_b""]",Livesim2 SGAI callbacks: every ad played to its end sends complete
+d-sgai-videojs-r1-1791534819,oct-2,d-sgai,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-sgai-videojs-r2-1791536859,oct-2,d-sgai,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+d-sgai-videojs-r3-1791538898,oct-2,d-sgai,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+l-list-hlsjs-r1-1791534627,oct-2,l-list,hlsjs,1.7.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-hlsjs-r1-1791534627,oct-2,l-list,hlsjs,1.7.3,1,no_stall,fail,stall=25.22,continuity: no primary stall over 2 s outside breaks
+l-list-hlsjs-r1-1791534627,oct-2,l-list,hlsjs,1.7.3,1,no_blank,fail,without moving picture=25.72,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-hlsjs-r1-1791534627,oct-2,l-list,hlsjs,1.7.3,1,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-hlsjs-r1-1791534627,oct-2,l-list,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-hlsjs-r1-1791534627,oct-2,l-list,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-hlsjs-r2-1791536665,oct-2,l-list,hlsjs,1.7.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-hlsjs-r2-1791536665,oct-2,l-list,hlsjs,1.7.3,2,no_stall,fail,stall=25.22,continuity: no primary stall over 2 s outside breaks
+l-list-hlsjs-r2-1791536665,oct-2,l-list,hlsjs,1.7.3,2,no_blank,fail,without moving picture=25.72,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-hlsjs-r2-1791536665,oct-2,l-list,hlsjs,1.7.3,2,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-hlsjs-r2-1791536665,oct-2,l-list,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-hlsjs-r2-1791536665,oct-2,l-list,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-hlsjs-r3-1791538703,oct-2,l-list,hlsjs,1.7.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-hlsjs-r3-1791538703,oct-2,l-list,hlsjs,1.7.3,3,no_stall,fail,stall=25.21,continuity: no primary stall over 2 s outside breaks
+l-list-hlsjs-r3-1791538703,oct-2,l-list,hlsjs,1.7.3,3,no_blank,fail,without moving picture=25.71,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-hlsjs-r3-1791538703,oct-2,l-list,hlsjs,1.7.3,3,list_order,fail,sequence=,HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-hlsjs-r3-1791538703,oct-2,l-list,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-hlsjs-r3-1791538703,oct-2,l-list,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,plays,pass,"breaks=1 len=16.69 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-shaka-r1-1791534636,oct-2,l-list,shaka,v5.2.12,1,live_resume,pass,pdt jump=16.52,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,plays,pass,"breaks=2 len=16.2 seq=ad_a,ad_b,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,list_order,pass,"sequence=ad_a,ad_b,ad_a",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-shaka-r2-1791536676,oct-2,l-list,shaka,v5.2.12,2,live_resume,pass,pdt jump=16.02,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,plays,pass,"breaks=1 len=16.2 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-list-shaka-r3-1791538716,oct-2,l-list,shaka,v5.2.12,3,live_resume,pass,pdt jump=16.0,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-list-videojs-r1-1791534718,oct-2,l-list,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+l-list-videojs-r2-1791536756,oct-2,l-list,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+l-list-videojs-r3-1791538795,oct-2,l-list,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+l-none-hlsjs-r1-1791534353,oct-2,l-none,hlsjs,1.7.3,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-hlsjs-r2-1791536391,oct-2,l-none,hlsjs,1.7.3,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-hlsjs-r3-1791538429,oct-2,l-none,hlsjs,1.7.3,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-shaka-r1-1791534363,oct-2,l-none,shaka,v5.2.12,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-shaka-r2-1791536403,oct-2,l-none,shaka,v5.2.12,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-shaka-r3-1791538442,oct-2,l-none,shaka,v5.2.12,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-videojs-r1-1791534444,oct-2,l-none,videojs,8.24.1,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-videojs-r2-1791536482,oct-2,l-none,videojs,8.24.1,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-none-videojs-r3-1791538521,oct-2,l-none,videojs,8.24.1,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+l-uri-hlsjs-r1-1791534454,oct-2,l-uri,hlsjs,1.7.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-hlsjs-r1-1791534454,oct-2,l-uri,hlsjs,1.7.3,1,no_stall,fail,stall=25.21,continuity: no primary stall over 2 s outside breaks
+l-uri-hlsjs-r1-1791534454,oct-2,l-uri,hlsjs,1.7.3,1,no_blank,fail,without moving picture=25.71,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-hlsjs-r1-1791534454,oct-2,l-uri,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-hlsjs-r1-1791534454,oct-2,l-uri,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-hlsjs-r2-1791536494,oct-2,l-uri,hlsjs,1.7.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-hlsjs-r2-1791536494,oct-2,l-uri,hlsjs,1.7.3,2,no_stall,fail,stall=25.2,continuity: no primary stall over 2 s outside breaks
+l-uri-hlsjs-r2-1791536494,oct-2,l-uri,hlsjs,1.7.3,2,no_blank,fail,without moving picture=25.7,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-hlsjs-r2-1791536494,oct-2,l-uri,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-hlsjs-r2-1791536494,oct-2,l-uri,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-hlsjs-r3-1791538533,oct-2,l-uri,hlsjs,1.7.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-hlsjs-r3-1791538533,oct-2,l-uri,hlsjs,1.7.3,3,no_stall,fail,stall=25.2,continuity: no primary stall over 2 s outside breaks
+l-uri-hlsjs-r3-1791538533,oct-2,l-uri,hlsjs,1.7.3,3,no_blank,fail,without moving picture=25.7,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-hlsjs-r3-1791538533,oct-2,l-uri,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-hlsjs-r3-1791538533,oct-2,l-uri,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-shaka-r1-1791534536,oct-2,l-uri,shaka,v5.2.12,1,plays,pass,"breaks=2 len=8.1 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-shaka-r1-1791534536,oct-2,l-uri,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-uri-shaka-r1-1791534536,oct-2,l-uri,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-shaka-r1-1791534536,oct-2,l-uri,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-shaka-r1-1791534536,oct-2,l-uri,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-shaka-r1-1791534536,oct-2,l-uri,shaka,v5.2.12,1,live_resume,pass,pdt jump=7.92,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-uri-shaka-r2-1791536573,oct-2,l-uri,shaka,v5.2.12,2,plays,pass,"breaks=2 len=8.11 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-shaka-r2-1791536573,oct-2,l-uri,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-uri-shaka-r2-1791536573,oct-2,l-uri,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-shaka-r2-1791536573,oct-2,l-uri,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-shaka-r2-1791536573,oct-2,l-uri,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-shaka-r2-1791536573,oct-2,l-uri,shaka,v5.2.12,2,live_resume,pass,pdt jump=7.93,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-uri-shaka-r3-1791538612,oct-2,l-uri,shaka,v5.2.12,3,plays,pass,"breaks=2 len=8.09 seq=ad_a,ad_a","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+l-uri-shaka-r3-1791538612,oct-2,l-uri,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+l-uri-shaka-r3-1791538612,oct-2,l-uri,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+l-uri-shaka-r3-1791538612,oct-2,l-uri,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+l-uri-shaka-r3-1791538612,oct-2,l-uri,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+l-uri-shaka-r3-1791538612,oct-2,l-uri,shaka,v5.2.12,3,live_resume,pass,pdt jump=7.91,"HLS D.2: live, X-RESUME-OFFSET absent: primary resumes at START-DATE + duration (16 s; 8 s for l-uri)"
+l-uri-videojs-r1-1791534545,oct-2,l-uri,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+l-uri-videojs-r2-1791536585,oct-2,l-uri,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+l-uri-videojs-r3-1791538624,oct-2,l-uri,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-asset404-hlsjs-r1-1791534106,oct-2,v-asset404,hlsjs,1.7.3,1,no_stall,fail,stall=19.67,continuity: no primary stall over 2 s outside breaks
+v-asset404-hlsjs-r1-1791534106,oct-2,v-asset404,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-hlsjs-r2-1791536144,oct-2,v-asset404,hlsjs,1.7.3,2,no_stall,fail,stall=19.7,continuity: no primary stall over 2 s outside breaks
+v-asset404-hlsjs-r2-1791536144,oct-2,v-asset404,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-hlsjs-r3-1791538182,oct-2,v-asset404,hlsjs,1.7.3,3,no_stall,fail,stall=19.18,continuity: no primary stall over 2 s outside breaks
+v-asset404-hlsjs-r3-1791538182,oct-2,v-asset404,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,resume_position,pass,after=None expected=20 final=39.53,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,error_cancel,pass,stall=0.0 final=39.53 skipped=0.0,HLS D.5: asset or asset-list error cancels the interstitial with resume offset 0
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.34,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-asset404-shaka-r1-1791534116,oct-2,v-asset404,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,resume_position,pass,after=None expected=20 final=39.59,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,error_cancel,pass,stall=0.0 final=39.59 skipped=0.01,HLS D.5: asset or asset-list error cancels the interstitial with resume offset 0
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.34,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-asset404-shaka-r2-1791536155,oct-2,v-asset404,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,resume_position,pass,after=None expected=20 final=39.53,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,error_cancel,pass,stall=0.0 final=39.53 skipped=0.01,HLS D.5: asset or asset-list error cancels the interstitial with resume offset 0
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.35,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-asset404-shaka-r3-1791538195,oct-2,v-asset404,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-asset404-videojs-r1-1791534147,oct-2,v-asset404,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-asset404-videojs-r2-1791536185,oct-2,v-asset404,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-asset404-videojs-r3-1791538223,oct-2,v-asset404,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,resume_position,pass,after=None expected=20 final=39.75,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,empty_list,pass,stall=0.0 final=39.75,HLS D.5: empty ASSETS applies the resume offset without playing content
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.85,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-empty-hlsjs-r1-1791534280,oct-2,v-empty,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,resume_position,pass,after=None expected=20 final=39.76,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,empty_list,pass,stall=0.0 final=39.76,HLS D.5: empty ASSETS applies the resume offset without playing content
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.8,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-empty-hlsjs-r2-1791536320,oct-2,v-empty,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,resume_position,pass,after=None expected=20 final=39.72,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,empty_list,pass,stall=0.0 final=39.72,HLS D.5: empty ASSETS applies the resume offset without playing content
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.83,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-empty-hlsjs-r3-1791538360,oct-2,v-empty,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,resume_position,pass,after=None expected=20 final=39.73,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,empty_list,pass,stall=0.0 final=39.73,HLS D.5: empty ASSETS applies the resume offset without playing content
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.34,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-empty-shaka-r1-1791534312,oct-2,v-empty,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,resume_position,pass,after=None expected=20 final=39.75,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,empty_list,pass,stall=0.0 final=39.75,HLS D.5: empty ASSETS applies the resume offset without playing content
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.33,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-empty-shaka-r2-1791536350,oct-2,v-empty,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,resume_position,pass,after=None expected=20 final=39.76,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,empty_list,pass,stall=0.0 final=39.76,HLS D.5: empty ASSETS applies the resume offset without playing content
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.36,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-empty-shaka-r3-1791538388,oct-2,v-empty,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-empty-videojs-r1-1791534322,oct-2,v-empty,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-empty-videojs-r2-1791536361,oct-2,v-empty,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-empty-videojs-r3-1791538401,oct-2,v-empty,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.1 seq=ad_b,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,resume_position,pass,after=20.16 expected=20 final=31.29,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,item_skip,pass,sequence=ad_b,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.99,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-item404-hlsjs-r1-1791534229,oct-2,v-item404,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,plays,pass,breaks=1 len=8.11 seq=ad_b,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,resume_position,pass,after=20.09 expected=20 final=31.24,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,item_skip,pass,sequence=ad_b,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.89,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-item404-hlsjs-r2-1791536267,oct-2,v-item404,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,plays,pass,breaks=1 len=8.11 seq=ad_b,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,resume_position,pass,after=20.14 expected=20 final=31.28,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,item_skip,pass,sequence=ad_b,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=1.0,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-item404-hlsjs-r3-1791538306,oct-2,v-item404,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.1 seq=ad_b,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,resume_position,pass,after=20.28 expected=20 final=31.42,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,item_skip,pass,sequence=ad_b,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.32,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-item404-shaka-r1-1791534239,oct-2,v-item404,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.12 seq=ad_b,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,resume_position,pass,after=20.34 expected=20 final=31.49,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,item_skip,pass,sequence=ad_b,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.33,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-item404-shaka-r2-1791536279,oct-2,v-item404,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.1 seq=ad_b,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,resume_position,pass,after=20.28 expected=20 final=31.43,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,item_skip,pass,sequence=ad_b,HLS D.5: an asset-list item that errors is skipped; the rest plays
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.3,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-item404-shaka-r3-1791538318,oct-2,v-item404,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-item404-videojs-r1-1791534271,oct-2,v-item404,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-item404-videojs-r2-1791536308,oct-2,v-item404,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-item404-videojs-r3-1791538347,oct-2,v-item404,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,plays,pass,breaks=1 len=12.16 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,resume_position,pass,after=32.02 expected=32 final=49.24,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,playout_limit,pass,len=12.16,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.51,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-limit-hlsjs-r1-1791533875,oct-2,v-limit,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,plays,pass,breaks=1 len=12.68 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,resume_position,pass,after=32.45 expected=32 final=49.17,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,playout_limit,pass,len=12.68,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.63,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-limit-hlsjs-r2-1791535914,oct-2,v-limit,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,plays,pass,breaks=1 len=12.16 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,resume_position,pass,after=31.99 expected=32 final=49.22,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,playout_limit,pass,len=12.16,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.54,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-limit-hlsjs-r3-1791537954,oct-2,v-limit,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,plays,pass,breaks=1 len=12.2 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,resume_position,pass,after=32.48 expected=32 final=49.71,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,playout_limit,pass,len=12.2,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.37,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-limit-shaka-r1-1791533916,oct-2,v-limit,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,plays,pass,breaks=1 len=12.14 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,resume_position,pass,after=32.41 expected=32 final=49.63,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,playout_limit,pass,len=12.14,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.39,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-limit-shaka-r2-1791535954,oct-2,v-limit,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,plays,pass,breaks=1 len=12.17 seq=ad_long,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,resume_position,pass,after=32.39 expected=32 final=49.63,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,playout_limit,pass,len=12.17,HLS D.2 X-PLAYOUT-LIMIT: the interstitial SHOULD end at the limit (12 s)
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.39,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-limit-shaka-r3-1791537992,oct-2,v-limit,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-limit-videojs-r1-1791533927,oct-2,v-limit,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-limit-videojs-r2-1791535965,oct-2,v-limit,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-limit-videojs-r3-1791538005,oct-2,v-limit,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,plays,pass,"breaks=1 len=16.21 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,resume_position,pass,after=20.32 expected=20 final=28.42,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.9,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list-hlsjs-r1-1791533500,oct-2,v-list,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,plays,pass,"breaks=1 len=16.21 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,resume_position,pass,after=20.41 expected=20 final=28.51,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.85,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list-hlsjs-r2-1791535528,oct-2,v-list,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,plays,pass,"breaks=1 len=16.21 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,resume_position,pass,after=20.41 expected=20 final=28.51,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=0.87,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list-hlsjs-r3-1791537568,oct-2,v-list,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,plays,pass,"breaks=1 len=16.19 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,resume_position,pass,after=20.27 expected=20 final=28.4,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.34,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list-shaka-r1-1791533505,oct-2,v-list,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,plays,pass,"breaks=1 len=16.21 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,resume_position,pass,after=20.34 expected=20 final=28.44,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.33,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list-shaka-r2-1791535554,oct-2,v-list,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,plays,pass,"breaks=1 len=16.38 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,resume_position,pass,after=20.37 expected=20 final=27.97,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,list_order,pass,"sequence=ad_a,ad_b",HLS D.2: assets of an X-ASSET-LIST SHOULD play back-to-back in array order
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.4,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list-shaka-r3-1791537591,oct-2,v-list,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list-videojs-r1-1791533546,oct-2,v-list,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-list-videojs-r2-1791535575,oct-2,v-list,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-list-videojs-r3-1791537614,oct-2,v-list,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-list404-hlsjs-r1-1791534157,oct-2,v-list404,hlsjs,1.7.3,1,no_stall,fail,stall=19.68,continuity: no primary stall over 2 s outside breaks
+v-list404-hlsjs-r1-1791534157,oct-2,v-list404,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-hlsjs-r2-1791536197,oct-2,v-list404,hlsjs,1.7.3,2,no_stall,fail,stall=19.69,continuity: no primary stall over 2 s outside breaks
+v-list404-hlsjs-r2-1791536197,oct-2,v-list404,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-hlsjs-r3-1791538236,oct-2,v-list404,hlsjs,1.7.3,3,no_stall,fail,stall=19.67,continuity: no primary stall over 2 s outside breaks
+v-list404-hlsjs-r3-1791538236,oct-2,v-list404,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,resume_position,pass,after=None expected=20 final=39.72,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,error_cancel,pass,stall=0.0 final=39.72 skipped=0.01,HLS D.5: asset or asset-list error cancels the interstitial with resume offset 0
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.38,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list404-shaka-r1-1791534188,oct-2,v-list404,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,resume_position,pass,after=None expected=20 final=39.81,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,error_cancel,pass,stall=0.0 final=39.81 skipped=0.01,HLS D.5: asset or asset-list error cancels the interstitial with resume offset 0
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.32,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list404-shaka-r2-1791536226,oct-2,v-list404,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,resume_position,pass,after=None expected=20 final=39.73,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,error_cancel,pass,stall=0.0 final=39.73 skipped=0.01,HLS D.5: asset or asset-list error cancels the interstitial with resume offset 0
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.32,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-list404-shaka-r3-1791538265,oct-2,v-list404,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-list404-videojs-r1-1791534198,oct-2,v-list404,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-list404-videojs-r2-1791536238,oct-2,v-list404,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-list404-videojs-r3-1791538277,oct-2,v-list404,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-none-hlsjs-r1-1791533371,oct-2,v-none,hlsjs,1.7.3,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-hlsjs-r2-1791535400,oct-2,v-none,hlsjs,1.7.3,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-hlsjs-r3-1791537439,oct-2,v-none,hlsjs,1.7.3,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-shaka-r1-1791533371,oct-2,v-none,shaka,v5.2.12,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-shaka-r2-1791535420,oct-2,v-none,shaka,v5.2.12,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-shaka-r3-1791537458,oct-2,v-none,shaka,v5.2.12,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-videojs-r1-1791533412,oct-2,v-none,videojs,8.24.1,1,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-videojs-r2-1791535441,oct-2,v-none,videojs,8.24.1,2,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-none-videojs-r3-1791537480,oct-2,v-none,videojs,8.24.1,3,baseline,pass,stall=0.0 breaks=0,control: primary without interstitials plays without stalls
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,resume_position,pass,after=20.25 expected=20 final=37.89,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,cue_once,pass,breaks=1,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.54,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-once-hlsjs-r1-1791533654,oct-2,v-once,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,resume_position,pass,after=20.06 expected=20 final=37.81,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,cue_once,pass,breaks=1,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.69,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-once-hlsjs-r2-1791535693,oct-2,v-once,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,resume_position,pass,after=20.31 expected=20 final=37.44,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,cue_once,pass,breaks=1,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.56,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-once-hlsjs-r3-1791537731,oct-2,v-once,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,resume_position,pass,after=20.32 expected=20 final=37.89,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,cue_once,pass,breaks=1,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.33,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-once-shaka-r1-1791533675,oct-2,v-once,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,resume_position,pass,after=20.39 expected=20 final=37.45,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,cue_once,pass,breaks=1,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.34,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-once-shaka-r2-1791535714,oct-2,v-once,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,resume_position,pass,after=20.32 expected=20 final=37.92,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,cue_once,pass,breaks=1,HLS 4.4.5.1 CUE=ONCE: SHOULD NOT trigger again after replaying the trigger point
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.36,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-once-shaka-r3-1791537753,oct-2,v-once,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-once-videojs-r1-1791533716,oct-2,v-once,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-once-videojs-r2-1791535754,oct-2,v-once,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-once-videojs-r3-1791537792,oct-2,v-once,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-post-hlsjs-r1-1791533613,oct-2,v-post,hlsjs,1.7.3,1,plays,fail,breaks=1 len=None seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-hlsjs-r1-1791533613,oct-2,v-post,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-hlsjs-r1-1791533613,oct-2,v-post,hlsjs,1.7.3,1,cue_post,fail,before=119.73 len=None,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-hlsjs-r1-1791533613,oct-2,v-post,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-post-hlsjs-r1-1791533613,oct-2,v-post,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-post-hlsjs-r2-1791535652,oct-2,v-post,hlsjs,1.7.3,2,plays,fail,breaks=1 len=None seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-hlsjs-r2-1791535652,oct-2,v-post,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-hlsjs-r2-1791535652,oct-2,v-post,hlsjs,1.7.3,2,cue_post,fail,before=119.86 len=None,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-hlsjs-r2-1791535652,oct-2,v-post,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-post-hlsjs-r2-1791535652,oct-2,v-post,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-post-hlsjs-r3-1791537691,oct-2,v-post,hlsjs,1.7.3,3,plays,fail,breaks=1 len=None seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-hlsjs-r3-1791537691,oct-2,v-post,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-hlsjs-r3-1791537691,oct-2,v-post,hlsjs,1.7.3,3,cue_post,fail,before=119.87 len=None,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-hlsjs-r3-1791537691,oct-2,v-post,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-post-hlsjs-r3-1791537691,oct-2,v-post,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-post-shaka-r1-1791533624,oct-2,v-post,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-shaka-r1-1791533624,oct-2,v-post,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-shaka-r1-1791533624,oct-2,v-post,shaka,v5.2.12,1,cue_post,pass,before=119.8 len=8.1,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-shaka-r1-1791533624,oct-2,v-post,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-post-shaka-r1-1791533624,oct-2,v-post,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-post-shaka-r2-1791535662,oct-2,v-post,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.6 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-shaka-r2-1791535662,oct-2,v-post,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-shaka-r2-1791535662,oct-2,v-post,shaka,v5.2.12,2,cue_post,pass,before=119.81 len=8.6,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-shaka-r2-1791535662,oct-2,v-post,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-post-shaka-r2-1791535662,oct-2,v-post,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-post-shaka-r3-1791537700,oct-2,v-post,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-post-shaka-r3-1791537700,oct-2,v-post,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-post-shaka-r3-1791537700,oct-2,v-post,shaka,v5.2.12,3,cue_post,pass,before=119.79 len=8.09,HLS 4.4.5.1 CUE=POST: played after the primary ends
+v-post-shaka-r3-1791537700,oct-2,v-post,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-post-shaka-r3-1791537700,oct-2,v-post,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-post-videojs-r1-1791533644,oct-2,v-post,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-post-videojs-r2-1791535683,oct-2,v-post,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-post-videojs-r3-1791537722,oct-2,v-post,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-pre-hlsjs-r1-1791533551,oct-2,v-pre,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.12 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-hlsjs-r1-1791533551,oct-2,v-pre,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-hlsjs-r1-1791533551,oct-2,v-pre,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-hlsjs-r1-1791533551,oct-2,v-pre,hlsjs,1.7.3,1,cue_pre,pass,"break1=[[0.64, 8.76]]",HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-hlsjs-r1-1791533551,oct-2,v-pre,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pre-hlsjs-r1-1791533551,oct-2,v-pre,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pre-hlsjs-r2-1791535600,oct-2,v-pre,hlsjs,1.7.3,2,plays,pass,breaks=1 len=8.13 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-hlsjs-r2-1791535600,oct-2,v-pre,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-hlsjs-r2-1791535600,oct-2,v-pre,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-hlsjs-r2-1791535600,oct-2,v-pre,hlsjs,1.7.3,2,cue_pre,pass,"break1=[[0.64, 8.77]]",HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-hlsjs-r2-1791535600,oct-2,v-pre,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pre-hlsjs-r2-1791535600,oct-2,v-pre,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pre-hlsjs-r3-1791537637,oct-2,v-pre,hlsjs,1.7.3,3,plays,pass,breaks=1 len=8.13 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-hlsjs-r3-1791537637,oct-2,v-pre,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-hlsjs-r3-1791537637,oct-2,v-pre,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-hlsjs-r3-1791537637,oct-2,v-pre,hlsjs,1.7.3,3,cue_pre,pass,"break1=[[0.67, 8.79]]",HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-hlsjs-r3-1791537637,oct-2,v-pre,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pre-hlsjs-r3-1791537637,oct-2,v-pre,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pre-shaka-r1-1791533582,oct-2,v-pre,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.62 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-shaka-r1-1791533582,oct-2,v-pre,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-shaka-r1-1791533582,oct-2,v-pre,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-shaka-r1-1791533582,oct-2,v-pre,shaka,v5.2.12,1,cue_pre,pass,"break1=[[0.73, 9.35]]",HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-shaka-r1-1791533582,oct-2,v-pre,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pre-shaka-r1-1791533582,oct-2,v-pre,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pre-shaka-r2-1791535621,oct-2,v-pre,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.62 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-shaka-r2-1791535621,oct-2,v-pre,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-shaka-r2-1791535621,oct-2,v-pre,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-shaka-r2-1791535621,oct-2,v-pre,shaka,v5.2.12,2,cue_pre,pass,"break1=[[0.68, 9.3]]",HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-shaka-r2-1791535621,oct-2,v-pre,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pre-shaka-r2-1791535621,oct-2,v-pre,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pre-shaka-r3-1791537660,oct-2,v-pre,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-pre-shaka-r3-1791537660,oct-2,v-pre,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-pre-shaka-r3-1791537660,oct-2,v-pre,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-pre-shaka-r3-1791537660,oct-2,v-pre,shaka,v5.2.12,3,cue_pre,pass,"break1=[[0.68, 8.79]]",HLS 4.4.5.1 CUE=PRE: played before primary playback begins
+v-pre-shaka-r3-1791537660,oct-2,v-pre,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-pre-shaka-r3-1791537660,oct-2,v-pre,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-pre-videojs-r1-1791533593,oct-2,v-pre,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-pre-videojs-r2-1791535631,oct-2,v-pre,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-pre-videojs-r3-1791537668,oct-2,v-pre,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-resume-omit-hlsjs-r1-1791533737,oct-2,v-resume-omit,hlsjs,1.7.3,1,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-hlsjs-r1-1791533737,oct-2,v-resume-omit,hlsjs,1.7.3,1,no_stall,fail,stall=24.73,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-hlsjs-r1-1791533737,oct-2,v-resume-omit,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-hlsjs-r2-1791535776,oct-2,v-resume-omit,hlsjs,1.7.3,2,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-hlsjs-r2-1791535776,oct-2,v-resume-omit,hlsjs,1.7.3,2,no_stall,fail,stall=24.73,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-hlsjs-r2-1791535776,oct-2,v-resume-omit,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-hlsjs-r3-1791537815,oct-2,v-resume-omit,hlsjs,1.7.3,3,plays,fail,breaks=0 len=None seq=,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-hlsjs-r3-1791537815,oct-2,v-resume-omit,hlsjs,1.7.3,3,no_stall,fail,stall=24.73,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-hlsjs-r3-1791537815,oct-2,v-resume-omit,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,resume_position,pass,after=28.36 expected=28 final=44.57,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.38,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-omit-shaka-r1-1791533777,oct-2,v-resume-omit,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,resume_position,pass,after=28.31 expected=28 final=44.52,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.35,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-omit-shaka-r2-1791535815,oct-2,v-resume-omit,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,resume_position,pass,after=28.37 expected=28 final=44.59,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.39,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-omit-shaka-r3-1791537853,oct-2,v-resume-omit,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-omit-videojs-r1-1791533783,oct-2,v-resume-omit,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-resume-omit-videojs-r2-1791535822,oct-2,v-resume-omit,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-resume-omit-videojs-r3-1791537861,oct-2,v-resume-omit,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,resume_position,pass,after=30.21 expected=30 final=46.42,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.68,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-pos-hlsjs-r1-1791533823,oct-2,v-resume-pos,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,resume_position,pass,after=30.25 expected=30 final=46.44,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.54,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-pos-hlsjs-r2-1791535861,oct-2,v-resume-pos,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,plays,pass,breaks=1 len=8.13 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,resume_position,pass,after=30.3 expected=30 final=46.51,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.57,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-pos-hlsjs-r3-1791537899,oct-2,v-resume-pos,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,resume_position,pass,after=30.22 expected=30 final=46.39,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.34,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-pos-shaka-r1-1791533829,oct-2,v-resume-pos,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,resume_position,pass,after=30.29 expected=30 final=46.48,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.36,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-pos-shaka-r2-1791535868,oct-2,v-resume-pos,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,resume_position,pass,after=30.28 expected=30 final=46.49,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.36,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-resume-pos-shaka-r3-1791537907,oct-2,v-resume-pos,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-resume-pos-videojs-r1-1791533870,oct-2,v-resume-pos,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-resume-pos-videojs-r2-1791535908,oct-2,v-resume-pos,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-resume-pos-videojs-r3-1791537946,oct-2,v-resume-pos,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,snap,fail,before=22.2 after=21.84,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=24.0 sched=20.6 req_at=22.7,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-snap-hlsjs-r1-1791533968,oct-2,v-snap,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,snap,fail,before=22.19 after=21.87,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=24.0 sched=20.6 req_at=22.65,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-snap-hlsjs-r2-1791536005,oct-2,v-snap,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,snap,fail,before=22.16 after=21.77,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=24.0 sched=20.6 req_at=22.73,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-snap-hlsjs-r3-1791538044,oct-2,v-snap,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,snap,fail,before=21.03 after=21.06,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20.6 req_at=12.42,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-snap-shaka-r1-1791533978,oct-2,v-snap,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,snap,fail,before=21.03 after=21.05,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20.6 req_at=12.36,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-snap-shaka-r2-1791536017,oct-2,v-snap,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,snap,fail,before=21.05 after=20.84,"HLS D.2 X-SNAP=OUT,IN: transitions at the segment boundary nearest START-DATE (20.6 -> 20) and the resumption point"
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20.6 req_at=12.31,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-snap-shaka-r3-1791538057,oct-2,v-snap,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-snap-videojs-r1-1791534014,oct-2,v-snap,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-snap-videojs-r2-1791536051,oct-2,v-snap,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-snap-videojs-r3-1791538090,oct-2,v-snap,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,plays,pass,"breaks=1 len=16.8 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,resume_position,pass,after=20.42 expected=20 final=28.01,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,tag_order,pass,"sequence=ad_a,ad_b after=20.42",HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.52,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-two-hlsjs-r1-1791534024,oct-2,v-two,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,plays,pass,"breaks=1 len=16.21 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,resume_position,pass,after=20.08 expected=20 final=28.18,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,tag_order,pass,"sequence=ad_a,ad_b after=20.08",HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.54,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-two-hlsjs-r2-1791536063,oct-2,v-two,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,plays,pass,"breaks=1 len=16.21 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,resume_position,pass,after=20.06 expected=20 final=28.15,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,tag_order,pass,"sequence=ad_a,ad_b after=20.06",HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.52,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-two-hlsjs-r3-1791538103,oct-2,v-two,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,plays,pass,"breaks=1 len=16.2 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,resume_position,pass,after=20.3 expected=20 final=28.41,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,tag_order,pass,"sequence=ad_a,ad_b after=20.3",HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.32,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-two-shaka-r1-1791534060,oct-2,v-two,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,plays,pass,"breaks=1 len=16.22 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.5,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,resume_position,pass,after=20.4 expected=20 final=28.5,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,tag_order,pass,"sequence=ad_a,ad_b after=20.4",HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.37,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-two-shaka-r2-1791536097,oct-2,v-two,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,plays,pass,"breaks=1 len=16.2 seq=ad_a,ad_b","HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,resume_position,pass,after=20.28 expected=20 final=28.38,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,tag_order,pass,"sequence=ad_a,ad_b after=20.28",HLS D.2: interstitials scheduled for the same time SHOULD play in tag order; resume offsets cumulative
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.41,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-two-shaka-r3-1791538136,oct-2,v-two,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-two-videojs-r1-1791534070,oct-2,v-two,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-two-videojs-r2-1791536109,oct-2,v-two,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-two-videojs-r3-1791538149,oct-2,v-two,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,resume_position,pass,after=20.15 expected=20 final=36.37,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.7,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-uri-hlsjs-r1-1791533413,oct-2,v-uri,hlsjs,1.7.3,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,plays,pass,breaks=1 len=8.1 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,resume_position,pass,after=20.11 expected=20 final=36.31,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.57,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-uri-hlsjs-r2-1791535461,oct-2,v-uri,hlsjs,1.7.3,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,resume_position,pass,after=20.25 expected=20 final=36.43,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=20.54,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-uri-hlsjs-r3-1791537499,oct-2,v-uri,hlsjs,1.7.3,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,resume_position,pass,after=20.36 expected=20 final=36.56,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.37,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-uri-shaka-r1-1791533454,oct-2,v-uri,shaka,v5.2.12,1,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,plays,pass,breaks=1 len=8.09 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,resume_position,pass,after=20.33 expected=20 final=36.51,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.35,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-uri-shaka-r2-1791535482,oct-2,v-uri,shaka,v5.2.12,2,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,plays,pass,breaks=1 len=8.11 seq=ad_a,"HLS D.1/D.2 (X-ASSET-URI, X-ASSET-LIST); DASH 5.16.3/5.16.4 (insert, replace): the break plays"
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,no_stall,pass,stall=0.0,continuity: no primary stall over 2 s outside breaks
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,no_blank,pass,without moving picture=0.0,"continuity: no stretch over 2 s without a moving picture (frozen, blank or black) once playback started"
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,resume_position,pass,after=20.25 expected=20 final=36.4,HLS D.2 X-RESUME-OFFSET (absent = duration; with X-PLAYOUT-LIMIT below duration = limit); D.5 errors resume at 0
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,load_after_buffer,pass,buffered_end=22.0 sched=20 req_at=11.35,HLS D.1: the client SHOULD load the interstitial after buffering the primary to the scheduled time
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,primary_id_interstitial,pass,True,HLS D.4: interstitial requests SHOULD carry _HLS_primary_id (or X-Playback-Session-Id)
+v-uri-shaka-r3-1791537521,oct-2,v-uri,shaka,v5.2.12,3,primary_id_primary,fail,False,HLS D.4: a client that cannot set X-Playback-Session-Id SHOULD also put _HLS_primary_id on the primary request
+v-uri-videojs-r1-1791533459,oct-2,v-uri,videojs,8.24.1,1,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-uri-videojs-r2-1791535507,oct-2,v-uri,videojs,8.24.1,2,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content
+v-uri-videojs-r3-1791537545,oct-2,v-uri,videojs,8.24.1,3,ignore,pass,req=0 stall=0.0 seq=,HLS D.1: devices without interstitial support SHOULD ignore them; DASH: non-supporting players keep the main content

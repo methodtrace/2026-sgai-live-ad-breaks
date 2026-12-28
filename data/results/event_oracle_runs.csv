@@ -1,0 +1,376 @@
+set,case,group,player,rep,screen,requests,events,+length,+plan,+requests,+error free,+errors,+both,due,shown,reported,still
+plan,l-join,live,hlsjs,1,False,False,True,False,False,False,True,True,False,8,ad_b 8.1,31.6,49.6
+plan,l-join,live,hlsjs,2,False,False,True,False,False,False,True,True,False,8,ad_b 7.7,31.4,49.7
+plan,l-join,live,hlsjs,3,False,False,True,False,False,False,True,True,False,8,ad_b 8.0,31.6,49.4
+plan,l-list,live,hlsjs,1,False,False,True,False,False,False,True,False,False,8; 8,,39.7,44.6
+plan,l-list,live,hlsjs,2,False,False,True,False,False,False,True,False,False,8; 8,,39.5,44.2
+plan,l-list,live,hlsjs,3,False,False,True,False,False,False,True,False,False,8; 8,,39.5,44.6
+plan,l-pre,live,hlsjs,1,False,True,True,True,True,True,True,False,False,8,ad_a 8.2,8.4,55.2
+plan,l-pre,live,hlsjs,2,False,True,True,True,True,True,True,False,False,8,ad_a 8.4,8.5,56.3
+plan,l-pre,live,hlsjs,3,False,True,True,True,True,True,True,False,False,8,ad_a 8.6,8.6,54.3
+plan,l-preload,live,hlsjs,1,False,False,True,False,False,False,True,False,False,8; 8,,39.7,44.5
+plan,l-preload,live,hlsjs,2,False,False,True,False,False,False,True,False,False,8; 8,,39.5,46.3
+plan,l-preload,live,hlsjs,3,False,False,True,False,False,False,True,False,False,8; 8,,39.7,44.5
+plan,l-uri,live,hlsjs,1,False,False,True,False,False,False,True,False,False,8,,31.7,36.5
+plan,l-uri,live,hlsjs,2,False,False,True,False,False,False,True,False,False,8,,31.6,38.1
+plan,l-uri,live,hlsjs,3,False,False,True,False,False,False,True,False,False,8,,32.7,38.6
+plan,v-ad-noaudio,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_vo 8.1,8.1,0.0
+plan,v-ad-noaudio,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_vo 7.7,8.2,0.0
+plan,v-ad-noaudio,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_vo 8.0,8.1,0.0
+plan,v-asset404,failed ad,hlsjs,1,False,True,True,True,True,True,True,False,False,,,,19.4
+plan,v-asset404,failed ad,hlsjs,2,False,True,True,True,True,True,True,False,False,,,,19.7
+plan,v-asset404,failed ad,hlsjs,3,False,True,True,True,True,True,True,False,False,,,,19.3
+plan,v-empty,failed ad,hlsjs,1,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,hlsjs,2,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,hlsjs,3,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-hd,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_hd 8.3,8.3,0.0
+plan,v-hd,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_hd 8.2,8.3,0.0
+plan,v-hd,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_hd 8.0,8.3,0.0
+plan,v-item404,failed ad,hlsjs,1,True,True,True,True,True,True,True,False,False,8,ad_b 7.7,8.3,0.0
+plan,v-item404,failed ad,hlsjs,2,True,True,True,True,True,True,True,False,False,8,ad_b 8.3,8.3,0.0
+plan,v-item404,failed ad,hlsjs,3,True,True,True,True,True,True,True,False,False,8,ad_b 8.0,8.2,0.0
+plan,v-jump,seek,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.3,0.0
+plan,v-jump,seek,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.3,0.0
+plan,v-jump,seek,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.3,0.0
+plan,v-limit,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,12,ad_long 12.5,12.3,0.0
+plan,v-limit,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,12,ad_long 12.1,12.4,0.0
+plan,v-limit,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,12,ad_long 12.8,12.5,0.0
+plan,v-list,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 7.7,8.1; 8.1,0.0
+plan,v-list,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.4; ad_b 8.2,8.1; 8.1,0.0
+plan,v-list,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 8.0,8.1; 8.1,0.0
+plan,v-list404,failed ad,hlsjs,1,False,True,True,True,True,True,True,False,False,,,,19.3
+plan,v-list404,failed ad,hlsjs,2,False,True,True,True,True,True,True,False,False,,,,19.2
+plan,v-list404,failed ad,hlsjs,3,False,True,True,True,True,True,True,False,False,,,,19.8
+plan,v-mid,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-mid,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.2,0.0
+plan,v-mid,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.5,8.3,0.0
+plan,v-once,seek,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.3,0.0
+plan,v-once,seek,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.2,0.0
+plan,v-once,seek,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.3,0.0
+plan,v-pod,on demand,hlsjs,1,False,True,False,False,False,False,False,False,False,8; 8; 8; 8,ad_a 8.2; ad_a 8.1; ad_b 8.0; ad_b 0.0,8.5; 8.1; 8.1; open,19.3
+plan,v-pod,on demand,hlsjs,2,False,True,False,False,False,False,False,False,False,8; 8; 8; 8,ad_a 8.0; ad_a 8.1; ad_b 8.4; ad_b 0.0,8.4; 8.1; 8.1; open,19.3
+plan,v-pod,on demand,hlsjs,3,False,True,False,False,False,False,False,False,False,8; 8; 8; 8,ad_a 7.9; ad_a 7.9; ad_b 8.2; ad_b 0.0,8.4; 8.1; 8.1; open,19.7
+plan,v-post,on demand,hlsjs,1,False,True,False,False,False,False,False,False,False,8,ad_a 0.0,open,17.8
+plan,v-post,on demand,hlsjs,2,False,True,False,False,False,False,False,False,False,8,ad_a 0.0,open,18.5
+plan,v-post,on demand,hlsjs,3,False,True,False,False,False,False,False,False,False,8,ad_a 0.0,open,16.9
+plan,v-pre,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.4,0.0
+plan,v-pre,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.5,8.5,0.0
+plan,v-pre,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.5,0.0
+plan,v-resume-omit,on demand,hlsjs,1,False,False,False,False,False,False,False,False,False,8,,,24.7
+plan,v-resume-omit,on demand,hlsjs,2,False,False,False,False,False,False,False,False,False,8,,,25.1
+plan,v-resume-omit,on demand,hlsjs,3,False,False,False,False,False,False,False,False,False,8,,,24.0
+plan,v-resume-pos,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.2,0.0
+plan,v-resume-pos,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.3,0.0
+plan,v-resume-pos,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.4,0.0
+plan,v-seekinto,seek,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.3,0.0
+plan,v-seekinto,seek,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.9,8.3,0.0
+plan,v-seekinto,seek,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.9,8.3,0.0
+plan,v-snap,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-snap,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.9,8.2,0.0
+plan,v-snap,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.4,0.0
+plan,v-two,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.0; ad_b 8.1,8.3; 8.3,0.0
+plan,v-two,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.2,8.2; 8.3,0.0
+plan,v-two,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 7.9,8.3; 8.3,0.0
+plan,v-uri,on demand,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-uri,on demand,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.3,0.0
+plan,v-uri,on demand,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.3,0.0
+plan,l-join,live,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_b 7.7; ad_a 5.0,8.1,0.0
+plan,l-join,live,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_b 8.2; ad_a 5.4,8.1,0.0
+plan,l-join,live,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_b 8.0; ad_a 5.4,8.1,0.0
+plan,l-list,live,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.3; ad_b 7.8; ad_a 2.7,8.1; 8.1,0.0
+plan,l-list,live,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.7; ad_b 8.0; ad_a 3.2,8.1; 8.1,0.0
+plan,l-list,live,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.0; ad_a 3.3,8.1; 8.1,0.0
+plan,l-pre,live,hlsjs-noinplace,1,False,True,True,True,True,True,True,False,False,8,ad_a 8.5,8.4,54.9
+plan,l-pre,live,hlsjs-noinplace,2,False,True,True,True,True,True,True,False,False,8,ad_a 8.4,8.6,54.8
+plan,l-pre,live,hlsjs-noinplace,3,False,True,True,True,True,True,True,False,False,8,ad_a 8.0,8.3,55.5
+plan,l-preload,live,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.8; ad_b 8.4; ad_a 3.3,8.1; 8.1,0.0
+plan,l-preload,live,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 8.1; ad_a 3.2,8.1; 8.1,0.0
+plan,l-preload,live,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.0; ad_a 3.4,8.1; 8.1,0.0
+plan,l-uri,live,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.8; ad_a 2.7,8.1,0.0
+plan,l-uri,live,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.2; ad_a 3.2,8.1,0.0
+plan,l-uri,live,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1; ad_a 2.7,8.1,0.0
+plan,v-ad-noaudio,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_vo 7.8,8.2,0.0
+plan,v-ad-noaudio,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_vo 7.6,8.1,0.0
+plan,v-ad-noaudio,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_vo 8.0,8.1,0.0
+plan,v-asset404,failed ad,hlsjs-noinplace,1,True,True,True,True,True,True,False,False,False,,,open,0.0
+plan,v-asset404,failed ad,hlsjs-noinplace,2,True,True,True,True,True,True,False,False,False,,,open,0.0
+plan,v-asset404,failed ad,hlsjs-noinplace,3,True,True,True,True,True,True,False,False,False,,,open,0.0
+plan,v-empty,failed ad,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-hd,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_hd 7.9,8.3,0.0
+plan,v-hd,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_hd 7.7,8.3,0.0
+plan,v-hd,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_hd 8.0,8.3,0.0
+plan,v-item404,failed ad,hlsjs-noinplace,1,True,True,True,True,True,True,True,False,False,8,ad_b 7.8,8.3,0.0
+plan,v-item404,failed ad,hlsjs-noinplace,2,True,True,True,True,True,True,True,False,False,8,ad_b 8.1,8.3,0.0
+plan,v-item404,failed ad,hlsjs-noinplace,3,True,True,True,True,True,True,True,False,False,8,ad_b 8.1,8.3,0.0
+plan,v-jump,seek,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.8,8.2,0.0
+plan,v-jump,seek,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.2,0.0
+plan,v-jump,seek,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.3,0.0
+plan,v-limit,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,12,ad_long 11.8,12.4,0.0
+plan,v-limit,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,12,ad_long 11.9,12.4,0.0
+plan,v-limit,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,12,ad_long 12.5,12.3,0.0
+plan,v-list,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.6; ad_b 8.4,8.1; 8.1,0.0
+plan,v-list,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.9; ad_b 8.3,8.1; 8.1,0.0
+plan,v-list,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.3; ad_b 7.7,8.1; 8.1,0.0
+plan,v-list404,failed ad,hlsjs-noinplace,1,True,True,True,True,True,True,True,False,False,,,,0.0
+plan,v-list404,failed ad,hlsjs-noinplace,2,True,True,True,True,True,True,True,False,False,,,,0.0
+plan,v-list404,failed ad,hlsjs-noinplace,3,True,True,True,True,True,True,True,False,False,,,,0.0
+plan,v-mid,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.8,8.3,0.0
+plan,v-mid,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-mid,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-once,seek,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.3,0.0
+plan,v-once,seek,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.3,0.0
+plan,v-once,seek,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-pod,on demand,hlsjs-noinplace,1,False,True,False,False,False,False,False,False,False,8; 8; 8; 8,ad_a 8.2; ad_a 7.9; ad_b 8.2; ad_b 0.0,8.4; 8.1; 8.1; open,19.2
+plan,v-pod,on demand,hlsjs-noinplace,2,False,True,False,False,False,False,False,False,False,8; 8; 8; 8,ad_a 8.1; ad_a 8.3; ad_b 8.1; ad_b 0.0,8.4; 8.1; 8.0; open,19.3
+plan,v-pod,on demand,hlsjs-noinplace,3,False,True,False,False,False,False,False,False,False,8; 8; 8; 8,ad_a 8.2; ad_a 8.1; ad_b 8.1; ad_b 0.0,8.4; 8.1; 8.1; open,19.2
+plan,v-post,on demand,hlsjs-noinplace,1,False,True,False,False,False,False,False,False,False,8,ad_a 0.0,open,17.9
+plan,v-post,on demand,hlsjs-noinplace,2,False,True,False,False,False,False,False,False,False,8,ad_a 0.0,open,18.7
+plan,v-post,on demand,hlsjs-noinplace,3,False,True,False,False,False,False,False,False,False,8,ad_a 0.0,open,17.8
+plan,v-pre,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.5,0.0
+plan,v-pre,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.5,8.4,0.0
+plan,v-pre,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.3,0.0
+plan,v-resume-omit,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.3,0.0
+plan,v-resume-omit,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.3,0.0
+plan,v-resume-omit,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.2,0.0
+plan,v-resume-pos,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-resume-pos,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.2,0.0
+plan,v-resume-pos,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.2,0.0
+plan,v-seekinto,seek,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.3,0.0
+plan,v-seekinto,seek,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-seekinto,seek,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.3,0.0
+plan,v-snap,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.3,0.0
+plan,v-snap,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-snap,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.2,0.0
+plan,v-two,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.3; ad_b 7.8,8.3; 8.3,0.0
+plan,v-two,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 8.2,8.2; 8.3,0.0
+plan,v-two,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.6; ad_b 8.1,8.3; 8.3,0.0
+plan,v-uri,on demand,hlsjs-noinplace,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.3,0.0
+plan,v-uri,on demand,hlsjs-noinplace,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.3,0.0
+plan,v-uri,on demand,hlsjs-noinplace,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.8,8.3,0.0
+plan,d-noad,failed ad,shaka,1,True,,True,True,True,,False,False,False,,,open,0.0
+plan,d-noad,failed ad,shaka,2,True,,True,True,True,,False,False,False,,,open,0.0
+plan,d-noad,failed ad,shaka,3,True,,True,True,True,,False,False,False,,,open,0.0
+plan,d-resolve,DASH,shaka,1,True,,True,True,True,,True,True,True,8; 8,ad_b 8.1; ad_a 8.0; ad_b 2.2,8.2; 7.8,0.0
+plan,d-resolve,DASH,shaka,2,True,,True,True,True,,True,True,True,8; 8,ad_a 8.2; ad_b 8.1; ad_a 2.7,8.2; 7.8,0.0
+plan,d-resolve,DASH,shaka,3,True,,True,True,True,,True,True,True,8; 8,ad_b 8.1; ad_a 8.0; ad_b 2.1,8.2; 7.8,0.0
+plan,d-sgai,DASH,shaka,1,True,,True,True,True,,True,True,True,8; 8,ad_a 8.3; ad_b 7.6; ad_a 2.2,8.2; 7.8,0.0
+plan,d-sgai,DASH,shaka,2,True,,True,True,True,,True,True,True,8; 8,ad_b 7.7; ad_a 8.1; ad_b 2.2,8.2; 7.8,0.0
+plan,d-sgai,DASH,shaka,3,True,,True,True,True,,True,True,True,8; 8,ad_b 8.1; ad_a 8.0; ad_b 2.1,8.2; 7.8,0.0
+plan,dv-insert,DASH,shaka,1,True,,True,True,True,,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,dv-insert,DASH,shaka,2,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-insert,DASH,shaka,3,True,,True,True,True,,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,dv-late,seek,shaka,1,True,,True,True,True,,True,True,True,5,ad_a 5.4,5.2,0.0
+plan,dv-late,seek,shaka,2,True,,True,True,True,,True,True,True,5,ad_a 5.5,5.2,0.0
+plan,dv-late,seek,shaka,3,True,,True,True,True,,True,True,True,5,ad_a 5.4,5.2,0.0
+plan,dv-maxdur,DASH,shaka,1,False,,True,False,False,,True,True,False,12,ad_long 8.1,8.1,0.0
+plan,dv-maxdur,DASH,shaka,2,False,,True,False,False,,True,True,False,12,ad_long 8.1,8.1,0.0
+plan,dv-maxdur,DASH,shaka,3,False,,True,False,False,,True,True,False,12,ad_long 8.1,8.1,0.0
+plan,dv-nojump,seek,shaka,1,True,,True,True,True,,True,True,True,8,ad_a 8.2,8.1,0.0
+plan,dv-nojump,seek,shaka,2,True,,True,True,True,,True,True,True,8,ad_a 8.3,8.1,0.0
+plan,dv-nojump,seek,shaka,3,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-once,seek,shaka,1,True,,True,True,True,,True,True,True,8,ad_a 7.7,8.1,0.0
+plan,dv-once,seek,shaka,2,True,,True,True,True,,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,dv-once,seek,shaka,3,True,,True,True,True,,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,dv-replay,seek,shaka,1,True,,True,True,True,,True,True,True,8; 8,ad_a 7.7; ad_a 8.2,8.1; 8.1,0.0
+plan,dv-replay,seek,shaka,2,True,,True,True,True,,True,True,True,8; 8,ad_a 8.0; ad_a 8.3,8.1; 8.1,0.0
+plan,dv-replay,seek,shaka,3,True,,True,True,True,,True,True,True,8; 8,ad_a 8.0; ad_a 8.0,8.1; 8.1,0.0
+plan,dv-return,DASH,shaka,1,False,,True,False,False,,True,True,False,8,ad_a 3.8,4.1,0.0
+plan,dv-return,DASH,shaka,2,False,,True,False,False,,True,True,False,8,ad_a 4.3,4.1,0.0
+plan,dv-return,DASH,shaka,3,False,,True,False,False,,True,True,False,8,ad_a 4.3,4.1,0.0
+plan,dv-seekover,seek,shaka,1,True,,True,True,True,,True,True,True,,,,0.0
+plan,dv-seekover,seek,shaka,2,True,,True,True,True,,True,True,True,,,,0.0
+plan,dv-seekover,seek,shaka,3,True,,True,True,True,,True,True,True,,,,0.0
+plan,dv-uri,DASH,shaka,1,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-uri,DASH,shaka,2,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-uri,DASH,shaka,3,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-url,DASH,shaka,1,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-url,DASH,shaka,2,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-url,DASH,shaka,3,True,,True,True,True,,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,dv-zero,DASH,shaka,1,False,,False,False,False,,False,False,False,,ad_a 8.1,8.1,0.0
+plan,dv-zero,DASH,shaka,2,False,,False,False,False,,False,False,False,,ad_a 8.0,8.1,0.0
+plan,dv-zero,DASH,shaka,3,False,,False,False,False,,False,False,False,,ad_a 8.2,8.1,0.0
+plan,l-join,live,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_b 8.2; ad_a 5.9,8.1,0.0
+plan,l-join,live,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_b 8.1; ad_a 5.4,8.1,0.0
+plan,l-join,live,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_b 8.1; ad_a 5.6,8.1,0.0
+plan,l-list,live,shaka,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.8,8.1; 8.1,0.0
+plan,l-list,live,shaka,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.7; ad_b 8.1; ad_a 3.2,8.1; 8.1,0.0
+plan,l-list,live,shaka,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 8.0; ad_a 3.8,8.1; 8.1,0.0
+plan,l-pre,live,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,l-pre,live,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.3,8.1,0.0
+plan,l-pre,live,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,l-preload,live,shaka,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.2,8.1; 8.1,0.0
+plan,l-preload,live,shaka,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.8,8.1; 8.1,0.0
+plan,l-preload,live,shaka,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.0; ad_a 3.8,8.1; 8.1,0.0
+plan,l-uri,live,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.7; ad_a 3.3,8.1,0.0
+plan,l-uri,live,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1; ad_a 3.2,8.1,0.0
+plan,l-uri,live,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.6; ad_a 3.2,8.1,0.0
+plan,v-ad-noaudio,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_vo 8.2,8.0,0.0
+plan,v-ad-noaudio,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_vo 8.1,8.0,0.0
+plan,v-ad-noaudio,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_vo 8.1,8.0,0.0
+plan,v-asset404,failed ad,shaka,1,True,True,True,True,True,True,False,False,False,,,open,0.0
+plan,v-asset404,failed ad,shaka,2,True,True,True,True,True,True,False,False,False,,,open,0.0
+plan,v-asset404,failed ad,shaka,3,True,True,True,True,True,True,False,False,False,,,open,0.0
+plan,v-empty,failed ad,shaka,1,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,shaka,2,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,shaka,3,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-hd,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_hd 8.2,8.1,0.0
+plan,v-hd,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_hd 8.1,8.1,0.0
+plan,v-hd,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_hd 8.1,8.1,0.0
+plan,v-item404,failed ad,shaka,1,True,True,False,False,False,False,False,False,False,8,ad_b 8.1,open; 8.1,0.0
+plan,v-item404,failed ad,shaka,2,True,True,False,False,False,False,False,False,False,8,ad_b 8.0,open; 8.1,0.0
+plan,v-item404,failed ad,shaka,3,True,True,False,False,False,False,False,False,False,8,ad_b 8.0,open; 8.1,0.0
+plan,v-jump,seek,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.1,0.0
+plan,v-jump,seek,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-jump,seek,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-limit,on demand,shaka,1,True,True,True,True,True,True,True,True,True,12,ad_long 12.1,12.1,0.0
+plan,v-limit,on demand,shaka,2,True,True,True,True,True,True,True,True,True,12,ad_long 12.4,12.1,0.0
+plan,v-limit,on demand,shaka,3,True,True,True,True,True,True,True,True,True,12,ad_long 12.4,12.1,0.0
+plan,v-list,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 8.1,8.1; 8.1,0.0
+plan,v-list,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.0,8.1; 8.1,0.0
+plan,v-list,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1,8.1; 8.1,0.0
+plan,v-list404,failed ad,shaka,1,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-list404,failed ad,shaka,2,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-list404,failed ad,shaka,3,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-mid,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-mid,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-mid,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-once,seek,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-once,seek,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-once,seek,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-pod,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8; 8; 8; 8,ad_a 7.5; ad_a 8.1; ad_b 8.1; ad_b 8.2,8.1; 8.1; 8.1; 8.1,0.0
+plan,v-pod,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8; 8; 8; 8,ad_a 8.2; ad_a 7.6; ad_b 8.2; ad_b 8.0,8.1; 8.1; 8.1; 8.1,0.0
+plan,v-pod,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8; 8; 8; 8,ad_a 8.2; ad_a 7.6; ad_b 8.1; ad_b 8.0,8.1; 8.1; 8.1; 8.1,0.0
+plan,v-post,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-post,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-post,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-pre,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-pre,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.1,0.0
+plan,v-pre,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-resume-omit,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.1,0.0
+plan,v-resume-omit,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-resume-omit,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-resume-pos,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-resume-pos,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-resume-pos,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-seekinto,seek,shaka,1,False,True,True,False,False,True,True,True,False,8,ad_a 4.3,4.2,0.0
+plan,v-seekinto,seek,shaka,2,False,True,True,False,False,True,True,True,False,8,ad_a 4.3,4.1,0.0
+plan,v-seekinto,seek,shaka,3,False,True,True,False,False,True,True,True,False,8,ad_a 3.8,4.1,0.0
+plan,v-snap,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.1,0.0
+plan,v-snap,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.2,8.1,0.0
+plan,v-snap,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-two,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.0,8.1; 8.1,0.0
+plan,v-two,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.2; ad_b 8.1,8.1; 8.1,0.0
+plan,v-two,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.0; ad_b 8.1,8.1; 8.1,0.0
+plan,v-uri,on demand,shaka,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-uri,on demand,shaka,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-uri,on demand,shaka,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.0,8.1,0.0
+plan,v-ad-noaudio,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_vo 7.7,8.0,0.0
+plan,v-ad-noaudio,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_vo 8.1,8.0,0.0
+plan,v-ad-noaudio,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_vo 8.1,8.0,0.0
+plan,v-asset404,failed ad,media3,1,True,True,True,True,True,True,True,False,False,,,,0.0
+plan,v-asset404,failed ad,media3,2,True,True,True,True,True,True,True,False,False,,,,0.0
+plan,v-asset404,failed ad,media3,3,True,True,True,True,True,True,True,False,False,,,,0.0
+plan,v-empty,failed ad,media3,1,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,media3,2,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-empty,failed ad,media3,3,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-hd,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_hd 7.6,8.0,0.0
+plan,v-hd,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_hd 8.1,8.0,0.0
+plan,v-hd,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_hd 7.6,8.0,0.0
+plan,v-item404,failed ad,media3,1,True,True,True,True,True,True,True,False,False,8,ad_b 7.6,8.0,0.0
+plan,v-item404,failed ad,media3,2,True,True,True,True,True,True,True,False,False,8,ad_b 8.1,8.0,0.0
+plan,v-item404,failed ad,media3,3,True,True,True,True,True,True,True,False,False,8,ad_b 8.1,8.0,0.0
+plan,v-jump,seek,media3,1,True,True,False,False,False,False,False,False,False,8,ad_a 8.1,open; 8.1,0.0
+plan,v-jump,seek,media3,2,True,True,False,False,False,False,False,False,False,8,ad_a 8.1,open; 8.1,0.0
+plan,v-jump,seek,media3,3,True,True,False,False,False,False,False,False,False,8,ad_a 8.1,open; 8.1,0.0
+plan,v-limit,on demand,media3,1,True,True,True,True,True,True,True,True,True,12,ad_long 11.7,12.0,0.0
+plan,v-limit,on demand,media3,2,True,True,True,True,True,True,True,True,True,12,ad_long 11.7,12.0,0.0
+plan,v-limit,on demand,media3,3,True,True,True,True,True,True,True,True,True,12,ad_long 11.6,12.0,0.0
+plan,v-list,on demand,media3,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 7.6,8.0; 8.0,0.0
+plan,v-list,on demand,media3,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 7.6,8.0; 8.0,0.0
+plan,v-list,on demand,media3,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.6; ad_b 8.1,8.0; 8.0,0.0
+plan,v-list404,failed ad,media3,1,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-list404,failed ad,media3,2,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-list404,failed ad,media3,3,True,True,True,True,True,True,True,True,True,,,,0.0
+plan,v-mid,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-mid,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-mid,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-once,seek,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-once,seek,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-once,seek,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-pod,on demand,media3,1,True,True,True,True,True,True,True,True,True,8; 8; 8; 8,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1,8.1; 8.0; 8.0; 8.0,0.0
+plan,v-pod,on demand,media3,2,True,True,True,True,True,True,True,True,True,8; 8; 8; 8,ad_a 8.1; ad_a 8.1; ad_b 8.1; ad_b 8.1,8.1; 8.0; 8.0; 8.0,0.0
+plan,v-pod,on demand,media3,3,True,True,True,True,True,True,True,True,True,8; 8; 8; 8,ad_a 8.1; ad_a 8.1; ad_b 8.6; ad_b 8.1,8.1; 8.0; 8.0; 8.0,0.0
+plan,v-post,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-post,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-post,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-pre,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-pre,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-pre,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.1,0.0
+plan,v-resume-omit,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-resume-omit,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.0,0.0
+plan,v-resume-omit,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-resume-pos,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,7.9,0.0
+plan,v-resume-pos,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-resume-pos,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-seekinto,seek,media3,1,True,True,False,False,False,False,False,False,False,8,ad_a 8.1,open; 8.1,0.0
+plan,v-seekinto,seek,media3,2,True,True,False,False,False,False,False,False,False,8,ad_a 8.1,open; 8.1,0.0
+plan,v-seekinto,seek,media3,3,True,True,False,False,False,False,False,False,False,8,ad_a 8.1,open; 8.1,0.0
+plan,v-snap,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-snap,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.0,0.0
+plan,v-snap,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.1,8.0,0.0
+plan,v-two,on demand,media3,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.6; ad_b 8.2,8.0; 8.0,0.0
+plan,v-two,on demand,media3,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 7.6,8.0; 8.0,0.0
+plan,v-two,on demand,media3,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.6; ad_b 8.1,8.0; 8.0,0.0
+plan,v-uri,on demand,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.0,0.0
+plan,v-uri,on demand,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 7.7,8.0,0.0
+plan,v-uri,on demand,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.6,8.0,0.0
+plan,l-join,live,media3,1,True,True,True,True,True,True,True,True,True,8,ad_b 8.6; ad_a 5.2,8.2,0.0
+plan,l-join,live,media3,2,True,True,True,True,True,True,True,True,True,8,ad_b 8.6; ad_a 5.5,8.2,0.0
+plan,l-join,live,media3,3,True,True,True,True,True,True,True,True,True,8,ad_b 8.1; ad_a 5.3,8.2,0.0
+plan,l-list,live,media3,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.4,8.0; 8.0,0.0
+plan,l-list,live,media3,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.0,8.0; 8.0,0.0
+plan,l-list,live,media3,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.0,8.0; 8.0,0.0
+plan,l-pre,live,media3,1,False,True,True,True,False,True,True,True,False,8,ad_a 8.6; ad_a 8.1,8.2; 8.0,9.5
+plan,l-pre,live,media3,2,False,True,True,True,False,True,True,True,False,8,ad_a 8.5; ad_a 8.1; ad_a 8.1,8.2; 8.0,0.0
+plan,l-pre,live,media3,3,False,True,True,True,False,True,True,True,False,8,ad_a 8.6; ad_a 8.1; ad_a 8.1,8.3; 8.0,0.0
+plan,l-preload,live,media3,1,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.3,8.0; 8.0,0.0
+plan,l-preload,live,media3,2,True,True,True,True,True,True,True,True,True,8; 8,ad_a 8.1; ad_b 8.1; ad_a 3.0,8.0; 8.0,0.0
+plan,l-preload,live,media3,3,True,True,True,True,True,True,True,True,True,8; 8,ad_a 7.6; ad_b 8.1; ad_a 3.4,8.0; 8.0,0.0
+plan,l-uri,live,media3,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.1; ad_a 2.9,8.0,0.0
+plan,l-uri,live,media3,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.1; ad_a 3.1,8.0,0.0
+plan,l-uri,live,media3,3,True,True,True,True,True,True,True,True,True,8,ad_a 8.2; ad_a 3.6,8.0,0.0
+proxy-late,ext-live,live,hlsjs-noinplace,1,True,,True,True,True,,True,True,True,10,ad_a 9.9; ad_a 10.4; ad_a 10.3; ad_a 10.1,10.2; 10.2; 10.1; 10.1,0.0
+proxy-late,ext-live,live,hlsjs-noinplace,2,True,,True,True,True,,True,True,True,10,ad_a 10.3; ad_a 10.1; ad_a 10.0; ad_a 9.8,10.2; 10.2; 10.2; 10.2,0.0
+proxy-late,ext-live,live,hlsjs-noinplace,3,True,,True,True,True,,True,True,True,10,ad_a 10.0; ad_a 10.7; ad_a 9.9; ad_a 10.0,10.2; 10.1; 10.2; 10.1,0.0
+proxy-late,ext-live,live,hlsjs,1,False,,True,True,True,,False,False,False,10,ad_a 6.5; ad_a 6.5; ad_a 6.7; ad_a 6.6,9.9; 10.0; 10.0; 10.0,0.0
+proxy-late,ext-live,live,hlsjs,2,False,,True,True,True,,False,False,False,10,ad_a 6.4; ad_a 6.4; ad_a 6.6; ad_a 6.8,10.0; 10.0; 10.1; 10.1,0.0
+proxy-late,ext-live,live,hlsjs,3,False,,True,True,True,,False,False,False,10,ad_a 8.4; ad_a 6.3; ad_a 6.5; ad_a 6.6,10.1; 10.1; 10.1; 10.2,0.0
+proxy-late,ext-live,live,shaka,1,True,,True,True,True,,True,True,True,10,ad_a 9.4; ad_a 10.0; ad_a 9.8; ad_a 9.7,9.3; 10.1; 10.1; 10.1,0.0
+proxy-late,ext-live,live,shaka,2,True,,True,True,True,,True,True,True,10,ad_a 9.9; ad_a 10.1; ad_a 10.0; ad_a 10.3,9.3; 10.1; 10.1; 10.1,0.0
+proxy-late,ext-live,live,shaka,3,True,,True,True,True,,True,True,True,10,ad_a 9.9; ad_a 9.9; ad_a 10.0; ad_a 10.2,9.3; 10.1; 10.1; 10.1,0.0
+proxy-early,ext-live,live,hlsjs-noinplace,1,True,,True,True,True,,True,True,True,10,ad_a 10.3; ad_a 10.1; ad_a 9.9,10.2; 10.2; 10.2,0.0
+proxy-early,ext-live,live,hlsjs-noinplace,2,True,,True,True,True,,True,True,True,10,ad_a 10.2; ad_a 10.0; ad_a 10.5,10.2; 10.1; 10.2,0.0
+proxy-early,ext-live,live,hlsjs-noinplace,3,True,,True,True,True,,True,True,True,10,ad_a 10.5; ad_a 10.0; ad_a 10.5,10.2; 10.2; 10.2,0.0
+proxy-early,ext-live,live,hlsjs,1,True,,True,True,True,,True,True,True,10,ad_a 10.7; ad_a 10.6; ad_a 10.5; ad_a 10.0,10.3; 10.2; 10.2,0.0
+proxy-early,ext-live,live,hlsjs,2,True,,True,True,True,,True,True,True,10,ad_a 9.8; ad_a 10.5; ad_a 9.9; ad_a 10.0,10.2; 10.2; 10.3; 10.2,0.0
+proxy-early,ext-live,live,hlsjs,3,True,,True,True,True,,True,True,True,10,ad_a 9.9; ad_a 10.3; ad_a 10.1,10.2; 10.1; 10.2,0.0
+proxy-early,ext-live,live,shaka,1,True,,True,True,True,,True,True,True,10,ad_a 10.3; ad_a 10.2; ad_a 10.2; ad_a 0.5,10.1; 10.1; 10.1,0.0
+proxy-early,ext-live,live,shaka,2,True,,True,True,True,,True,True,True,10,ad_a 10.3; ad_a 10.1; ad_a 10.2; ad_a 1.1,10.1; 10.1; 10.1,0.0
+proxy-early,ext-live,live,shaka,3,True,,True,True,True,,True,True,True,10,ad_a 10.2; ad_a 10.2; ad_a 10.3; ad_a 0.5,10.1; 10.1; 10.1,0.0
+proxy-boundary,ext-live,live,hlsjs-noinplace,1,True,,True,True,True,,True,True,True,10,ad_a 10.5; ad_a 9.9; ad_a 9.7; ad_a 2.7,10.1; 10.1; 10.1,0.0
+proxy-boundary,ext-live,live,hlsjs-noinplace,2,True,,True,True,True,,True,True,True,10,ad_a 10.2; ad_a 10.2; ad_a 10.3; ad_a 4.8,10.1; 10.1; 10.1,0.0
+proxy-boundary,ext-live,live,hlsjs-noinplace,3,True,,True,True,True,,True,True,True,10,ad_a 10.2; ad_a 10.3; ad_a 10.2; ad_a 4.8,10.1; 10.1; 10.1,0.0
+proxy-boundary,ext-live,live,hlsjs,1,False,,True,True,True,,False,False,False,10,ad_a 8.1; ad_a 8.1; ad_a 8.1; ad_a 1.1,10.0; 10.2; 10.2,0.0
+proxy-boundary,ext-live,live,hlsjs,2,False,,True,True,True,,True,False,False,10,ad_a 10.4; ad_a 9.7; ad_a 1.1,10.0; 10.1,25.2
+proxy-boundary,ext-live,live,hlsjs,3,False,,True,True,True,,False,False,False,10,ad_a 8.0; ad_a 8.1; ad_a 7.6; ad_a 3.3,10.0; 10.0; 10.0,0.0
+proxy-boundary,ext-live,live,shaka,1,True,,True,True,True,,True,True,True,10,ad_a 10.3; ad_a 10.3; ad_a 10.2; ad_a 1.1,10.1; 10.1; 10.1,0.0
+proxy-boundary,ext-live,live,shaka,2,True,,True,True,True,,True,True,True,10,ad_a 9.7; ad_a 10.3; ad_a 10.3; ad_a 3.2,10.1; 10.1; 10.1,0.0
+proxy-boundary,ext-live,live,shaka,3,True,,True,True,True,,True,True,True,10,ad_a 10.2; ad_a 10.3; ad_a 10.4; ad_a 3.2,10.1; 10.1; 10.1,0.0
+phase,l-uri-p05,live,hlsjs,1,True,True,True,True,True,True,True,True,True,8,ad_a 8.5; ad_a 5.1,8.1,0.0
+phase,l-uri-p05,live,hlsjs,2,True,True,True,True,True,True,True,True,True,8,ad_a 8.4; ad_a 4.0,8.1,0.0
+phase,l-uri-p05,live,hlsjs,3,True,True,True,True,True,True,True,True,True,8,ad_a 7.8; ad_a 4.5,8.1,0.0
+phase,l-uri-p15,live,hlsjs,1,False,False,True,False,False,False,True,False,False,8,,0.5,64.4
+phase,l-uri-p15,live,hlsjs,2,False,False,True,False,False,False,True,False,False,8,,0.3,65.6
+phase,l-uri-p15,live,hlsjs,3,False,False,True,False,False,False,True,False,False,8,,0.3,64.0
